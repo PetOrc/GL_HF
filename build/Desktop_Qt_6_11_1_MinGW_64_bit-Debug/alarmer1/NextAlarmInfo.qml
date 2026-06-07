@@ -4,7 +4,7 @@ Column {
     id: root
     spacing: 8
 
-    property var alarmModel
+    property var alarmModel: null
 
     Text {
         text: "Следующий будильник"
@@ -27,6 +27,10 @@ Column {
         running: true
         repeat: true
         onTriggered: updateNextAlarm()
+    }
+
+    onAlarmModelChanged: {
+        updateNextAlarm()
     }
 
     function updateNextAlarm() {

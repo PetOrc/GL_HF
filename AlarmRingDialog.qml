@@ -48,6 +48,7 @@ Dialog {
             }
 
             Rectangle {
+                id: sliderTrack
                 width: parent.width - 80
                 height: 70
                 radius: 35
@@ -60,7 +61,7 @@ Dialog {
                     height: 60
                     radius: 30
                     color: "#5a9b7f"
-                    x: dragArea.dragX
+                    x: dragArea.xAxis.value
                     y: 5
 
                     Text {
@@ -69,18 +70,18 @@ Dialog {
                         font.pixelSize: 32
                         anchors.centerIn: parent
                     }
+                }
 
-                    DragHandler {
-                        id: dragArea
-                        xAxis.minimum: 0
-                        xAxis.maximum: parent.parent.width - 80 - 60
-                        onActiveChanged: {
-                            if (!active && xAxis.minimum >= parent.parent.width - 80 - 60 - 10) {
-                                root.accept()
-                                root.close()
-                            } else if (!active) {
-                                sliderThumb.x = 0
-                            }
+                DragHandler {
+                    id: dragArea
+                    xAxis.minimum: 0
+                    xAxis.maximum: sliderTrack.width - 60
+                    onActiveChanged: {
+                        if (!active && xAxis.value >= xAxis.maximum - 10) {
+                            root.accept()
+                            root.close()
+                        } else if (!active) {
+                            sliderThumb.x = 0
                         }
                     }
                 }

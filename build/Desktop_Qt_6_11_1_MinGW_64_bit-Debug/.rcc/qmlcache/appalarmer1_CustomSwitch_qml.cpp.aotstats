@@ -26,7 +26,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 23,
+                            "line": 24,
                             "message": ""
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 22,
+                            "line": 23,
                             "message": ""
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 59,
                             "durationMicroseconds": 0,
                             "functionName": "type",
-                            "line": 26,
+                            "line": 27,
                             "message": ""
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 18,
                             "durationMicroseconds": 0,
                             "functionName": "enabled",
-                            "line": 36,
+                            "line": 37,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 37,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 35,
+                            "line": 36,
                             "message": ""
                         }
                     ],

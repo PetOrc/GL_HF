@@ -1204,6 +1204,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlogging.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qloggingcategory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmath.h \
@@ -12111,6 +12112,8 @@ D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticleeffectsplu
 
 D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Gui/Qt6QJpegPluginTargetsPrecheck.cmake:
 
+D:/Qt/6.11.1/mingw_64/include/QtCore/qloggingcategory.h:
+
 D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_dir.h:
 
 .rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp:
@@ -12136,8 +12139,6 @@ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h:
 D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6quickmultimediaConfig.cmake:
 
 .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp:
-
-D:/Qt/6.11.1/mingw_64/include/QtCore/qloggingcategory.h:
 
 .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp:
 

@@ -82,22 +82,6 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "checked",
-                            "line": 51,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 24,
-                            "durationMicroseconds": 0,
-                            "functionName": "onToggled",
-                            "line": 53,
-                            "message": "Cannot access value for name newState"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
                             "line": 52,
                             "message": ""
                         },
@@ -105,8 +89,16 @@
                             "codegenResult": 0,
                             "column": 24,
                             "durationMicroseconds": 0,
-                            "functionName": "onClicked",
-                            "line": 62,
+                            "functionName": "onToggled",
+                            "line": 54,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "onToggled",
+                            "line": 54,
                             "message": ""
                         },
                         {
@@ -114,7 +106,23 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 61,
+                            "line": 53,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 64,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 63,
                             "message": ""
                         }
                     ],

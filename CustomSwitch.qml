@@ -9,8 +9,9 @@ Rectangle {
     border.color: enabled ? (checked ? "#5a9b7f" : "#3a3a3a") : "#2a2a2a"
     border.width: 1
 
+    property alias isChecked: root.checked  // переименуем, чтобы не конфликтовало
     property bool checked: false
-    property bool enabled: true
+    property bool switchEnabled: true
     signal toggled(bool newState)
 
     Rectangle {
@@ -33,7 +34,7 @@ Rectangle {
 
     MouseArea {
         anchors.fill: parent
-        enabled: root.enabled
+        enabled: root.switchEnabled
         onClicked: {
             root.checked = !root.checked
             root.toggled(root.checked)

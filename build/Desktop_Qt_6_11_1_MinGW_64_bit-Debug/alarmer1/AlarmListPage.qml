@@ -78,6 +78,7 @@ Rectangle {
         anchors.right: parent.right
         anchors.margins: 20
         onClicked: {
+            console.log("Add button clicked")  // добавь для отладки
             root.openPage("edit", {
                 index: -1,
                 time: "07:00",

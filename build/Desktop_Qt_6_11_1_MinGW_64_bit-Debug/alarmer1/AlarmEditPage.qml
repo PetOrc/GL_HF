@@ -10,16 +10,436 @@ Rectangle {
     signal openPage(string page, variant params)
     signal closePage()
 
-    property int editIndex: params.index !== undefined ? params.index : -1
-    property string alarmTime: params.time !== undefined ? params.time : "07:00"
-    property bool alarmEnabled: params.enabled !== undefined ? params.enabled : true
-    property string puzzleType: params.puzzleType !== undefined ? params.puzzleType : "slide"
-    property string melodyUrl: params.melodyUrl !== undefined ? params.melodyUrl : "qrc:/sounds/default_alarm.mp3"
-    property string melodyName: params.melodyName !== undefined ? params.melodyName : "По умолчанию"
-    property string vibrationPattern: params.vibrationPattern !== undefined ? params.vibrationPattern : "default"
-    property string duration: params.duration !== undefined ? params.duration : "until_stop"
+    property int editIndex: params && params.index !== undefined ? params.index : -1
+    property string alarmTime: params && params.time !== undefined ? params.time : "07:00"
+    property bool alarmEnabled: params && params.enabled !== undefined ? params.enabled : true
+    property string puzzleType: params && params.puzzleType !== undefined ? params.puzzleType : "slide"
+    property string melodyUrl: params && params.melodyUrl !== undefined ? params.melodyUrl : "qrc:/sounds/default_alarm.mp3"
+    property string melodyName: params && params.melodyName !== undefined ? params.melodyName : "По умолчанию"
+    property string vibrationPattern: params && params.vibrationPattern !== undefined ? params.vibrationPattern : "default"
+    property string duration: params && params.duration !== undefined ? params.duration : "until_stop"
 
-    // ... остальной код
+    // Навигационная панель
+    Rectangle {
+        width: parent.width
+        height: 60
+        color: "#0a1a14"
+
+        CustomButton {
+            iconType: "back"
+            width: 40
+            height: 40
+            anchors.left: parent.left
+            anchors.leftMargin: 16
+            anchors.verticalCenter: parent.verticalCenter
+            onClicked: root.closePage()
+        }
+
+        Text {
+            text: editIndex === -1 ? "Новый будильник" : "Редактирование"
+            color: "#ffffff"
+            font.pixelSize: 22
+            font.weight: Font.Medium
+            anchors.centerIn: parent
+        }
+    }
+
+    Flickable {
+        anchors.fill: parent
+        anchors.topMargin: 60
+        contentHeight: contentCol.height + 40
+        clip: true
+
+        Column {
+            id: contentCol
+            width: parent.width - 40
+            x: 20
+            spacing: 24
+
+            // Выбор времени
+            Rectangle {
+                width: 280
+                height: 280
+                radius: 140
+                color: "#1a2a24"
+                anchors.horizontalCenter: parent.horizontalCenter
+
+                Column {
+                    anchors.centerIn: parent
+                    spacing: 8
+
+                    Row {
+                        anchors.horizontalCenter: parent.horizontalCenter
+                        spacing: 4
+
+                        Text {
+                            id: hourText
+                            text: alarmTime.split(":")[0]
+                            color: "#ffffff"
+                            font.pixelSize: 64
+                            font.weight: Font.Medium
+                        }
+
+                        Text {
+                            text: ":"
+                            color: "#5a9b7f"
+                            font.pixelSize: 64
+                        }
+
+                        Text {
+                            id: minuteText
+                            text: alarmTime.split(":")[1]
+                            color: "#ffffff"
+                            font.pixelSize: 64
+                            font.weight: Font.Medium
+                        }
+                    }
+
+                    Row {
+                        anchors.horizontalCenter: parent.horizontalCenter
+                        spacing: 40
+
+                        Column {
+                            Text { text: "Час"; color: "#8a9b95"; font.pixelSize: 12 }
+                            Rectangle {
+                                width: 80; height: 40; radius: 8; color: "#2a3a34"
+                                MouseArea {
+                                    anchors.fill: parent
+                                    onClicked: {
+                                        var hour = parseInt(hourText.text)
+                                        hour = (hour + 1) % 24
+                                        hourText.text = String(hour).padStart(2, '0')
+                                    }
+                                }
+                                Text { text: "+"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
+                            }
+                            Rectangle {
+                                width: 80; height: 40; radius: 8; color: "#2a3a34"
+                                MouseArea {
+                                    anchors.fill: parent
+                                    onClicked: {
+                                        var hour = parseInt(hourText.text)
+                                        hour = (hour - 1 + 24) % 24
+                                        hourText.text = String(hour).padStart(2, '0')
+                                    }
+                                }
+                                Text { text: "-"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
+                            }
+                        }
+
+                        Column {
+                            Text { text: "Мин"; color: "#8a9b95"; font.pixelSize: 12 }
+                            Rectangle {
+                                width: 80; height: 40; radius: 8; color: "#2a3a34"
+                                MouseArea {
+                                    anchors.fill: parent
+                                    onClicked: {
+                                        var minute = parseInt(minuteText.text)
+                                        minute = (minute + 1) % 60
+                                        minuteText.text = String(minute).padStart(2, '0')
+                                    }
+                                }
+                                Text { text: "+"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
+                            }
+                            Rectangle {
+                                width: 80; height: 40; radius: 8; color: "#2a3a34"
+                                MouseArea {
+                                    anchors.fill: parent
+                                    onClicked: {
+                                        var minute = parseInt(minuteText.text)
+                                        minute = (minute - 1 + 60) % 60
+                                        minuteText.text = String(minute).padStart(2, '0')
+                                    }
+                                }
+                                Text { text: "-"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
+                            }
+                        }
+                    }
+                }
+            }
+
+            // Мелодия
+            Rectangle {
+                width: parent.width
+                height: 60
+                radius: 12
+                color: "#1a2a24"
+
+                Row {
+                    anchors.fill: parent
+                    anchors.margins: 16
+                    spacing: 12
+
+                    Text {
+                        text: "Мелодия"
+                        color: "#ffffff"
+                        font.pixelSize: 16
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    Item { width: parent.width - 200; height: 1 }
+
+                    Text {
+                        text: melodyName
+                        color: "#8a9b95"
+                        font.pixelSize: 14
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    Text {
+                        text: "›"
+                        color: "#5a9b7f"
+                        font.pixelSize: 24
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+                }
+
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: {
+                        root.openPage("melody", {
+                            currentUrl: melodyUrl,
+                            currentName: melodyName
+                        })
+                    }
+                }
+            }
+
+            // Выключение (головоломка)
+            Rectangle {
+                width: parent.width
+                height: 60
+                radius: 12
+                color: "#1a2a24"
+
+                Row {
+                    anchors.fill: parent
+                    anchors.margins: 16
+                    spacing: 12
+
+                    Text {
+                        text: "Выключение"
+                        color: "#ffffff"
+                        font.pixelSize: 16
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    Item { width: parent.width - 300; height: 1 }
+
+                    Text {
+                        text: getPuzzleName(puzzleType)
+                        color: "#8a9b95"
+                        font.pixelSize: 14
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    CustomSwitch {
+                        checked: true
+                        anchors.verticalCenter: parent.verticalCenter
+                        onToggled: function(newState) {
+                            if (!newState) {
+                                console.log("Предупреждение: выключить будильник будет невозможно!")
+                            }
+                        }
+                    }
+                }
+
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: {
+                        root.openPage("puzzle", { currentType: puzzleType })
+                    }
+                }
+            }
+
+            // Вибрация
+            Rectangle {
+                width: parent.width
+                height: 60
+                radius: 12
+                color: "#1a2a24"
+
+                Row {
+                    anchors.fill: parent
+                    anchors.margins: 16
+                    spacing: 12
+
+                    Text {
+                        text: "Вибрация"
+                        color: "#ffffff"
+                        font.pixelSize: 16
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    Item { width: parent.width - 300; height: 1 }
+
+                    Text {
+                        text: getVibrationName(vibrationPattern)
+                        color: "#8a9b95"
+                        font.pixelSize: 14
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    CustomSwitch {
+                        checked: true
+                        anchors.verticalCenter: parent.verticalCenter
+                        onToggled: function(newState) {}
+                    }
+                }
+
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: {
+                        root.openPage("vibration", { currentPattern: vibrationPattern })
+                    }
+                }
+            }
+
+            // Длительность
+            Rectangle {
+                width: parent.width
+                height: 60
+                radius: 12
+                color: "#1a2a24"
+
+                Row {
+                    anchors.fill: parent
+                    anchors.margins: 16
+                    spacing: 12
+
+                    Text {
+                        text: "Длительность"
+                        color: "#ffffff"
+                        font.pixelSize: 16
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    Item { width: parent.width - 200; height: 1 }
+
+                    Text {
+                        text: getDurationName(duration)
+                        color: "#8a9b95"
+                        font.pixelSize: 14
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    Text {
+                        text: "›"
+                        color: "#5a9b7f"
+                        font.pixelSize: 24
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+                }
+
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: {
+                        root.openPage("duration", { currentDuration: duration })
+                    }
+                }
+            }
+
+            // Громкость
+            Column {
+                width: parent.width
+                spacing: 8
+
+                Text {
+                    text: "Громкость"
+                    color: "#ffffff"
+                    font.pixelSize: 16
+                }
+
+                Slider {
+                    id: volumeSlider
+                    width: parent.width
+                    from: 0
+                    to: 100
+                    value: 70
+
+                    background: Rectangle {
+                        height: 4
+                        radius: 2
+                        color: "#2a3a34"
+                        Rectangle {
+                            width: volumeSlider.visualPosition * parent.width
+                            height: parent.height
+                            radius: 2
+                            color: "#5a9b7f"
+                        }
+                    }
+
+                    handle: Rectangle {
+                        width: 20
+                        height: 20
+                        radius: 10
+                        color: "#ffffff"
+                        border.color: "#5a9b7f"
+                        border.width: 2
+                    }
+                }
+            }
+
+            // Кнопка сохранения
+            Rectangle {
+                width: parent.width
+                height: 50
+                radius: 25
+                color: "#3d6b57"
+
+                Text {
+                    text: "Сохранить"
+                    color: "white"
+                    font.pixelSize: 18
+                    anchors.centerIn: parent
+                }
+
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: saveAndClose()
+                }
+            }
+
+            Item { height: 40; width: 1 }
+        }
+    }
+
+    function saveAndClose() {
+        var timeStr = hourText.text + ":" + minuteText.text
+
+        var alarmModel = null
+        var obj = root.parent
+        while (obj) {
+            if (obj.alarmModel) {
+                alarmModel = obj.alarmModel
+                break
+            }
+            obj = obj.parent
+        }
+
+        if (alarmModel) {
+            if (editIndex === -1) {
+                alarmModel.append({
+                    time: timeStr,
+                    enabled: alarmEnabled,
+                    puzzleType: puzzleType,
+                    melodyUrl: melodyUrl,
+                    melodyName: melodyName,
+                    vibrationPattern: vibrationPattern,
+                    duration: duration
+                })
+            } else {
+                alarmModel.setProperty(editIndex, "time", timeStr)
+                alarmModel.setProperty(editIndex, "puzzleType", puzzleType)
+                alarmModel.setProperty(editIndex, "melodyUrl", melodyUrl)
+                alarmModel.setProperty(editIndex, "melodyName", melodyName)
+                alarmModel.setProperty(editIndex, "vibrationPattern", vibrationPattern)
+                alarmModel.setProperty(editIndex, "duration", duration)
+            }
+        }
+
+        root.closePage()
+    }
 
     function getPuzzleName(type) {
         var names = {
@@ -29,7 +449,7 @@ Rectangle {
             "color": "Найди цвет",
             "memory": "Повтори последовательность"
         }
-        return names[type] !== undefined ? names[type] : type
+        return names[type] || type
     }
 
     function getVibrationName(pattern) {
@@ -40,7 +460,7 @@ Rectangle {
             "pulse": "Пульсирующая",
             "double": "Двойная"
         }
-        return names[pattern] !== undefined ? names[pattern] : pattern
+        return names[pattern] || pattern
     }
 
     function getDurationName(dur) {
@@ -49,17 +469,6 @@ Rectangle {
             "once": "Один раз",
             "infinite": "Бесконечно"
         }
-        return names[dur] !== undefined ? names[dur] : dur
-    }
-
-    // Компоненты должны быть объявлены правильно
-    Component {
-        id: settingRowComponent
-        SettingRow {}
-    }
-
-    Component {
-        id: settingRowWithSwitchComponent
-        SettingRowWithSwitch {}
+        return names[dur] || dur
     }
 }

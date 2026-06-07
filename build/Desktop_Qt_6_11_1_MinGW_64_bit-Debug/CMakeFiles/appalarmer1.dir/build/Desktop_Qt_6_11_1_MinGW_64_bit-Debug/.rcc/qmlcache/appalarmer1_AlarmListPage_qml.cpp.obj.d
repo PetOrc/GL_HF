@@ -367,6 +367,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
  D:/Qt/6.11.1/mingw_64/include/QtCore/qspan.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20iterator.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qloggingcategory.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsengine.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsmanagedvalue.h \

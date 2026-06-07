@@ -48,11 +48,13 @@ Rectangle {
         Item { width: parent.width - 200 - (root.melodyName !== "По умолчанию" ? 100 : 0); height: 1 }
 
         CustomSwitch {
+            id: alarmSwitch
             checked: root.alarmEnabled
             anchors.verticalCenter: parent.verticalCenter
-            onToggled: root.alarmEnabled = newState
+            onToggled: function(newState) {
+                root.alarmEnabled = newState
+            }
         }
-
         CustomButton {
             iconType: "delete"
             width: 36
