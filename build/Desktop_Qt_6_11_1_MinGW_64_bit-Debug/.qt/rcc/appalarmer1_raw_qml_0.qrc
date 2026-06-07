@@ -4,6 +4,25 @@
     <file alias="AlarmModel.qml">D:/alarmer1/AlarmModel.qml</file>
     <file alias="AlarmItem.qml">D:/alarmer1/AlarmItem.qml</file>
     <file alias="AlarmRingDialog.qml">D:/alarmer1/AlarmRingDialog.qml</file>
+    <file alias="CustomSwitch.qml">D:/alarmer1/CustomSwitch.qml</file>
+    <file alias="CustomButton.qml">D:/alarmer1/CustomButton.qml</file>
+    <file alias="TimeDisplay.qml">D:/alarmer1/TimeDisplay.qml</file>
+    <file alias="NextAlarmInfo.qml">D:/alarmer1/NextAlarmInfo.qml</file>
+    <file alias="NavigationBar.qml">D:/alarmer1/NavigationBar.qml</file>
+    <file alias="SettingRow.qml">D:/alarmer1/SettingRow.qml</file>
+    <file alias="SettingRowWithSwitch.qml">D:/alarmer1/SettingRowWithSwitch.qml</file>
+    <file alias="AlarmListPage.qml">D:/alarmer1/AlarmListPage.qml</file>
+    <file alias="AlarmEditPage.qml">D:/alarmer1/AlarmEditPage.qml</file>
+    <file alias="PuzzlePages.qml">D:/alarmer1/PuzzlePages.qml</file>
+    <file alias="MelodyPickerPage.qml">D:/alarmer1/MelodyPickerPage.qml</file>
+    <file alias="PlaylistEditPage.qml">D:/alarmer1/PlaylistEditPage.qml</file>
+    <file alias="VibrationPickerPage.qml">D:/alarmer1/VibrationPickerPage.qml</file>
+    <file alias="DurationPickerPage.qml">D:/alarmer1/DurationPickerPage.qml</file>
+    <file alias="MelodyModel.qml">D:/alarmer1/MelodyModel.qml</file>
+    <file alias="PlaylistModel.qml">D:/alarmer1/PlaylistModel.qml</file>
+    <file alias="VibrationModel.qml">D:/alarmer1/VibrationModel.qml</file>
+    <file alias="MelodyItem.qml">D:/alarmer1/MelodyItem.qml</file>
+    <file alias="PlaylistItem.qml">D:/alarmer1/PlaylistItem.qml</file>
   </qresource>
 </RCC>
 

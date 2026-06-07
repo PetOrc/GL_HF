@@ -7,10 +7,10 @@
                     "entries": [
                         {
                             "codegenResult": 0,
-                            "column": 12,
+                            "column": 20,
                             "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 11,
+                            "functionName": "onClicked",
+                            "line": 21,
                             "message": ""
                         },
                         {
@@ -18,15 +18,15 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 17,
+                            "line": 20,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 19,
+                            "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 22,
+                            "functionName": "fill",
+                            "line": 25,
                             "message": ""
                         },
                         {
@@ -34,63 +34,87 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 25,
+                            "line": 30,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 20,
+                            "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 29,
+                            "functionName": "text",
+                            "line": 34,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 37,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 41,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "visible",
+                            "line": 44,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 23,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 48,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "checked",
-                            "line": 34,
-                            "message": "Could not find property \"checked\"."
+                            "line": 51,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onToggled",
-                            "line": 35,
-                            "message": "Could not find signal \"toggled\"."
+                            "line": 53,
+                            "message": "Cannot access value for name newState"
                         },
                         {
                             "codegenResult": 0,
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 45,
+                            "line": 52,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 35,
-                            "durationMicroseconds": 0,
-                            "functionName": "centerIn",
-                            "line": 51,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
+                            "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 56,
+                            "line": 62,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 31,
+                            "column": 37,
                             "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 55,
+                            "functionName": "verticalCenter",
+                            "line": 61,
                             "message": ""
                         }
                     ],

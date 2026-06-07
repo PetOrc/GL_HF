@@ -20,12 +20,31 @@ qt_add_qml_module(appalarmer1
         AlarmModel.qml
         AlarmItem.qml
         AlarmRingDialog.qml
+        CustomSwitch.qml
+        CustomButton.qml
+        TimeDisplay.qml
+        NextAlarmInfo.qml
+        NavigationBar.qml
+        SettingRow.qml
+        SettingRowWithSwitch.qml
+        AlarmListPage.qml
+        AlarmEditPage.qml
+        PuzzlePages.qml
+        MelodyPickerPage.qml
+        PlaylistEditPage.qml
+        VibrationPickerPage.qml
+        DurationPickerPage.qml
+        MelodyModel.qml
+        PlaylistModel.qml
+        VibrationModel.qml
+        MelodyItem.qml
+        PlaylistItem.qml
 )
 
-# Добавляем звук в ресурсы
 qt_add_resources(appalarmer1 "sounds"
     FILES
         sounds/alarm.mp3
+        sounds/default_alarm.mp3
 )
 
 set_target_properties(appalarmer1 PROPERTIES

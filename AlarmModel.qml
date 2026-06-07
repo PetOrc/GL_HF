@@ -17,13 +17,22 @@ ListModel {
 
         root.append({
             "time": timeStr,
-            "enabled": true
+            "enabled": true,
+            "puzzleType": "slide",
+            "melodyUrl": "qrc:/sounds/default_alarm.mp3",
+            "melodyName": "По умолчанию",
+            "vibrationPattern": "default",
+            "duration": "until_stop"
         })
     }
 
     // Тестовые данные
     Component.onCompleted: {
-        root.append({"time": "07:30", "enabled": true})
-        root.append({"time": "09:00", "enabled": false})
+        root.append({"time": "07:30", "enabled": true, "puzzleType": "slide",
+                    "melodyUrl": "qrc:/sounds/default_alarm.mp3", "melodyName": "По умолчанию",
+                    "vibrationPattern": "default", "duration": "until_stop"})
+        root.append({"time": "09:00", "enabled": false, "puzzleType": "math",
+                    "melodyUrl": "qrc:/sounds/default_alarm.mp3", "melodyName": "По умолчанию",
+                    "vibrationPattern": "short", "duration": "once"})
     }
 }

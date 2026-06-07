@@ -1,7 +1,7 @@
 import QtQuick
 import QtQuick.Window
 import QtQuick.Controls
-import QtQuick.Dialogs
+import QtQuick.Controls.Material
 import alarmer1
 
 Window {
@@ -10,73 +10,124 @@ Window {
     height: 600
     visible: true
     title: "Будильник"
-    color: "#0f1115"
+    color: "#0a1a14"
+    Material.theme: Material.Dark
+    Material.accent: Material.Green
 
     property var alarmPlayer: null
+    property string currentPage: "list"
+    property var stackDepth: []
 
-    // Список будильников
-    ListView {
-        id: listView
-        objectName: "listView"
+    // Стек навигации
+    function pushPage(page, params) {
+        stackDepth.push({page: currentPage, params: currentPageParams})
+        currentPage = page
+        currentPageParams = params || {}
+        pageLoader.sourceComponent = getPageComponent(page)
+        pageLoader.item.params = currentPageParams
+        pageLoader.item.openPage.connect(pushPage)
+        pageLoader.item.closePage.connect(popPage)
+    }
+
+    function popPage() {
+        if (stackDepth.length > 0) {
+            var prev = stackDepth.pop()
+            currentPage = prev.page
+            currentPageParams = prev.params
+            pageLoader.sourceComponent = getPageComponent(currentPage)
+            pageLoader.item.params = currentPageParams
+            pageLoader.item.openPage.connect(pushPage)
+            pageLoader.item.closePage.connect(popPage)
+        }
+    }
+
+    function getPageComponent(page) {
+        switch(page) {
+            case "list": return alarmListPage
+            case "edit": return alarmEditPage
+            case "puzzle": return puzzlePages
+            case "melody": return melodyPickerPage
+            case "playlist": return playlistEditPage
+            case "vibration": return vibrationPickerPage
+            case "duration": return durationPickerPage
+            default: return alarmListPage
+        }
+    }
+
+    Component {
+        id: alarmListPage
+        AlarmListPage { width: root.width; height: root.height }
+    }
+
+    Component {
+        id: alarmEditPage
+        AlarmEditPage { width: root.width; height: root.height }
+    }
+
+    Component {
+        id: puzzlePages
+        PuzzlePages { width: root.width; height: root.height }
+    }
+
+    Component {
+        id: melodyPickerPage
+        MelodyPickerPage { width: root.width; height: root.height }
+    }
+
+    Component {
+        id: playlistEditPage
+        PlaylistEditPage { width: root.width; height: root.height }
+    }
+
+    Component {
+        id: vibrationPickerPage
+        VibrationPickerPage { width: root.width; height: root.height }
+    }
+
+    Component {
+        id: durationPickerPage
+        DurationPickerPage { width: root.width; height: root.height }
+    }
+
+    Loader {
+        id: pageLoader
         anchors.fill: parent
-        anchors.margins: 16
-        spacing: 16
-        model: AlarmModel {}
-        delegate: AlarmItem {
-            width: ListView.view.width
-            alarmTime: model.time
-            alarmEnabled: model.enabled
-            onRemove: {
-                model.remove(index)
-            }
-        }
+        sourceComponent: alarmListPage
     }
 
-    // Кнопка добавления
-    Rectangle {
-        width: 60
-        height: 60
-        radius: 30
-        color: "#3d6b57"
-        anchors.bottom: parent.bottom
-        anchors.right: parent.right
-        anchors.margins: 20
-
-        Text {
-            text: "+"
-            color: "white"
-            font.pixelSize: 40
-            anchors.centerIn: parent
-        }
-
-        MouseArea {
-            anchors.fill: parent
-            onClicked: {
-                listView.model.addAlarm()
-            }
-        }
+    // Таймер проверки будильников
+    Timer {
+        id: checkTimer
+        interval: 1000
+        running: true
+        repeat: true
+        onTriggered: checkAlarms()
     }
 
-    // Функция проверки будильников
-    function checkAlarms(player) {
+    function checkAlarms() {
         var now = new Date()
-        var currentTime = String(now.getHours()).padStart(2, '0') + ":" + String(now.getMinutes()).padStart(2, '0')
+        var currentTime = String(now.getHours()).padStart(2, '0') + ":" +
+                          String(now.getMinutes()).padStart(2, '0')
 
-        for (var i = 0; i < listView.model.count; i++) {
-            var item = listView.model.get(i)
+        var alarmModel = pageLoader.item.alarmModel
+        if (!alarmModel) return
+
+        for (var i = 0; i < alarmModel.count; i++) {
+            var item = alarmModel.get(i)
             if (item.enabled && item.time === currentTime) {
-                console.log("🔔 БУДИЛЬНИК СРАБОТАЛ! Время:", currentTime)
-                alarmPlayer = player
-                player.play()
+                console.log("🔔 ALARM! Time:", currentTime)
+                alarmPlayer = appPlayer
+                appPlayer.setSource(item.melodyUrl || "qrc:/sounds/default_alarm.mp3")
+                appPlayer.play()
                 alarmRingDialog.open()
                 break
             }
         }
     }
 
-    // Диалог срабатывания
     AlarmRingDialog {
         id: alarmRingDialog
+        puzzleType: pageLoader.item ? pageLoader.item.puzzleType : "slide"
         onAccepted: {
             if (alarmPlayer) {
                 alarmPlayer.stop()

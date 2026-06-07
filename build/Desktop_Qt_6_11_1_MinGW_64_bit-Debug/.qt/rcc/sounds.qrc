@@ -1,6 +1,7 @@
 <RCC>
   <qresource prefix="/">
     <file alias="sounds/alarm.mp3">D:/alarmer1/sounds/alarm.mp3</file>
+    <file alias="sounds/default_alarm.mp3">D:/alarmer1/sounds/default_alarm.mp3</file>
   </qresource>
 </RCC>
 

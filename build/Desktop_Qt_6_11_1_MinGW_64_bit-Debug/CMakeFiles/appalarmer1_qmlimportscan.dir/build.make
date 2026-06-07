@@ -75,6 +75,25 @@ CMakeFiles/appalarmer1_qmlimportscan: .qt/qml_imports/appalarmer1_build.cmake
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmModel.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmItem.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmRingDialog.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/CustomSwitch.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/CustomButton.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/TimeDisplay.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/NextAlarmInfo.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/NavigationBar.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/SettingRow.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/SettingRowWithSwitch.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmListPage.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmEditPage.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/PuzzlePages.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/MelodyPickerPage.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/PlaylistEditPage.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/VibrationPickerPage.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/DurationPickerPage.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/MelodyModel.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/PlaylistModel.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/VibrationModel.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/MelodyItem.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/PlaylistItem.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appalarmer1"
 	cd /d D:\alarmer1 && call D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlimportscanner.exe @D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/qml_imports/appalarmer1_build.rsp
 

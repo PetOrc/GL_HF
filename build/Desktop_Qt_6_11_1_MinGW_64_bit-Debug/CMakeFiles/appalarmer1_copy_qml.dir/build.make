@@ -72,6 +72,25 @@ CMakeFiles/appalarmer1_copy_qml: .qt/appalarmer1_qml.txt
 .qt/appalarmer1_qml.txt: D:/alarmer1/AlarmModel.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/AlarmItem.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/AlarmRingDialog.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/CustomSwitch.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/CustomButton.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/TimeDisplay.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/NextAlarmInfo.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/NavigationBar.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/SettingRow.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/SettingRowWithSwitch.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/AlarmListPage.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/AlarmEditPage.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/PuzzlePages.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/MelodyPickerPage.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/PlaylistEditPage.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/VibrationPickerPage.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/DurationPickerPage.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/MelodyModel.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/PlaylistModel.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/VibrationModel.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/MelodyItem.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/PlaylistItem.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appalarmer1 qml sources into build dir"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/appalarmer1_qml.cmake -P D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

@@ -1,0 +1,11 @@
+<RCC>
+  <qresource prefix="/qt/qml/alarmer1/">
+    <file alias="qml/components/qmldir">D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qml/components/qmldir</file>
+    <file alias="qml/views/qmldir">D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qml/views/qmldir</file>
+    <file alias="qml/models/qmldir">D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qml/models/qmldir</file>
+    <file alias="qml/dialogs/qmldir">D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qml/dialogs/qmldir</file>
+    <file alias="qml/items/qmldir">D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qml/items/qmldir</file>
+    <file alias="qml/qmldir">D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qml/qmldir</file>
+  </qresource>
+</RCC>
+

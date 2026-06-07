@@ -70,6 +70,25 @@ CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/Main.qml
 CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/AlarmModel.qml
 CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/AlarmItem.qml
 CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/AlarmRingDialog.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/CustomSwitch.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/CustomButton.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/TimeDisplay.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/NextAlarmInfo.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/NavigationBar.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/SettingRow.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/SettingRowWithSwitch.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/AlarmListPage.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/AlarmEditPage.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/PuzzlePages.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/MelodyPickerPage.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/PlaylistEditPage.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/VibrationPickerPage.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/DurationPickerPage.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/MelodyModel.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/PlaylistModel.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/VibrationModel.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/MelodyItem.qml
+CMakeFiles/appalarmer1_qmllint_json: D:/alarmer1/PlaylistItem.qml
 CMakeFiles/appalarmer1_qmllint_json: .rcc/qmllint/appalarmer1_json.rsp
 	cd /d D:\alarmer1 && call D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmllint.exe @D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmllint/appalarmer1_json.rsp
 

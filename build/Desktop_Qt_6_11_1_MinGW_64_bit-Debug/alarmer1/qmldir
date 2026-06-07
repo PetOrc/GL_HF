@@ -5,5 +5,24 @@ Main 254.0 Main.qml
 AlarmModel 254.0 AlarmModel.qml
 AlarmItem 254.0 AlarmItem.qml
 AlarmRingDialog 254.0 AlarmRingDialog.qml
+CustomSwitch 254.0 CustomSwitch.qml
+CustomButton 254.0 CustomButton.qml
+TimeDisplay 254.0 TimeDisplay.qml
+NextAlarmInfo 254.0 NextAlarmInfo.qml
+NavigationBar 254.0 NavigationBar.qml
+SettingRow 254.0 SettingRow.qml
+SettingRowWithSwitch 254.0 SettingRowWithSwitch.qml
+AlarmListPage 254.0 AlarmListPage.qml
+AlarmEditPage 254.0 AlarmEditPage.qml
+PuzzlePages 254.0 PuzzlePages.qml
+MelodyPickerPage 254.0 MelodyPickerPage.qml
+PlaylistEditPage 254.0 PlaylistEditPage.qml
+VibrationPickerPage 254.0 VibrationPickerPage.qml
+DurationPickerPage 254.0 DurationPickerPage.qml
+MelodyModel 254.0 MelodyModel.qml
+PlaylistModel 254.0 PlaylistModel.qml
+VibrationModel 254.0 VibrationModel.qml
+MelodyItem 254.0 MelodyItem.qml
+PlaylistItem 254.0 PlaylistItem.qml
 depends QtQuick
 
