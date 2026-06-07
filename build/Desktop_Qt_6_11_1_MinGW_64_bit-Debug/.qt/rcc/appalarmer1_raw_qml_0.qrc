@@ -1,0 +1,9 @@
+<RCC>
+  <qresource prefix="/qt/qml/alarmer1/">
+    <file alias="Main.qml">D:/alarmer1/Main.qml</file>
+    <file alias="AlarmModel.qml">D:/alarmer1/AlarmModel.qml</file>
+    <file alias="AlarmItem.qml">D:/alarmer1/AlarmItem.qml</file>
+    <file alias="AlarmRingDialog.qml">D:/alarmer1/AlarmRingDialog.qml</file>
+  </qresource>
+</RCC>
+

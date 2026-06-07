@@ -1,0 +1,47 @@
+cmake_minimum_required(VERSION 3.16)
+
+project(alarmer1 VERSION 0.1 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(QT_QML_GENERATE_QMLLS_INI ON)
+
+find_package(Qt6 REQUIRED COMPONENTS Quick Multimedia)
+
+qt_standard_project_setup(REQUIRES 6.8)
+
+qt_add_executable(appalarmer1
+    main.cpp
+)
+
+qt_add_qml_module(appalarmer1
+    URI alarmer1
+    QML_FILES
+        Main.qml
+        AlarmModel.qml
+        AlarmItem.qml
+        AlarmRingDialog.qml
+)
+
+# Добавляем звук в ресурсы
+qt_add_resources(appalarmer1 "sounds"
+    FILES
+        sounds/alarm.mp3
+)
+
+set_target_properties(appalarmer1 PROPERTIES
+    MACOSX_BUNDLE_BUNDLE_VERSION ${PROJECT_VERSION}
+    MACOSX_BUNDLE_SHORT_VERSION_STRING ${PROJECT_VERSION_MAJOR}.${PROJECT_VERSION_MINOR}
+    MACOSX_BUNDLE TRUE
+    WIN32_EXECUTABLE TRUE
+)
+
+target_link_libraries(appalarmer1
+    PRIVATE Qt6::Quick
+    PRIVATE Qt6::Multimedia
+)
+
+install(TARGETS appalarmer1
+    BUNDLE DESTINATION .
+    LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}
+    RUNTIME DESTINATION ${CMAKE_INSTALL_BINDIR}
+)

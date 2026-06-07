@@ -1,0 +1,10 @@
+--resource
+D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc
+--resource
+D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc
+--resource
+D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc
+/qt/qml/alarmer1/Main.qml
+/qt/qml/alarmer1/AlarmModel.qml
+/qt/qml/alarmer1/AlarmItem.qml
+/qt/qml/alarmer1/AlarmRingDialog.qml
