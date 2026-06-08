@@ -29,27 +29,25 @@ Column {
         onTriggered: updateNextAlarm()
     }
 
-    onAlarmModelChanged: {
-        updateNextAlarm()
-    }
-
     function updateNextAlarm() {
-        if (!alarmModel) return
+        if (!root.alarmModel || root.alarmModel.count === 0) {
+            nextAlarmText.text = "Нет будильников"
+            return
+        }
 
         var now = new Date()
         var currentMinutes = now.getHours() * 60 + now.getMinutes()
         var nextTime = null
         var nextDiff = Infinity
 
-        for (var i = 0; i < alarmModel.count; i++) {
-            var item = alarmModel.get(i)
+        for (var i = 0; i < root.alarmModel.count; i++) {
+            var item = root.alarmModel.get(i)
             if (!item.enabled) continue
-
-            var timeParts = item.time.split(":")
-            var alarmMinutes = parseInt(timeParts[0]) * 60 + parseInt(timeParts[1])
+            var parts = item.time.split(":")
+            if (parts.length < 2) continue
+            var alarmMinutes = parseInt(parts[0]) * 60 + parseInt(parts[1])
             var diff = alarmMinutes - currentMinutes
-            if (diff < 0) diff += 24 * 60
-
+            if (diff < 0) diff += 1440
             if (diff < nextDiff) {
                 nextDiff = diff
                 nextTime = item.time
@@ -57,16 +55,12 @@ Column {
         }
 
         if (nextTime) {
-            nextAlarmText.text = nextTime + " (через " + formatTime(nextDiff) + ")"
+            var hours = Math.floor(nextDiff / 60)
+            var mins = nextDiff % 60
+            var timeText = hours > 0 ? hours + " ч " + mins + " мин" : mins + " мин"
+            nextAlarmText.text = nextTime + " (через " + timeText + ")"
         } else {
             nextAlarmText.text = "Нет будильников"
         }
-    }
-
-    function formatTime(minutes) {
-        var hours = Math.floor(minutes / 60)
-        var mins = minutes % 60
-        if (hours > 0) return hours + " ч " + mins + " мин"
-        return mins + " мин"
     }
 }

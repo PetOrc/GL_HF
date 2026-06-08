@@ -972,6 +972,30 @@ build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.s
 
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.obj: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.obj
+
+# target to build an object file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj
+
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.i: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.i
+
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.s: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.s
+
 build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.obj: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj
 .PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.obj
 
@@ -1019,6 +1043,30 @@ build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_
 build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.s
+
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.obj: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.obj
+
+# target to build an object file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj
+
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.i: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.i
+
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.s: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.s
 
 build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.obj: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.obj
 .PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.obj
@@ -1241,12 +1289,18 @@ help:
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.obj
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.i
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.s
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.obj
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.i
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.s
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.obj
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.i
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.s
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.obj
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.i
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.s
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.obj
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.i
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.s
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.obj
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.i
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.s

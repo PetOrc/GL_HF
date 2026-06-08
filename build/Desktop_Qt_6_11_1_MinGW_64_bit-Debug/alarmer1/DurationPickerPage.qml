@@ -11,7 +11,7 @@ Rectangle {
     property var durations: [
         { name: "До выключения", value: "until_stop", desc: "Будильник будет звонить, пока вы не выключите" },
         { name: "Один раз", value: "once", desc: "Мелодия прозвучит один раз" },
-        { name: "Бесконечно", value: "infinite", desc: "Мелодия будет повторяться бесконечно" }
+        { name: "Пользовательская", value: "custom", desc: "Задайте длительность самостоятельно" }
     ]
 
     NavigationBar {
@@ -22,16 +22,17 @@ Rectangle {
     ListView {
         anchors.fill: parent
         anchors.topMargin: 60
+        anchors.leftMargin: 20
+        anchors.rightMargin: 20
         spacing: 8
         clip: true
 
         model: durations
         delegate: Rectangle {
-            width: parent.width - 40
+            width: parent.width
             height: 70
             radius: 12
             color: currentDuration === modelData.value ? "#2a4a3a" : "#1a2a24"
-            x: 20
 
             Column {
                 anchors.fill: parent

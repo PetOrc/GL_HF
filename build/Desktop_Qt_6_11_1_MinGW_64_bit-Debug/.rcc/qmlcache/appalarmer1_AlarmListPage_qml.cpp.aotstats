@@ -10,7 +10,31 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "params",
-                            "line": 10,
+                            "line": 9,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "onRowsInserted",
+                            "line": 16,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "onRowsRemoved",
+                            "line": 17,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "onDataChanged",
+                            "line": 18,
                             "message": ""
                         },
                         {
@@ -18,15 +42,15 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 18,
+                            "line": 22,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 39,
+                            "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 23,
+                            "line": 26,
                             "message": ""
                         },
                         {
@@ -34,7 +58,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "alarmModel",
-                            "line": 28,
+                            "line": 30,
                             "message": ""
                         },
                         {
@@ -42,23 +66,23 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 27,
+                            "line": 29,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 20,
+                            "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 32,
+                            "line": 33,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 26,
+                            "column": 91,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 41,
+                            "line": 34,
                             "message": ""
                         },
                         {
@@ -66,7 +90,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 45,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -74,7 +98,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 46,
+                            "line": 39,
                             "message": ""
                         },
                         {
@@ -82,7 +106,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 49,
+                            "line": 42,
                             "message": ""
                         },
                         {
@@ -90,7 +114,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 51,
+                            "line": 44,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -98,7 +122,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "alarmTime",
-                            "line": 52,
+                            "line": 45,
                             "message": "Cannot access value for name model"
                         },
                         {
@@ -106,7 +130,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "alarmEnabled",
-                            "line": 53,
+                            "line": 46,
                             "message": "Cannot access value for name model"
                         },
                         {
@@ -114,7 +138,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "puzzleType",
-                            "line": 54,
+                            "line": 47,
                             "message": "Cannot access value for name model"
                         },
                         {
@@ -122,31 +146,23 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "melodyName",
-                            "line": 55,
+                            "line": 48,
                             "message": "Cannot access value for name model"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 35,
+                            "column": 28,
                             "durationMicroseconds": 0,
-                            "functionName": "vibrationPattern",
-                            "line": 56,
-                            "message": "Cannot access value for name model"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 27,
-                            "durationMicroseconds": 0,
-                            "functionName": "duration",
-                            "line": 57,
-                            "message": "Cannot access value for name model"
+                            "functionName": "itemIndex",
+                            "line": 49,
+                            "message": "Cannot access value for name index"
                         },
                         {
                             "codegenResult": 2,
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "onRemove",
-                            "line": 58,
+                            "line": 50,
                             "message": "Cannot access value for name alarmModel"
                         },
                         {
@@ -154,7 +170,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "onEdit",
-                            "line": 59,
+                            "line": 53,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -162,7 +178,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 80,
+                            "line": 74,
                             "message": ""
                         },
                         {
@@ -170,7 +186,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 77,
+                            "line": 71,
                             "message": ""
                         },
                         {
@@ -178,7 +194,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 78,
+                            "line": 72,
                             "message": ""
                         },
                         {
@@ -186,7 +202,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 100,
+                            "line": 88,
                             "message": ""
                         },
                         {
@@ -194,7 +210,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 97,
+                            "line": 85,
                             "message": ""
                         },
                         {
@@ -202,7 +218,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 98,
+                            "line": 86,
                             "message": ""
                         }
                     ],

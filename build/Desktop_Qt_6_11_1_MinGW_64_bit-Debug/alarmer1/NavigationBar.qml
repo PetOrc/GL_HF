@@ -9,26 +9,22 @@ Rectangle {
     property string title: "Заголовок"
     signal backClicked()
 
-    Row {
-        anchors.fill: parent
-        anchors.margins: 16
+    // Убираем Row, используем позиционирование через anchors
+    CustomButton {
+        iconType: "back"
+        width: 40
+        height: 40
+        anchors.left: parent.left
+        anchors.leftMargin: 16
+        anchors.verticalCenter: parent.verticalCenter
+        onClicked: root.backClicked()
+    }
 
-        CustomButton {
-            iconType: "back"
-            width: 40
-            height: 40
-            anchors.verticalCenter: parent.verticalCenter
-            onClicked: root.backClicked()
-        }
-
-        Text {
-            text: root.title
-            color: "#ffffff"
-            font.pixelSize: 22
-            font.weight: Font.Medium
-            anchors.verticalCenter: parent.verticalCenter
-            anchors.left: parent.left
-            anchors.leftMargin: 56
-        }
+    Text {
+        text: root.title
+        color: "#ffffff"
+        font.pixelSize: 22
+        font.weight: Font.Medium
+        anchors.centerIn: parent
     }
 }

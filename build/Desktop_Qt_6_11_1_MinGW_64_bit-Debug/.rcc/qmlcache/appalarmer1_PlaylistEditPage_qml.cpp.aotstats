@@ -35,35 +35,43 @@
                             "durationMicroseconds": 0,
                             "functionName": "playlistMelodies",
                             "line": 12,
-                            "message": "Cannot generate efficient code for storing an array in a non-sequence type"
+                            "message": "Cannot load property playlistMelodies from PlaylistEditPage::params with type QVariant."
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 16,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 19,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 24,
                             "durationMicroseconds": 0,
-                            "functionName": "onBackClicked",
-                            "line": 21,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 25,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 20,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
+                            "functionName": "onClicked",
                             "line": 30,
                             "message": ""
                         },
                         {
+                            "codegenResult": 0,
+                            "column": 27,
+                            "durationMicroseconds": 0,
+                            "functionName": "left",
+                            "line": 27,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 29,
+                            "message": ""
+                        },
+                        {
                             "codegenResult": 2,
-                            "column": 23,
+                            "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
                             "line": 35,
@@ -71,7 +79,7 @@
                         },
                         {
                             "codegenResult": 2,
-                            "column": 32,
+                            "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onTextChanged",
                             "line": 40,
@@ -79,7 +87,7 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 30,
+                            "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
                             "line": 38,
@@ -87,90 +95,122 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 35,
+                            "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
                             "line": 39,
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
-                            "column": 20,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 45,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 21,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 46,
-                            "message": ""
-                        },
-                        {
                             "codegenResult": 2,
-                            "column": 20,
+                            "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 49,
+                            "line": 52,
                             "message": "Cannot access value for name playlistMelodies"
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 24,
+                            "codegenResult": 0,
+                            "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 51,
-                            "message": "Cannot access value for name root"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "melodyName",
-                            "line": 53,
-                            "message": "Cannot access value for name model"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 33,
-                            "durationMicroseconds": 0,
-                            "functionName": "melodyDuration",
-                            "line": 54,
-                            "message": "Cannot access value for name model"
+                            "functionName": "fill",
+                            "line": 47,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 29,
+                            "column": 20,
                             "durationMicroseconds": 0,
-                            "functionName": "onSelected",
+                            "functionName": "width",
                             "line": 55,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 34,
+                            "codegenResult": 0,
+                            "column": 31,
                             "durationMicroseconds": 0,
-                            "functionName": "onPlayRequested",
-                            "line": 56,
+                            "functionName": "fill",
+                            "line": 62,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 72,
+                            "message": "Cannot access value for name playlistMelodies"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 71,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 79,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 82,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 87,
+                            "message": "Cannot access value for name model"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 93,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 100,
                             "message": "Cannot access value for name previewPlayer"
                         },
                         {
                             "codegenResult": 0,
+                            "column": 45,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 99,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 69,
-                            "message": ""
+                            "line": 115,
+                            "message": "Cannot access value for name playlistId"
                         },
                         {
                             "codegenResult": 0,
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 66,
+                            "line": 112,
                             "message": ""
                         },
                         {
@@ -178,23 +218,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 67,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 25,
-                            "durationMicroseconds": 0,
-                            "functionName": "bottom",
-                            "line": 78,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "left",
-                            "line": 79,
+                            "line": 113,
                             "message": ""
                         }
                     ],

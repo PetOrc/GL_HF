@@ -30,28 +30,17 @@ Rectangle {
             }
         }
 
-        Column {
+        Text {
+            text: root.melodyName
+            color: root.isSelected ? "#5a9b7f" : "#ffffff"
+            font.pixelSize: 16
             anchors.verticalCenter: parent.verticalCenter
-            spacing: 4
-
-            Text {
-                text: root.melodyName
-                color: root.isSelected ? "#5a9b7f" : "#ffffff"
-                font.pixelSize: 16
-            }
-
-            Text {
-                text: root.melodyDuration
-                color: "#8a9b95"
-                font.pixelSize: 12
-                visible: root.melodyDuration !== ""
-            }
         }
 
         Item { width: parent.width - 200; height: 1 }
 
         Text {
-            text: root.melodyDuration !== "" ? root.melodyDuration : ""
+            text: root.melodyDuration
             color: "#8a9b95"
             font.pixelSize: 14
             anchors.verticalCenter: parent.verticalCenter

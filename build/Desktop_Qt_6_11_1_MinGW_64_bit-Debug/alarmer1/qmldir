@@ -24,5 +24,7 @@ PlaylistModel 254.0 PlaylistModel.qml
 VibrationModel 254.0 VibrationModel.qml
 MelodyItem 254.0 MelodyItem.qml
 PlaylistItem 254.0 PlaylistItem.qml
+PuzzleSelectionScreen 254.0 PuzzleSelectionScreen.qml
+SettingsScreen 254.0 SettingsScreen.qml
 depends QtQuick
 

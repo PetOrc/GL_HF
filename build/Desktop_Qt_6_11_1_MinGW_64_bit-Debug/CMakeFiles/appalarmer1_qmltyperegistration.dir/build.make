@@ -78,6 +78,7 @@ appalarmer1_qmltyperegistrations.cpp: D:/Qt/6.11.1/mingw_64/metatypes/qt6quick_m
 appalarmer1_qmltyperegistrations.cpp: D:/Qt/6.11.1/mingw_64/metatypes/qt6gui_metatypes.json
 appalarmer1_qmltyperegistrations.cpp: D:/Qt/6.11.1/mingw_64/metatypes/qt6opengl_metatypes.json
 appalarmer1_qmltyperegistrations.cpp: D:/Qt/6.11.1/mingw_64/metatypes/qt6multimedia_metatypes.json
+appalarmer1_qmltyperegistrations.cpp: D:/Qt/6.11.1/mingw_64/metatypes/qt6quickcontrols2_metatypes.json
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic QML type registration for target appalarmer1"
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmltyperegistrar.exe --generate-qmltypes=D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/appalarmer1.qmltypes --import-name=alarmer1 --major-version=254 --minor-version=254 @D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/qmltypes/appalarmer1_foreign_types.txt -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_qmltyperegistrations.cpp D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/meta_types/qt6appalarmer1_metatypes.json
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/qmltypes

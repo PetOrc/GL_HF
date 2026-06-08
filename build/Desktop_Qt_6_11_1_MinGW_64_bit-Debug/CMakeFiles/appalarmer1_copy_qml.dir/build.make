@@ -91,6 +91,8 @@ CMakeFiles/appalarmer1_copy_qml: .qt/appalarmer1_qml.txt
 .qt/appalarmer1_qml.txt: D:/alarmer1/VibrationModel.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/MelodyItem.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/PlaylistItem.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/PuzzleSelectionScreen.qml
+.qt/appalarmer1_qml.txt: D:/alarmer1/SettingsScreen.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appalarmer1 qml sources into build dir"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/appalarmer1_qml.cmake -P D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

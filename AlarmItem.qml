@@ -12,49 +12,54 @@ Rectangle {
     property string melodyName: "По умолчанию"
     property string vibrationPattern: "default"
     property string duration: "until_stop"
+    property int itemIndex: 0
 
     signal remove()
     signal edit()
-
-    MouseArea {
-        anchors.fill: parent
-        onClicked: root.edit()
-    }
 
     Row {
         anchors.fill: parent
         anchors.margins: 16
         spacing: 12
 
+        // Область для клика (время + название мелодии)
         Column {
             anchors.verticalCenter: parent.verticalCenter
             spacing: 4
-
             Text {
                 text: root.alarmTime
                 color: "white"
                 font.pixelSize: 28
                 font.weight: Font.Medium
             }
-
             Text {
                 text: root.melodyName
                 color: "#8a9b95"
                 font.pixelSize: 12
-                visible: !text.includes("По умолчанию")
+                visible: root.melodyName !== "По умолчанию"
+            }
+            MouseArea {
+                anchors.fill: parent
+                onClicked: root.edit()
             }
         }
 
-        Item { width: parent.width - 200 - (root.melodyName !== "По умолчанию" ? 100 : 0); height: 1 }
+        Item { width: parent.width - 180; height: 1 }
 
+        // Переключатель отдельно
         CustomSwitch {
             id: alarmSwitch
             checked: root.alarmEnabled
             anchors.verticalCenter: parent.verticalCenter
-            onToggled: function(newState) {
-                root.alarmEnabled = newState
+            onToggled: function(state) {
+                root.alarmEnabled = state
+                var listView = root.parent.parent
+                if (listView && listView.model) {
+                    listView.model.setProperty(root.itemIndex, "enabled", state)
+                }
             }
         }
+
         CustomButton {
             iconType: "delete"
             width: 36

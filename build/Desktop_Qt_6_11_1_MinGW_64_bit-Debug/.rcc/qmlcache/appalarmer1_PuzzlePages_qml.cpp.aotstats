@@ -26,7 +26,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "getPuzzleTitle",
-                            "line": 27,
+                            "line": 25,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "getPuzzleComponent",
-                            "line": 38,
+                            "line": 33,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "title",
-                            "line": 16,
+                            "line": 14,
                             "message": "Cannot access value for name currentType"
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onBackClicked",
-                            "line": 17,
+                            "line": 15,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "sourceComponent",
-                            "line": 24,
+                            "line": 22,
                             "message": "Cannot access value for name currentType"
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 22,
+                            "line": 20,
                             "message": ""
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 55,
+                            "line": 47,
                             "message": ""
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 59,
+                            "line": 51,
                             "message": ""
                         },
                         {
@@ -90,39 +90,47 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "x",
-                            "line": 67,
-                            "message": "Cannot load property dragX from ."
+                            "line": 59,
+                            "message": "Cannot load property x from ."
                         },
                         {
                             "codegenResult": 0,
-                            "column": 43,
+                            "column": 93,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 74,
+                            "line": 61,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 29,
+                            "durationMicroseconds": 0,
+                            "functionName": "target",
+                            "line": 66,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 42,
+                            "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "onActiveChanged",
-                            "line": 81,
-                            "message": "Cannot find name puzzleComplete"
+                            "line": 69,
+                            "message": "Cannot access value for name root"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 40,
+                            "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "maximum",
-                            "line": 80,
+                            "line": 68,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 39,
+                            "column": 96,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 95,
+                            "line": 78,
                             "message": ""
                         },
                         {
@@ -130,7 +138,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "correctCode",
-                            "line": 107,
+                            "line": 87,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -138,23 +146,23 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 111,
+                            "line": 90,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 27,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 115,
+                            "line": 91,
                             "message": "Cannot access value for name correctCode"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 47,
+                            "column": 117,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 118,
+                            "line": 91,
                             "message": ""
                         },
                         {
@@ -162,31 +170,31 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 122,
+                            "line": 93,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 39,
+                            "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 136,
+                            "line": 98,
                             "message": "Cannot access value for name enteredCode"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 51,
+                            "column": 150,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 139,
+                            "line": 98,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 47,
+                            "column": 72,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 148,
+                            "line": 103,
                             "message": ""
                         },
                         {
@@ -194,23 +202,23 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 151,
+                            "line": 105,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 39,
+                            "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 159,
+                            "line": 108,
                             "message": "Cannot access value for name modelData"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 51,
+                            "column": 107,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 162,
+                            "line": 108,
                             "message": ""
                         },
                         {
@@ -218,7 +226,7 @@
                             "column": 44,
                             "durationMicroseconds": 1000,
                             "functionName": "onClicked",
-                            "line": 167,
+                            "line": 111,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -226,7 +234,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 166,
+                            "line": 110,
                             "message": ""
                         },
                         {
@@ -234,7 +242,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "currentProblem",
-                            "line": 195,
+                            "line": 132,
                             "message": ""
                         },
                         {
@@ -242,7 +250,7 @@
                             "column": 13,
                             "durationMicroseconds": 0,
                             "functionName": "generateProblem",
-                            "line": 197,
+                            "line": 133,
                             "message": "function without return type annotation returns QVariantMap. This may prevent proper compilation to Cpp."
                         },
                         {
@@ -250,47 +258,47 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 220,
+                            "line": 143,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 27,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 224,
+                            "line": 144,
                             "message": "Cannot access value for name currentProblem"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 47,
+                            "column": 126,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 227,
+                            "line": 144,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 27,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 231,
+                            "line": 145,
                             "message": "Cannot access value for name correctAnswers"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 47,
+                            "column": 142,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 234,
+                            "line": 145,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 47,
+                            "column": 72,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 240,
+                            "line": 147,
                             "message": ""
                         },
                         {
@@ -298,31 +306,31 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 243,
+                            "line": 149,
                             "message": "Cannot access value for name currentProblem"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 39,
+                            "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 252,
+                            "line": 152,
                             "message": "Cannot access value for name modelData"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 51,
+                            "column": 107,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 255,
+                            "line": 152,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 44,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onClicked",
-                            "line": 260,
+                            "line": 155,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -330,7 +338,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 259,
+                            "line": 154,
                             "message": ""
                         },
                         {
@@ -338,7 +346,7 @@
                             "column": 34,
                             "durationMicroseconds": 0,
                             "functionName": "colors",
-                            "line": 287,
+                            "line": 175,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -346,7 +354,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "shuffledColors",
-                            "line": 295,
+                            "line": 180,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -354,7 +362,7 @@
                             "column": 13,
                             "durationMicroseconds": 0,
                             "functionName": "shuffleArray",
-                            "line": 298,
+                            "line": 182,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -362,7 +370,7 @@
                             "column": 13,
                             "durationMicroseconds": 0,
                             "functionName": "reset",
-                            "line": 306,
+                            "line": 189,
                             "message": "Cannot load property length from (component in D:/alarmer1/PuzzlePages.qml)::colors with type QVariant."
                         },
                         {
@@ -370,7 +378,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 311,
+                            "line": 193,
                             "message": ""
                         },
                         {
@@ -378,31 +386,31 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 314,
+                            "line": 195,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 27,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 318,
+                            "line": 196,
                             "message": "Cannot access value for name targetColor"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 47,
+                            "column": 123,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 321,
+                            "line": 196,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 47,
+                            "column": 72,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 327,
+                            "line": 198,
                             "message": ""
                         },
                         {
@@ -410,15 +418,15 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 330,
+                            "line": 200,
                             "message": "Cannot access value for name shuffledColors"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 36,
+                            "column": 71,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 335,
+                            "line": 202,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -426,7 +434,7 @@
                             "column": 44,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 339,
+                            "line": 205,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -434,7 +442,7 @@
                             "column": 47,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 338,
+                            "line": 204,
                             "message": ""
                         },
                         {
@@ -442,7 +450,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "sequence",
-                            "line": 364,
+                            "line": 224,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -450,15 +458,15 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "userInput",
-                            "line": 365,
+                            "line": 225,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 34,
+                            "column": 38,
                             "durationMicroseconds": 0,
-                            "functionName": "colors",
-                            "line": 369,
+                            "functionName": "colorItems",
+                            "line": 227,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -466,7 +474,7 @@
                             "column": 13,
                             "durationMicroseconds": 1000,
                             "functionName": "generateSequence",
-                            "line": 376,
+                            "line": 231,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -474,7 +482,7 @@
                             "column": 13,
                             "durationMicroseconds": 0,
                             "functionName": "playSequence",
-                            "line": 386,
+                            "line": 237,
                             "message": "Instruction \"generate_StoreLocal\" not implemented"
                         },
                         {
@@ -482,7 +490,7 @@
                             "column": 13,
                             "durationMicroseconds": 0,
                             "functionName": "highlightColor",
-                            "line": 404,
+                            "line": 248,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -490,7 +498,7 @@
                             "column": 13,
                             "durationMicroseconds": 0,
                             "functionName": "checkInput",
-                            "line": 417,
+                            "line": 257,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -498,15 +506,15 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 434,
+                            "line": 265,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 35,
+                            "column": 60,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 439,
+                            "line": 267,
                             "message": ""
                         },
                         {
@@ -514,31 +522,31 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 443,
-                            "message": "Cannot access value for name colors"
+                            "line": 270,
+                            "message": "Cannot access value for name colorItems"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 32,
+                            "column": 69,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 448,
+                            "line": 272,
                             "message": "Cannot access value for name modelData"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 40,
+                            "column": 70,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 454,
+                            "line": 274,
                             "message": "Cannot access value for name index"
                         },
                         {
                             "codegenResult": 0,
-                            "column": 43,
+                            "column": 51,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 453,
+                            "line": 274,
                             "message": ""
                         },
                         {
@@ -546,7 +554,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 461,
+                            "line": 279,
                             "message": "Cannot access value for name isPlaying"
                         },
                         {
@@ -554,15 +562,15 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 464,
+                            "line": 281,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 43,
+                            "column": 101,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 466,
+                            "line": 281,
                             "message": ""
                         }
                     ],

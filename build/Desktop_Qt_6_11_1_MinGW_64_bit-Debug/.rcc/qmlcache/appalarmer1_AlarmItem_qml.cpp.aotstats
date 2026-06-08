@@ -7,26 +7,10 @@
                     "entries": [
                         {
                             "codegenResult": 0,
-                            "column": 20,
+                            "column": 23,
                             "durationMicroseconds": 0,
-                            "functionName": "onClicked",
+                            "functionName": "fill",
                             "line": 21,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 20,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 25,
                             "message": ""
                         },
                         {
@@ -34,7 +18,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 30,
+                            "line": 27,
                             "message": ""
                         },
                         {
@@ -42,7 +26,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 34,
+                            "line": 30,
                             "message": ""
                         },
                         {
@@ -50,7 +34,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 37,
+                            "line": 33,
                             "message": ""
                         },
                         {
@@ -58,23 +42,39 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 41,
+                            "line": 36,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 44,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                            "line": 39,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 43,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 42,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 48,
+                            "line": 47,
                             "message": ""
                         },
                         {
@@ -86,12 +86,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
+                            "codegenResult": 2,
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onToggled",
                             "line": 54,
-                            "message": ""
+                            "message": "Cannot load property model from QQuickItem::parent with type QQuickItem."
                         },
                         {
                             "codegenResult": 0,
@@ -114,7 +114,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 64,
+                            "line": 69,
                             "message": ""
                         },
                         {
@@ -122,7 +122,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 63,
+                            "line": 68,
                             "message": ""
                         }
                     ],

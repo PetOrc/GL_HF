@@ -18,6 +18,7 @@ Rectangle {
     property string melodyName: params && params.melodyName !== undefined ? params.melodyName : "По умолчанию"
     property string vibrationPattern: params && params.vibrationPattern !== undefined ? params.vibrationPattern : "default"
     property string duration: params && params.duration !== undefined ? params.duration : "until_stop"
+    property int volumeValue: 70
 
     // Навигационная панель
     Rectangle {
@@ -231,6 +232,12 @@ Rectangle {
                         color: "#8a9b95"
                         font.pixelSize: 14
                         anchors.verticalCenter: parent.verticalCenter
+                        MouseArea {
+                            anchors.fill: parent
+                            onClicked: {
+                                root.openPage("puzzle", { currentType: puzzleType })
+                            }
+                        }
                     }
 
                     CustomSwitch {
@@ -241,13 +248,6 @@ Rectangle {
                                 console.log("Предупреждение: выключить будильник будет невозможно!")
                             }
                         }
-                    }
-                }
-
-                MouseArea {
-                    anchors.fill: parent
-                    onClicked: {
-                        root.openPage("puzzle", { currentType: puzzleType })
                     }
                 }
             }
@@ -278,19 +278,18 @@ Rectangle {
                         color: "#8a9b95"
                         font.pixelSize: 14
                         anchors.verticalCenter: parent.verticalCenter
+                        MouseArea {
+                            anchors.fill: parent
+                            onClicked: {
+                                root.openPage("vibration", { currentPattern: vibrationPattern })
+                            }
+                        }
                     }
 
                     CustomSwitch {
                         checked: true
                         anchors.verticalCenter: parent.verticalCenter
                         onToggled: function(newState) {}
-                    }
-                }
-
-                MouseArea {
-                    anchors.fill: parent
-                    onClicked: {
-                        root.openPage("vibration", { currentPattern: vibrationPattern })
                     }
                 }
             }
@@ -350,32 +349,52 @@ Rectangle {
                     font.pixelSize: 16
                 }
 
-                Slider {
-                    id: volumeSlider
+                Rectangle {
                     width: parent.width
-                    from: 0
-                    to: 100
-                    value: 70
+                    height: 30
+                    color: "transparent"
 
-                    background: Rectangle {
+                    Rectangle {
+                        id: sliderBg
+                        width: parent.width
                         height: 4
                         radius: 2
                         color: "#2a3a34"
+                        anchors.verticalCenter: parent.verticalCenter
+
                         Rectangle {
-                            width: volumeSlider.visualPosition * parent.width
+                            id: sliderFill
+                            width: sliderBg.width * (volumeValue / 100)
                             height: parent.height
                             radius: 2
                             color: "#5a9b7f"
                         }
                     }
 
-                    handle: Rectangle {
+                    Rectangle {
+                        id: sliderHandle
                         width: 20
                         height: 20
                         radius: 10
                         color: "#ffffff"
                         border.color: "#5a9b7f"
                         border.width: 2
+                        anchors.verticalCenter: parent.verticalCenter
+                        x: (sliderBg.width * (volumeValue / 100)) - 10
+                    }
+
+                    MouseArea {
+                        id: volumeMouse
+                        anchors.fill: parent
+                        onPositionChanged: function(mouse) {
+                            if (pressed) {
+                                var percent = (mouse.x) / sliderBg.width
+                                volumeValue = Math.min(100, Math.max(0, Math.round(percent * 100)))
+                                sliderFill.width = sliderBg.width * (volumeValue / 100)
+                                sliderHandle.x = (sliderBg.width * (volumeValue / 100)) - 10
+                                if (appPlayer) appPlayer.audioOutput.volume = volumeValue / 100
+                            }
+                        }
                     }
                 }
             }
@@ -467,7 +486,7 @@ Rectangle {
         var names = {
             "until_stop": "До выключения",
             "once": "Один раз",
-            "infinite": "Бесконечно"
+            "custom": "Пользовательская"
         }
         return names[dur] || dur
     }

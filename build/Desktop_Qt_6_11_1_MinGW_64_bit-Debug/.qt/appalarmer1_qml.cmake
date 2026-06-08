@@ -48,6 +48,10 @@ set(src_and_dest_list
     "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/MelodyItem.qml"
     "D:/alarmer1/PlaylistItem.qml"
     "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/PlaylistItem.qml"
+    "D:/alarmer1/PuzzleSelectionScreen.qml"
+    "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/PuzzleSelectionScreen.qml"
+    "D:/alarmer1/SettingsScreen.qml"
+    "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/SettingsScreen.qml"
 
 )
 set(timestamp_file "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/appalarmer1_qml.txt")

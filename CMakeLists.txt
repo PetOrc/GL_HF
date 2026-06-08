@@ -5,7 +5,7 @@ project(alarmer1 VERSION 0.1 LANGUAGES CXX)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
 set(QT_QML_GENERATE_QMLLS_INI ON)
 
-find_package(Qt6 REQUIRED COMPONENTS Quick Multimedia)
+find_package(Qt6 REQUIRED COMPONENTS Quick Multimedia QuickControls2)
 
 qt_standard_project_setup(REQUIRES 6.8)
 
@@ -39,6 +39,8 @@ qt_add_qml_module(appalarmer1
         VibrationModel.qml
         MelodyItem.qml
         PlaylistItem.qml
+        QML_FILES PuzzleSelectionScreen.qml
+        QML_FILES SettingsScreen.qml
 )
 
 qt_add_resources(appalarmer1 "sounds"
@@ -57,6 +59,7 @@ set_target_properties(appalarmer1 PROPERTIES
 target_link_libraries(appalarmer1
     PRIVATE Qt6::Quick
     PRIVATE Qt6::Multimedia
+    PRIVATE Qt6::QuickControls2
 )
 
 install(TARGETS appalarmer1

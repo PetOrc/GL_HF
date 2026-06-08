@@ -23,6 +23,8 @@
     <file alias="VibrationModel.qml">D:/alarmer1/VibrationModel.qml</file>
     <file alias="MelodyItem.qml">D:/alarmer1/MelodyItem.qml</file>
     <file alias="PlaylistItem.qml">D:/alarmer1/PlaylistItem.qml</file>
+    <file alias="PuzzleSelectionScreen.qml">D:/alarmer1/PuzzleSelectionScreen.qml</file>
+    <file alias="SettingsScreen.qml">D:/alarmer1/SettingsScreen.qml</file>
   </qresource>
 </RCC>
 

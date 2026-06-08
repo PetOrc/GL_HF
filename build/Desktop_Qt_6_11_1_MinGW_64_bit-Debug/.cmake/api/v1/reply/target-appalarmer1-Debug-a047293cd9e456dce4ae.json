@@ -22,20 +22,20 @@
 			"set_target_properties",
 			"include",
 			"find_package",
-			"qt6_add_qml_module",
-			"qt_add_qml_module",
 			"find_dependency",
 			"_qt_internal_find_qt_dependencies",
+			"qt6_add_qml_module",
+			"qt_add_qml_module",
 			"add_dependencies",
+			"_qt_internal_qml_copy_files_to_build_dir",
+			"_qt_internal_write_deferred_qmlls_build_ini_file",
 			"_qt_internal_scan_qml_imports",
 			"_qt_internal_generate_deploy_qml_imports_script",
 			"cmake_language",
 			"_qt_internal_finalize_executable",
 			"qt6_finalize_target",
-			"_qt_internal_write_deferred_qmlls_build_ini_file",
 			"_populate_qmlls_ini_file",
 			"_qt_internal_write_deferred_qmlls_ini_file",
-			"_qt_internal_qml_copy_files_to_build_dir",
 			"add_compile_definitions",
 			"project",
 			"target_include_directories",
@@ -59,24 +59,24 @@
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Quick/Qt6QuickTargets.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Quick/Qt6QuickConfig.cmake",
 			"build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qtcreator/cmake-helper/maintenance_tool_provider.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlTargets.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlConfig.cmake",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
 			"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicDependencyHelpers.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Quick/Qt6QuickDependencies.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Network/Qt6NetworkTargets.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Network/Qt6NetworkConfig.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlDependencies.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Gui/Qt6GuiTargets.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Gui/Qt6GuiConfig.cmake",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlTargets.cmake",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlConfig.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreTargets.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateTargets.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6EntryPointPrivate/Qt6EntryPointPrivateConfig.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake",
-			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:867:EVAL",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Network/Qt6NetworkTargets.cmake",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Network/Qt6NetworkConfig.cmake",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlDependencies.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake:1179:EVAL",
+			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake:867:EVAL",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlMacros.cmake:1164:EVAL",
 			"build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qtcreator/cmake-helper/qtcreator-project.cmake",
 			"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake"
@@ -113,13 +113,13 @@
 			{
 				"command" : 4,
 				"file" : 1,
-				"line" : 62,
+				"line" : 65,
 				"parent" : 0
 			},
 			{
 				"command" : 5,
 				"file" : 1,
-				"line" : 57,
+				"line" : 59,
 				"parent" : 0
 			},
 			{
@@ -155,168 +155,114 @@
 				"parent" : 11
 			},
 			{
-				"command" : 10,
-				"file" : 1,
-				"line" : 16,
-				"parent" : 0
-			},
-			{
-				"command" : 9,
-				"file" : 5,
-				"line" : 1507,
-				"parent" : 13
-			},
-			{
-				"command" : 5,
-				"file" : 5,
-				"line" : 693,
-				"parent" : 14
-			},
-			{
 				"command" : 7,
 				"file" : 3,
 				"line" : 40,
 				"parent" : 9
 			},
 			{
-				"file" : 10,
+				"file" : 9,
+				"parent" : 13
+			},
+			{
+				"command" : 10,
+				"file" : 9,
+				"line" : 50,
+				"parent" : 14
+			},
+			{
+				"command" : 9,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 15
+			},
+			{
+				"command" : 8,
+				"file" : 7,
+				"line" : 76,
 				"parent" : 16
 			},
 			{
-				"command" : 12,
-				"file" : 10,
-				"line" : 50,
+				"command" : 8,
+				"file" : 4,
+				"line" : 252,
 				"parent" : 17
 			},
 			{
-				"command" : 11,
-				"file" : 9,
-				"line" : 142,
+				"file" : 6,
 				"parent" : 18
 			},
 			{
-				"command" : 8,
-				"file" : 8,
-				"line" : 76,
+				"command" : 7,
+				"file" : 6,
+				"line" : 55,
 				"parent" : 19
 			},
 			{
-				"command" : 8,
-				"file" : 4,
-				"line" : 252,
+				"file" : 5,
 				"parent" : 20
 			},
 			{
-				"file" : 7,
+				"command" : 6,
+				"file" : 5,
+				"line" : 61,
 				"parent" : 21
 			},
 			{
-				"command" : 7,
-				"file" : 7,
-				"line" : 58,
-				"parent" : 22
+				"command" : 12,
+				"file" : 1,
+				"line" : 16,
+				"parent" : 0
 			},
 			{
-				"file" : 6,
+				"command" : 11,
+				"file" : 10,
+				"line" : 1507,
 				"parent" : 23
 			},
 			{
-				"command" : 6,
-				"file" : 6,
-				"line" : 61,
+				"command" : 5,
+				"file" : 10,
+				"line" : 693,
 				"parent" : 24
 			},
 			{
-				"command" : 7,
-				"file" : 7,
-				"line" : 43,
-				"parent" : 22
+				"command" : 9,
+				"file" : 8,
+				"line" : 142,
+				"parent" : 15
 			},
 			{
-				"file" : 13,
+				"command" : 8,
+				"file" : 7,
+				"line" : 76,
 				"parent" : 26
 			},
 			{
-				"command" : 12,
-				"file" : 13,
-				"line" : 50,
+				"command" : 8,
+				"file" : 4,
+				"line" : 252,
 				"parent" : 27
 			},
 			{
-				"command" : 11,
-				"file" : 9,
-				"line" : 142,
+				"file" : 12,
 				"parent" : 28
 			},
 			{
-				"command" : 8,
-				"file" : 8,
-				"line" : 76,
+				"command" : 7,
+				"file" : 12,
+				"line" : 58,
 				"parent" : 29
 			},
 			{
-				"command" : 8,
-				"file" : 4,
-				"line" : 252,
+				"file" : 11,
 				"parent" : 30
 			},
 			{
-				"file" : 12,
+				"command" : 6,
+				"file" : 11,
+				"line" : 61,
 				"parent" : 31
-			},
-			{
-				"command" : 7,
-				"file" : 12,
-				"line" : 55,
-				"parent" : 32
-			},
-			{
-				"file" : 11,
-				"parent" : 33
-			},
-			{
-				"command" : 6,
-				"file" : 11,
-				"line" : 61,
-				"parent" : 34
-			},
-			{
-				"command" : 11,
-				"file" : 9,
-				"line" : 142,
-				"parent" : 18
-			},
-			{
-				"command" : 8,
-				"file" : 8,
-				"line" : 76,
-				"parent" : 36
-			},
-			{
-				"command" : 8,
-				"file" : 4,
-				"line" : 252,
-				"parent" : 37
-			},
-			{
-				"file" : 15,
-				"parent" : 38
-			},
-			{
-				"command" : 7,
-				"file" : 15,
-				"line" : 55,
-				"parent" : 39
-			},
-			{
-				"file" : 14,
-				"parent" : 40
-			},
-			{
-				"command" : 6,
-				"file" : 14,
-				"line" : 61,
-				"parent" : 41
 			},
 			{
 				"command" : 5,
@@ -325,14 +271,68 @@
 				"parent" : 2
 			},
 			{
-				"command" : 11,
-				"file" : 9,
+				"command" : 9,
+				"file" : 8,
 				"line" : 142,
-				"parent" : 18
+				"parent" : 15
 			},
 			{
 				"command" : 8,
+				"file" : 7,
+				"line" : 76,
+				"parent" : 34
+			},
+			{
+				"command" : 8,
+				"file" : 4,
+				"line" : 252,
+				"parent" : 35
+			},
+			{
+				"file" : 14,
+				"parent" : 36
+			},
+			{
+				"command" : 7,
+				"file" : 14,
+				"line" : 57,
+				"parent" : 37
+			},
+			{
+				"file" : 13,
+				"parent" : 38
+			},
+			{
+				"command" : 6,
+				"file" : 13,
+				"line" : 61,
+				"parent" : 39
+			},
+			{
+				"command" : 7,
+				"file" : 14,
+				"line" : 42,
+				"parent" : 37
+			},
+			{
+				"file" : 17,
+				"parent" : 41
+			},
+			{
+				"command" : 10,
+				"file" : 17,
+				"line" : 51,
+				"parent" : 42
+			},
+			{
+				"command" : 9,
 				"file" : 8,
+				"line" : 142,
+				"parent" : 43
+			},
+			{
+				"command" : 8,
+				"file" : 7,
 				"line" : 76,
 				"parent" : 44
 			},
@@ -343,50 +343,50 @@
 				"parent" : 45
 			},
 			{
-				"file" : 17,
+				"file" : 16,
 				"parent" : 46
 			},
 			{
 				"command" : 7,
-				"file" : 17,
-				"line" : 57,
+				"file" : 16,
+				"line" : 55,
 				"parent" : 47
 			},
 			{
-				"file" : 16,
+				"file" : 15,
 				"parent" : 48
 			},
 			{
 				"command" : 6,
-				"file" : 16,
+				"file" : 15,
 				"line" : 61,
 				"parent" : 49
 			},
 			{
 				"command" : 7,
-				"file" : 17,
-				"line" : 42,
-				"parent" : 47
+				"file" : 12,
+				"line" : 43,
+				"parent" : 29
 			},
 			{
 				"file" : 20,
 				"parent" : 51
 			},
 			{
-				"command" : 12,
+				"command" : 10,
 				"file" : 20,
-				"line" : 51,
+				"line" : 50,
 				"parent" : 52
 			},
 			{
-				"command" : 11,
-				"file" : 9,
+				"command" : 9,
+				"file" : 8,
 				"line" : 142,
 				"parent" : 53
 			},
 			{
 				"command" : 8,
-				"file" : 8,
+				"file" : 7,
 				"line" : 76,
 				"parent" : 54
 			},
@@ -417,98 +417,98 @@
 				"parent" : 59
 			},
 			{
+				"command" : 14,
+				"file" : 10,
+				"line" : 1045,
+				"parent" : 24
+			},
+			{
+				"command" : 13,
+				"file" : 10,
+				"line" : 3223,
+				"parent" : 61
+			},
+			{
 				"file" : 1,
 				"line" : -1,
 				"parent" : 0
 			},
 			{
-				"command" : 18,
+				"command" : 15,
 				"file" : 21,
 				"line" : 1,
-				"parent" : 61
+				"parent" : 63
+			},
+			{
+				"command" : 13,
+				"file" : 10,
+				"line" : 1477,
+				"parent" : 64
+			},
+			{
+				"command" : 20,
+				"file" : 22,
+				"line" : 1,
+				"parent" : 63
+			},
+			{
+				"command" : 19,
+				"file" : 0,
+				"line" : 898,
+				"parent" : 66
+			},
+			{
+				"command" : 18,
+				"file" : 0,
+				"line" : 818,
+				"parent" : 67
 			},
 			{
 				"command" : 17,
 				"file" : 0,
-				"line" : 898,
-				"parent" : 62
-			},
-			{
-				"command" : 16,
-				"file" : 0,
 				"line" : 818,
-				"parent" : 63
-			},
-			{
-				"command" : 15,
-				"file" : 0,
-				"line" : 818,
-				"parent" : 64
-			},
-			{
-				"command" : 14,
-				"file" : 5,
-				"line" : 4921,
-				"parent" : 65
-			},
-			{
-				"command" : 13,
-				"file" : 5,
-				"line" : 4696,
-				"parent" : 66
-			},
-			{
-				"command" : 19,
-				"file" : 22,
-				"line" : 1,
-				"parent" : 61
-			},
-			{
-				"command" : 13,
-				"file" : 5,
-				"line" : 1477,
 				"parent" : 68
 			},
 			{
-				"command" : 21,
-				"file" : 23,
-				"line" : 1,
-				"parent" : 61
+				"command" : 16,
+				"file" : 10,
+				"line" : 4921,
+				"parent" : 69
 			},
 			{
-				"command" : 20,
-				"file" : 5,
-				"line" : 1498,
+				"command" : 13,
+				"file" : 10,
+				"line" : 4696,
 				"parent" : 70
 			},
 			{
-				"command" : 13,
-				"file" : 5,
-				"line" : 1573,
-				"parent" : 71
-			},
-			{
-				"command" : 22,
-				"file" : 5,
-				"line" : 1045,
-				"parent" : 14
-			},
-			{
-				"command" : 13,
-				"file" : 5,
-				"line" : 3223,
-				"parent" : 73
-			},
-			{
-				"command" : 22,
-				"file" : 5,
+				"command" : 14,
+				"file" : 10,
 				"line" : 1051,
-				"parent" : 14
+				"parent" : 24
 			},
 			{
 				"command" : 13,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3223,
+				"parent" : 72
+			},
+			{
+				"command" : 22,
+				"file" : 23,
+				"line" : 1,
+				"parent" : 63
+			},
+			{
+				"command" : 21,
+				"file" : 10,
+				"line" : 1498,
+				"parent" : 74
+			},
+			{
+				"command" : 13,
+				"file" : 10,
+				"line" : 1573,
 				"parent" : 75
 			},
 			{
@@ -529,25 +529,25 @@
 			},
 			{
 				"command" : 26,
-				"file" : 5,
+				"file" : 10,
 				"line" : 910,
-				"parent" : 14
+				"parent" : 24
 			},
 			{
 				"command" : 25,
-				"file" : 5,
+				"file" : 10,
 				"line" : 4356,
 				"parent" : 80
 			},
 			{
 				"command" : 25,
-				"file" : 5,
+				"file" : 10,
 				"line" : 4386,
 				"parent" : 80
 			},
 			{
 				"command" : 28,
-				"file" : 5,
+				"file" : 10,
 				"line" : 4181,
 				"parent" : 80
 			},
@@ -559,21 +559,21 @@
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 4347,
 				"parent" : 80
 			},
 			{
 				"command" : 29,
-				"file" : 5,
+				"file" : 10,
 				"line" : 4378,
 				"parent" : 80
 			},
 			{
 				"command" : 32,
-				"file" : 5,
+				"file" : 10,
 				"line" : 962,
-				"parent" : 14
+				"parent" : 24
 			},
 			{
 				"command" : 31,
@@ -595,301 +595,325 @@
 			},
 			{
 				"command" : 33,
-				"file" : 5,
+				"file" : 10,
 				"line" : 1035,
-				"parent" : 14
+				"parent" : 24
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 34,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3831,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 1974,
 				"parent" : 93
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3694,
 				"parent" : 91
 			},
 			{
 				"command" : 27,
-				"file" : 5,
+				"file" : 10,
+				"line" : 3887,
+				"parent" : 91
+			},
+			{
+				"command" : 27,
+				"file" : 10,
+				"line" : 3694,
+				"parent" : 91
+			},
+			{
+				"command" : 27,
+				"file" : 10,
+				"line" : 3887,
+				"parent" : 91
+			},
+			{
+				"command" : 27,
+				"file" : 10,
+				"line" : 3694,
+				"parent" : 91
+			},
+			{
+				"command" : 27,
+				"file" : 10,
 				"line" : 3887,
 				"parent" : 91
 			},
 			{
 				"command" : 32,
-				"file" : 5,
+				"file" : 10,
 				"line" : 3979,
 				"parent" : 91
 			},
@@ -897,73 +921,73 @@
 				"command" : 31,
 				"file" : 0,
 				"line" : 419,
-				"parent" : 140
+				"parent" : 144
 			},
 			{
 				"command" : 30,
 				"file" : 0,
 				"line" : 2659,
-				"parent" : 141
+				"parent" : 145
 			},
 			{
 				"command" : 27,
 				"file" : 0,
 				"line" : 2199,
-				"parent" : 142
+				"parent" : 146
 			},
 			{
 				"command" : 35,
 				"file" : 1,
-				"line" : 44,
+				"line" : 46,
 				"parent" : 0
 			},
 			{
 				"command" : 32,
 				"file" : 0,
 				"line" : 499,
-				"parent" : 144
+				"parent" : 148
 			},
 			{
 				"command" : 31,
 				"file" : 0,
 				"line" : 419,
-				"parent" : 145
+				"parent" : 149
 			},
 			{
 				"command" : 30,
 				"file" : 0,
 				"line" : 2659,
-				"parent" : 146
+				"parent" : 150
 			},
 			{
 				"command" : 27,
 				"file" : 0,
 				"line" : 2199,
-				"parent" : 147
+				"parent" : 151
 			},
 			{
 				"command" : 36,
 				"file" : 0,
 				"line" : 892,
-				"parent" : 62
+				"parent" : 66
 			},
 			{
 				"command" : 27,
 				"file" : 0,
 				"line" : 2324,
-				"parent" : 149
+				"parent" : 153
 			},
 			{
 				"command" : 37,
 				"file" : 0,
 				"line" : 835,
-				"parent" : 63
+				"parent" : 67
 			},
 			{
 				"command" : 27,
 				"file" : 25,
 				"line" : 126,
-				"parent" : 151
+				"parent" : 155
 			}
 		]
 	},
@@ -979,11 +1003,11 @@
 			"defines" : 
 			[
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "MINGW_HAS_SECURE_API=1"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "QT_CORE_LIB"
 				},
 				{
@@ -995,11 +1019,11 @@
 					"define" : "QT_MULTIMEDIA_LIB"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "QT_NEEDS_QMAIN"
 				},
 				{
-					"backtrace" : 15,
+					"backtrace" : 25,
 					"define" : "QT_NETWORK_LIB"
 				},
 				{
@@ -1007,7 +1031,7 @@
 					"define" : "QT_OPENGL_LIB"
 				},
 				{
-					"backtrace" : 15,
+					"backtrace" : 25,
 					"define" : "QT_QMLINTEGRATION_LIB"
 				},
 				{
@@ -1015,35 +1039,39 @@
 					"define" : "QT_QML_DEBUG"
 				},
 				{
-					"backtrace" : 15,
+					"backtrace" : 25,
 					"define" : "QT_QML_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QUICKCONTROLS2_LIB"
 				},
 				{
 					"backtrace" : 6,
 					"define" : "QT_QUICK_LIB"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "UNICODE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "WIN32"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "WIN64"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "_ENABLE_EXTENDED_ALIGNED_STORAGE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "_UNICODE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "_WIN64"
 				}
 			],
@@ -1106,6 +1134,11 @@
 					"backtrace" : 6,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.11.1/mingw_64/include/QtMultimedia"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "D:/Qt/6.11.1/mingw_64/include/QtQuickControls2"
 				}
 			],
 			"language" : "CXX",
@@ -1138,8 +1171,10 @@
 				47,
 				49,
 				51,
-				52,
-				53
+				53,
+				55,
+				56,
+				57
 			]
 		},
 		{
@@ -1156,11 +1191,11 @@
 			"defines" : 
 			[
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "MINGW_HAS_SECURE_API=1"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "QT_CORE_LIB"
 				},
 				{
@@ -1172,11 +1207,11 @@
 					"define" : "QT_MULTIMEDIA_LIB"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "QT_NEEDS_QMAIN"
 				},
 				{
-					"backtrace" : 15,
+					"backtrace" : 25,
 					"define" : "QT_NETWORK_LIB"
 				},
 				{
@@ -1184,7 +1219,7 @@
 					"define" : "QT_OPENGL_LIB"
 				},
 				{
-					"backtrace" : 15,
+					"backtrace" : 25,
 					"define" : "QT_QMLINTEGRATION_LIB"
 				},
 				{
@@ -1192,35 +1227,39 @@
 					"define" : "QT_QML_DEBUG"
 				},
 				{
-					"backtrace" : 15,
+					"backtrace" : 25,
 					"define" : "QT_QML_LIB"
+				},
+				{
+					"backtrace" : 6,
+					"define" : "QT_QUICKCONTROLS2_LIB"
 				},
 				{
 					"backtrace" : 6,
 					"define" : "QT_QUICK_LIB"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "UNICODE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "WIN32"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "WIN64"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "_ENABLE_EXTENDED_ALIGNED_STORAGE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "_UNICODE"
 				},
 				{
-					"backtrace" : 43,
+					"backtrace" : 33,
 					"define" : "_WIN64"
 				}
 			],
@@ -1283,6 +1322,11 @@
 					"backtrace" : 6,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.11.1/mingw_64/include/QtMultimedia"
+				},
+				{
+					"backtrace" : 6,
+					"isSystem" : true,
+					"path" : "D:/Qt/6.11.1/mingw_64/include/QtQuickControls2"
 				}
 			],
 			"language" : "CXX",
@@ -1295,31 +1339,31 @@
 	"dependencies" : 
 	[
 		{
-			"id" : "appalarmer1_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+			"backtrace" : 62,
+			"id" : "appalarmer1_copy_qml::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 65,
+			"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 71,
+			"id" : "appalarmer1_qmlimportscan::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 73,
+			"id" : "appalarmer1_copy_res::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 76,
+			"id" : "appalarmer1_generate_qmlls_ini_file::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 0,
 			"id" : "appalarmer1_autogen::@6890427a1f51a3e7e1df"
 		},
 		{
-			"backtrace" : 67,
-			"id" : "appalarmer1_qmlimportscan::@6890427a1f51a3e7e1df"
-		},
-		{
-			"backtrace" : 69,
-			"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df"
-		},
-		{
-			"backtrace" : 72,
-			"id" : "appalarmer1_generate_qmlls_ini_file::@6890427a1f51a3e7e1df"
-		},
-		{
-			"backtrace" : 74,
-			"id" : "appalarmer1_copy_qml::@6890427a1f51a3e7e1df"
-		},
-		{
-			"backtrace" : 76,
-			"id" : "appalarmer1_copy_res::@6890427a1f51a3e7e1df"
+			"id" : "appalarmer1_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
 		}
 	],
 	"id" : "appalarmer1::@6890427a1f51a3e7e1df",
@@ -1351,12 +1395,17 @@
 			},
 			{
 				"backtrace" : 6,
-				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Quick.a",
+				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Multimedia.a",
 				"role" : "libraries"
 			},
 			{
 				"backtrace" : 6,
-				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Multimedia.a",
+				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6QuickControls2.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 6,
+				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Quick.a",
 				"role" : "libraries"
 			},
 			{
@@ -1370,72 +1419,72 @@
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 15,
-				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Qml.a",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 25,
-				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Network.a",
-				"role" : "libraries"
-			},
-			{
-				"backtrace" : 35,
-				"fragment" : "-lws2_32",
-				"role" : "libraries"
-			},
-			{
 				"backtrace" : 12,
 				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Gui.a",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 42,
+				"backtrace" : 22,
 				"fragment" : "-ld3d11",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 42,
+				"backtrace" : 22,
 				"fragment" : "-ldxgi",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 42,
+				"backtrace" : 22,
 				"fragment" : "-ldxguid",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 42,
+				"backtrace" : 22,
 				"fragment" : "-ld3d12",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 43,
+				"backtrace" : 25,
+				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Qml.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 32,
+				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Network.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 33,
 				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6Core.a",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 50,
+				"backtrace" : 40,
 				"fragment" : "-lmpr",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 50,
+				"backtrace" : 40,
 				"fragment" : "-luserenv",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 60,
+				"backtrace" : 50,
 				"fragment" : "-lmingw32",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 60,
+				"backtrace" : 50,
 				"fragment" : "D:\\Qt\\6.11.1\\mingw_64\\lib\\libQt6EntryPoint.a",
 				"role" : "libraries"
 			},
 			{
-				"backtrace" : 25,
+				"backtrace" : 60,
+				"fragment" : "-lws2_32",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 32,
 				"fragment" : "-lshell32",
 				"role" : "libraries"
 			},
@@ -1487,19 +1536,22 @@
 				47,
 				49,
 				51,
-				52,
 				53,
-				54,
+				55,
 				56,
 				57,
+				58,
+				60,
 				61,
-				94,
-				95,
-				96,
-				97,
-				98,
-				99,
-				100
+				65,
+				100,
+				101,
+				102,
+				103,
+				104,
+				105,
+				106,
+				107
 			]
 		},
 		{
@@ -1529,33 +1581,31 @@
 				44,
 				46,
 				48,
-				50
+				50,
+				52,
+				54
 			]
 		},
 		{
 			"name" : "Resources",
 			"sourceIndexes" : 
 			[
-				55,
-				58,
-				59
+				59,
+				62,
+				63
 			]
 		},
 		{
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				60
+				64
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				62,
-				63,
-				64,
-				65,
 				66,
 				67,
 				68,
@@ -1583,7 +1633,13 @@
 				90,
 				91,
 				92,
-				93
+				93,
+				94,
+				95,
+				96,
+				97,
+				98,
+				99
 			]
 		}
 	],
@@ -1906,55 +1962,79 @@
 			"sourceGroupIndex" : 0
 		},
 		{
+			"backtrace" : 140,
+			"path" : "PuzzleSelectionScreen.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
+			"backtrace" : 141,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 142,
+			"path" : "SettingsScreen.qml",
+			"sourceGroupIndex" : 1
+		},
+		{
 			"backtrace" : 143,
+			"compileGroupIndex" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 147,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 148,
+			"backtrace" : 152,
 			"compileGroupIndex" : 0,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 150,
+			"backtrace" : 154,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 150,
+			"backtrace" : 154,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 150,
+			"backtrace" : 154,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 150,
+			"backtrace" : 154,
 			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 150,
+			"backtrace" : 154,
 			"path" : "sounds/alarm.mp3",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 150,
+			"backtrace" : 154,
 			"path" : "sounds/default_alarm.mp3",
 			"sourceGroupIndex" : 2
 		},
 		{
-			"backtrace" : 152,
+			"backtrace" : 156,
 			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1.exe.manifest",
 			"sourceGroupIndex" : 3
 		},
@@ -2129,6 +2209,18 @@
 		{
 			"backtrace" : 0,
 			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.rule",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
+			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.rule",
+			"sourceGroupIndex" : 4
+		},
+		{
+			"backtrace" : 0,
+			"isGenerated" : true,
 			"path" : "build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp.rule",
 			"sourceGroupIndex" : 4
 		},
@@ -2157,17 +2249,17 @@
 			"sourceGroupIndex" : 4
 		},
 		{
-			"backtrace" : 43,
+			"backtrace" : 33,
 			"path" : "D:/Qt/6.11.1/mingw_64/metatypes/qt6core_metatypes.json",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 15,
+			"backtrace" : 25,
 			"path" : "D:/Qt/6.11.1/mingw_64/metatypes/qt6qml_metatypes.json",
 			"sourceGroupIndex" : 0
 		},
 		{
-			"backtrace" : 15,
+			"backtrace" : 25,
 			"path" : "D:/Qt/6.11.1/mingw_64/metatypes/qt6network_metatypes.json",
 			"sourceGroupIndex" : 0
 		},
@@ -2189,6 +2281,11 @@
 		{
 			"backtrace" : 6,
 			"path" : "D:/Qt/6.11.1/mingw_64/metatypes/qt6multimedia_metatypes.json",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 6,
+			"path" : "D:/Qt/6.11.1/mingw_64/metatypes/qt6quickcontrols2_metatypes.json",
 			"sourceGroupIndex" : 0
 		}
 	],

@@ -25,16 +25,17 @@ Rectangle {
     ListView {
         anchors.fill: parent
         anchors.topMargin: 60
+        anchors.leftMargin: 20
+        anchors.rightMargin: 20
         spacing: 8
         clip: true
 
         model: patterns
         delegate: Rectangle {
-            width: parent.width - 40
+            width: parent.width
             height: 70
             radius: 12
             color: currentPattern === modelData.pattern ? "#2a4a3a" : "#1a2a24"
-            x: 20
 
             Column {
                 anchors.fill: parent

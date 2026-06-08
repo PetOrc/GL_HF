@@ -94,6 +94,8 @@ CMakeFiles/appalarmer1_qmlimportscan: .qt/qml_imports/appalarmer1_build.cmake
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/VibrationModel.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/MelodyItem.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/PlaylistItem.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/PuzzleSelectionScreen.qml
+.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/SettingsScreen.qml
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Running qmlimportscanner for appalarmer1"
 	cd /d D:\alarmer1 && call D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlimportscanner.exe @D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/qml_imports/appalarmer1_build.rsp
 
