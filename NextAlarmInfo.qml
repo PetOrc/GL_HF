@@ -23,6 +23,7 @@ Column {
     }
 
     Timer {
+        id: timer
         interval: 1000
         running: true
         repeat: true
@@ -30,7 +31,14 @@ Column {
     }
 
     function updateNextAlarm() {
-        if (!root.alarmModel || root.alarmModel.count === 0) {
+        if (!root.alarmModel) {
+            nextAlarmText.text = "Загрузка..."
+            return
+        }
+
+        // Используем rowCount() для C++ модели
+        var count = root.alarmModel.rowCount ? root.alarmModel.rowCount() : 0
+        if (count === 0) {
             nextAlarmText.text = "Нет будильников"
             return
         }
@@ -40,17 +48,24 @@ Column {
         var nextTime = null
         var nextDiff = Infinity
 
-        for (var i = 0; i < root.alarmModel.count; i++) {
-            var item = root.alarmModel.get(i)
-            if (!item.enabled) continue
-            var parts = item.time.split(":")
+        for (var i = 0; i < count; i++) {
+            // Получаем данные через вызов функции
+            var timeStr = root.alarmModel.get(i, "timeString")
+            var enabled = root.alarmModel.get(i, "enabled")
+
+            if (!enabled) continue
+            if (!timeStr) continue
+
+            var parts = timeStr.toString().split(":")
             if (parts.length < 2) continue
+
             var alarmMinutes = parseInt(parts[0]) * 60 + parseInt(parts[1])
             var diff = alarmMinutes - currentMinutes
             if (diff < 0) diff += 1440
+
             if (diff < nextDiff) {
                 nextDiff = diff
-                nextTime = item.time
+                nextTime = timeStr.toString()
             }
         }
 

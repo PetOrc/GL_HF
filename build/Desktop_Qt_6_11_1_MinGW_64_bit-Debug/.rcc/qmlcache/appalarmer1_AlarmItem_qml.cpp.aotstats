@@ -15,10 +15,18 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 28,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 27,
+                            "line": 29,
                             "message": ""
                         },
                         {
@@ -26,7 +34,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 30,
+                            "line": 33,
                             "message": ""
                         },
                         {
@@ -34,7 +42,15 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 33,
+                            "line": 36,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "top",
+                            "line": 37,
                             "message": ""
                         },
                         {
@@ -42,7 +58,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 36,
+                            "line": 42,
                             "message": ""
                         },
                         {
@@ -50,7 +66,15 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 39,
+                            "line": 47,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "top",
+                            "line": 45,
                             "message": ""
                         },
                         {
@@ -58,7 +82,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 43,
+                            "line": 52,
                             "message": ""
                         },
                         {
@@ -66,7 +90,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 42,
+                            "line": 51,
                             "message": ""
                         },
                         {
@@ -74,7 +98,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 47,
+                            "line": 56,
                             "message": ""
                         },
                         {
@@ -82,7 +106,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "checked",
-                            "line": 52,
+                            "line": 60,
                             "message": ""
                         },
                         {
@@ -90,7 +114,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onToggled",
-                            "line": 54,
+                            "line": 62,
                             "message": "Cannot load property model from QQuickItem::parent with type QQuickItem."
                         },
                         {
@@ -98,7 +122,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onToggled",
-                            "line": 54,
+                            "line": 62,
                             "message": ""
                         },
                         {
@@ -106,7 +130,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 53,
+                            "line": 61,
                             "message": ""
                         },
                         {
@@ -114,7 +138,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 69,
+                            "line": 77,
                             "message": ""
                         },
                         {
@@ -122,7 +146,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 68,
+                            "line": 76,
                             "message": ""
                         }
                     ],

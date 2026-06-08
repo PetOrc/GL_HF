@@ -69,7 +69,6 @@ CMakeFiles/appalarmer1_copy_qml: .qt/appalarmer1_qml.txt
 
 .qt/appalarmer1_qml.txt: D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 .qt/appalarmer1_qml.txt: D:/alarmer1/Main.qml
-.qt/appalarmer1_qml.txt: D:/alarmer1/AlarmModel.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/AlarmItem.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/AlarmRingDialog.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/CustomSwitch.qml

@@ -5,8 +5,6 @@ file(REMOVE_RECURSE
   ".rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp"
   ".rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.aotstats"
-  ".rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp"
-  ".rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp"
   ".rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_CustomButton_qml.cpp"

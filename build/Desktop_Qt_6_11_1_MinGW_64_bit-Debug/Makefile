@@ -420,6 +420,78 @@ appalarmer1_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1_autogen.dir\build.make CMakeFiles/appalarmer1_autogen.dir/build
 .PHONY : appalarmer1_autogen/fast
 
+alarmdata.obj: alarmdata.cpp.obj
+.PHONY : alarmdata.obj
+
+# target to build an object file
+alarmdata.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj
+.PHONY : alarmdata.cpp.obj
+
+alarmdata.i: alarmdata.cpp.i
+.PHONY : alarmdata.i
+
+# target to preprocess a source file
+alarmdata.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmdata.cpp.i
+.PHONY : alarmdata.cpp.i
+
+alarmdata.s: alarmdata.cpp.s
+.PHONY : alarmdata.s
+
+# target to generate assembly for a file
+alarmdata.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmdata.cpp.s
+.PHONY : alarmdata.cpp.s
+
+alarmmanager.obj: alarmmanager.cpp.obj
+.PHONY : alarmmanager.obj
+
+# target to build an object file
+alarmmanager.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj
+.PHONY : alarmmanager.cpp.obj
+
+alarmmanager.i: alarmmanager.cpp.i
+.PHONY : alarmmanager.i
+
+# target to preprocess a source file
+alarmmanager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmmanager.cpp.i
+.PHONY : alarmmanager.cpp.i
+
+alarmmanager.s: alarmmanager.cpp.s
+.PHONY : alarmmanager.s
+
+# target to generate assembly for a file
+alarmmanager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmmanager.cpp.s
+.PHONY : alarmmanager.cpp.s
+
+alarmmodel.obj: alarmmodel.cpp.obj
+.PHONY : alarmmodel.obj
+
+# target to build an object file
+alarmmodel.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj
+.PHONY : alarmmodel.cpp.obj
+
+alarmmodel.i: alarmmodel.cpp.i
+.PHONY : alarmmodel.i
+
+# target to preprocess a source file
+alarmmodel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmmodel.cpp.i
+.PHONY : alarmmodel.cpp.i
+
+alarmmodel.s: alarmmodel.cpp.s
+.PHONY : alarmmodel.s
+
+# target to generate assembly for a file
+alarmmodel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/alarmmodel.cpp.s
+.PHONY : alarmmodel.cpp.s
+
 appalarmer1_autogen/mocs_compilation.obj: appalarmer1_autogen/mocs_compilation.cpp.obj
 .PHONY : appalarmer1_autogen/mocs_compilation.obj
 
@@ -611,30 +683,6 @@ build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPa
 build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.s
-
-build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.obj: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj
-.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.obj
-
-# target to build an object file
-build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj
-.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj
-
-build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.i: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.i
-.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.i
-
-# target to preprocess a source file
-build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.i:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.i
-.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.i
-
-build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.s: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.s
-.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.s
-
-# target to generate assembly for a file
-build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.s:
-	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.s
-.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.s
 
 build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.obj: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj
 .PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.obj
@@ -1188,6 +1236,30 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+storagemanager.obj: storagemanager.cpp.obj
+.PHONY : storagemanager.obj
+
+# target to build an object file
+storagemanager.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj
+.PHONY : storagemanager.cpp.obj
+
+storagemanager.i: storagemanager.cpp.i
+.PHONY : storagemanager.i
+
+# target to preprocess a source file
+storagemanager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/storagemanager.cpp.i
+.PHONY : storagemanager.cpp.i
+
+storagemanager.s: storagemanager.cpp.s
+.PHONY : storagemanager.s
+
+# target to generate assembly for a file
+storagemanager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/storagemanager.cpp.s
+.PHONY : storagemanager.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -1220,6 +1292,15 @@ help:
 	@echo ... generate_qmlls_build_ini_file
 	@echo ... module_appalarmer1_aotstats_target
 	@echo ... appalarmer1
+	@echo ... alarmdata.obj
+	@echo ... alarmdata.i
+	@echo ... alarmdata.s
+	@echo ... alarmmanager.obj
+	@echo ... alarmmanager.i
+	@echo ... alarmmanager.s
+	@echo ... alarmmodel.obj
+	@echo ... alarmmodel.i
+	@echo ... alarmmodel.s
 	@echo ... appalarmer1_autogen/mocs_compilation.obj
 	@echo ... appalarmer1_autogen/mocs_compilation.i
 	@echo ... appalarmer1_autogen/mocs_compilation.s
@@ -1244,9 +1325,6 @@ help:
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.obj
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.i
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.s
-	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.obj
-	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.i
-	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.s
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.obj
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.i
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.s
@@ -1316,6 +1394,9 @@ help:
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s
+	@echo ... storagemanager.obj
+	@echo ... storagemanager.i
+	@echo ... storagemanager.s
 .PHONY : help
 
 

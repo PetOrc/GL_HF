@@ -15,7 +15,6 @@ set(CMAKE_MULTIPLE_OUTPUT_PAIRS
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp"
-  "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp"

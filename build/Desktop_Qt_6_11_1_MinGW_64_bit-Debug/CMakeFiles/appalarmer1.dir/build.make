@@ -121,20 +121,6 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_Main_qml.cpp.aotstats: .rcc/qmlcache/appalarmer1_Main_qml.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\appalarmer1_Main_qml.cpp.aotstats
 
-.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp: D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe
-.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp: D:/alarmer1/AlarmModel.qml
-.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp: .qt/rcc/qmake_alarmer1.qrc
-.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp: .qt/rcc/appalarmer1_raw_qml_0.qrc
-.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp: .qt/rcc/sounds.qrc
-.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp: alarmer1/appalarmer1.qmltypes
-.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Generating .rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.aotstats"
-	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
-	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/AlarmModel.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp D:/alarmer1/AlarmModel.qml
-
-.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.aotstats: .rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp
-	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\appalarmer1_AlarmModel_qml.cpp.aotstats
-
 .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp: D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe
 .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp: D:/alarmer1/AlarmItem.qml
 .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp: .qt/rcc/qmake_alarmer1.qrc
@@ -142,7 +128,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Generating .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Generating .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/AlarmItem.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp D:/alarmer1/AlarmItem.qml
 
@@ -156,7 +142,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Generating .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/AlarmRingDialog.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp D:/alarmer1/AlarmRingDialog.qml
 
@@ -170,7 +156,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Generating .rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp, .rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Generating .rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp, .rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/CustomSwitch.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp D:/alarmer1/CustomSwitch.qml
 
@@ -184,7 +170,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp, .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Generating .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp, .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/CustomButton.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp D:/alarmer1/CustomButton.qml
 
@@ -198,7 +184,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Generating .rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp, .rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Generating .rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp, .rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/TimeDisplay.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp D:/alarmer1/TimeDisplay.qml
 
@@ -212,7 +198,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Generating .rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp, .rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Generating .rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp, .rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/NextAlarmInfo.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp D:/alarmer1/NextAlarmInfo.qml
 
@@ -226,7 +212,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Generating .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp, .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Generating .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp, .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/NavigationBar.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp D:/alarmer1/NavigationBar.qml
 
@@ -240,7 +226,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_SettingRow_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_SettingRow_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_SettingRow_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Generating .rcc/qmlcache/appalarmer1_SettingRow_qml.cpp, .rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Generating .rcc/qmlcache/appalarmer1_SettingRow_qml.cpp, .rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/SettingRow.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp D:/alarmer1/SettingRow.qml
 
@@ -254,7 +240,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Generating .rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp, .rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Generating .rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp, .rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/SettingRowWithSwitch.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp D:/alarmer1/SettingRowWithSwitch.qml
 
@@ -268,7 +254,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Generating .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Generating .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/AlarmListPage.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp D:/alarmer1/AlarmListPage.qml
 
@@ -282,7 +268,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Generating .rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Generating .rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp, .rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/AlarmEditPage.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp D:/alarmer1/AlarmEditPage.qml
 
@@ -296,7 +282,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Generating .rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp, .rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Generating .rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp, .rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/PuzzlePages.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp D:/alarmer1/PuzzlePages.qml
 
@@ -310,7 +296,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Generating .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp, .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Generating .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp, .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/MelodyPickerPage.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp D:/alarmer1/MelodyPickerPage.qml
 
@@ -324,7 +310,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Generating .rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp, .rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Generating .rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp, .rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/PlaylistEditPage.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp D:/alarmer1/PlaylistEditPage.qml
 
@@ -338,7 +324,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Generating .rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp, .rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Generating .rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp, .rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/VibrationPickerPage.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp D:/alarmer1/VibrationPickerPage.qml
 
@@ -352,7 +338,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Generating .rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp, .rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Generating .rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp, .rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/DurationPickerPage.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp D:/alarmer1/DurationPickerPage.qml
 
@@ -366,7 +352,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Generating .rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp, .rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Generating .rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp, .rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/MelodyModel.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp D:/alarmer1/MelodyModel.qml
 
@@ -380,7 +366,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Generating .rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp, .rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Generating .rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp, .rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/PlaylistModel.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp D:/alarmer1/PlaylistModel.qml
 
@@ -394,7 +380,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Generating .rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp, .rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Generating .rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp, .rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/VibrationModel.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp D:/alarmer1/VibrationModel.qml
 
@@ -408,7 +394,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Generating .rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp, .rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Generating .rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp, .rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/MelodyItem.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp D:/alarmer1/MelodyItem.qml
 
@@ -422,7 +408,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Generating .rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp, .rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Generating .rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp, .rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/PlaylistItem.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp D:/alarmer1/PlaylistItem.qml
 
@@ -436,7 +422,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Generating .rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp, .rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Generating .rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp, .rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/PuzzleSelectionScreen.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp D:/alarmer1/PuzzleSelectionScreen.qml
 
@@ -450,7 +436,7 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp: .qt/rcc/sounds.qrc
 .rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp: alarmer1/appalarmer1.qmltypes
 .rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp: alarmer1/qmldir
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Generating .rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp, .rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.aotstats"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Generating .rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp, .rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.aotstats"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E make_directory D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache
 	call .qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmlcachegen.exe --bare --resource-path /qt/qml/alarmer1/SettingsScreen.qml -I D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug -I D:/Qt/6.11.1/mingw_64/qml -i D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/qmldir --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --resource D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --dump-aot-stats --module-id=alarmer1(appalarmer1) -o D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp D:/alarmer1/SettingsScreen.qml
 
@@ -458,7 +444,6 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 	@$(CMAKE_COMMAND) -E touch_nocreate .rcc\qmlcache\appalarmer1_SettingsScreen_qml.cpp.aotstats
 
 .qt/rcc/qrc_appalarmer1_raw_qml_0.cpp: D:/alarmer1/Main.qml
-.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp: D:/alarmer1/AlarmModel.qml
 .qt/rcc/qrc_appalarmer1_raw_qml_0.cpp: D:/alarmer1/AlarmItem.qml
 .qt/rcc/qrc_appalarmer1_raw_qml_0.cpp: D:/alarmer1/AlarmRingDialog.qml
 .qt/rcc/qrc_appalarmer1_raw_qml_0.cpp: D:/alarmer1/CustomSwitch.qml
@@ -484,36 +469,36 @@ alarmer1/appalarmer1.qmltypes: appalarmer1_qmltyperegistrations.cpp
 .qt/rcc/qrc_appalarmer1_raw_qml_0.cpp: D:/alarmer1/SettingsScreen.qml
 .qt/rcc/qrc_appalarmer1_raw_qml_0.cpp: .qt/rcc/appalarmer1_raw_qml_0.qrc
 .qt/rcc/qrc_appalarmer1_raw_qml_0.cpp: D:/Qt/6.11.1/mingw_64/bin/rcc.exe
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Running rcc for resource appalarmer1_raw_qml_0"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Running rcc for resource appalarmer1_raw_qml_0"
 	D:\Qt\6.11.1\mingw_64\bin\rcc.exe --output D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp --name appalarmer1_raw_qml_0 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc --no-zstd
 
 .qt/rcc/qrc_sounds.cpp: D:/alarmer1/sounds/alarm.mp3
 .qt/rcc/qrc_sounds.cpp: D:/alarmer1/sounds/default_alarm.mp3
 .qt/rcc/qrc_sounds.cpp: .qt/rcc/sounds.qrc
 .qt/rcc/qrc_sounds.cpp: D:/Qt/6.11.1/mingw_64/bin/rcc.exe
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Running rcc for resource sounds"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Running rcc for resource sounds"
 	D:\Qt\6.11.1\mingw_64\bin\rcc.exe --output D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp --name sounds D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc --no-zstd
 
 appalarmer1_autogen/timestamp: D:/Qt/6.11.1/mingw_64/bin/moc.exe
 appalarmer1_autogen/timestamp: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Automatic MOC and UIC for target appalarmer1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Automatic MOC and UIC for target appalarmer1"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/appalarmer1_autogen.dir/AutogenInfo.json Debug
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E touch D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/timestamp
 
 meta_types/appalarmer1_json_file_list.txt: D:/Qt/6.11.1/mingw_64/bin/cmake_automoc_parser.exe
 meta_types/appalarmer1_json_file_list.txt: appalarmer1_autogen/timestamp
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Running AUTOMOC file extraction for target appalarmer1"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Running AUTOMOC file extraction for target appalarmer1"
 	D:\Qt\6.11.1\mingw_64\bin\cmake_automoc_parser.exe --cmake-autogen-cache-file D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/appalarmer1_autogen.dir/ParseCache.txt --cmake-autogen-info-file D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/appalarmer1_autogen.dir/AutogenInfo.json --output-file-path D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/meta_types/appalarmer1_json_file_list.txt --timestamp-file-path D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/meta_types/appalarmer1_json_file_list.txt.timestamp --cmake-autogen-include-dir-path D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include
 
 meta_types/qt6appalarmer1_metatypes.json: meta_types/qt6appalarmer1_metatypes.json.gen
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Generating meta_types/qt6appalarmer1_metatypes.json"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Generating meta_types/qt6appalarmer1_metatypes.json"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E true
 
 CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
 CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: appalarmer1_autogen/mocs_compilation.cpp
 CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\appalarmer1.dir\appalarmer1_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\appalarmer1.dir\appalarmer1_autogen\mocs_compilation.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\mocs_compilation.cpp
 
 CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.i: cmake_force
@@ -528,7 +513,7 @@ CMakeFiles/appalarmer1.dir/main.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
 CMakeFiles/appalarmer1.dir/main.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/main.cpp.obj: D:/alarmer1/main.cpp
 CMakeFiles/appalarmer1.dir/main.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/appalarmer1.dir/main.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/appalarmer1.dir/main.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/main.cpp.obj -MF CMakeFiles\appalarmer1.dir\main.cpp.obj.d -o CMakeFiles\appalarmer1.dir\main.cpp.obj -c D:\alarmer1\main.cpp
 
 CMakeFiles/appalarmer1.dir/main.cpp.i: cmake_force
@@ -543,7 +528,7 @@ CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj: CMakeFiles/
 CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj: appalarmer1_qmltyperegistrations.cpp
 CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -Wa,-mbig-obj -MD -MT CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj -MF CMakeFiles\appalarmer1.dir\appalarmer1_qmltyperegistrations.cpp.obj.d -o CMakeFiles\appalarmer1.dir\appalarmer1_qmltyperegistrations.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_qmltyperegistrations.cpp
 
 CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.i: cmake_force
@@ -558,7 +543,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qr
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.obj: .qt/rcc/qrc_qmake_alarmer1.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_qmake_alarmer1.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_qmake_alarmer1.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_qmake_alarmer1.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.i: cmake_force
@@ -569,11 +554,71 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qr
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_qmake_alarmer1.cpp -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_qmake_alarmer1.cpp.s
 
+CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
+CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
+CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj: D:/alarmer1/alarmdata.cpp
+CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj -MF CMakeFiles\appalarmer1.dir\alarmdata.cpp.obj.d -o CMakeFiles\appalarmer1.dir\alarmdata.cpp.obj -c D:\alarmer1\alarmdata.cpp
+
+CMakeFiles/appalarmer1.dir/alarmdata.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appalarmer1.dir/alarmdata.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\alarmer1\alarmdata.cpp > CMakeFiles\appalarmer1.dir\alarmdata.cpp.i
+
+CMakeFiles/appalarmer1.dir/alarmdata.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appalarmer1.dir/alarmdata.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\alarmer1\alarmdata.cpp -o CMakeFiles\appalarmer1.dir\alarmdata.cpp.s
+
+CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
+CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
+CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj: D:/alarmer1/alarmmodel.cpp
+CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj -MF CMakeFiles\appalarmer1.dir\alarmmodel.cpp.obj.d -o CMakeFiles\appalarmer1.dir\alarmmodel.cpp.obj -c D:\alarmer1\alarmmodel.cpp
+
+CMakeFiles/appalarmer1.dir/alarmmodel.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appalarmer1.dir/alarmmodel.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\alarmer1\alarmmodel.cpp > CMakeFiles\appalarmer1.dir\alarmmodel.cpp.i
+
+CMakeFiles/appalarmer1.dir/alarmmodel.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appalarmer1.dir/alarmmodel.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\alarmer1\alarmmodel.cpp -o CMakeFiles\appalarmer1.dir\alarmmodel.cpp.s
+
+CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
+CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
+CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj: D:/alarmer1/storagemanager.cpp
+CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj -MF CMakeFiles\appalarmer1.dir\storagemanager.cpp.obj.d -o CMakeFiles\appalarmer1.dir\storagemanager.cpp.obj -c D:\alarmer1\storagemanager.cpp
+
+CMakeFiles/appalarmer1.dir/storagemanager.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appalarmer1.dir/storagemanager.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\alarmer1\storagemanager.cpp > CMakeFiles\appalarmer1.dir\storagemanager.cpp.i
+
+CMakeFiles/appalarmer1.dir/storagemanager.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appalarmer1.dir/storagemanager.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\alarmer1\storagemanager.cpp -o CMakeFiles\appalarmer1.dir\storagemanager.cpp.s
+
+CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
+CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
+CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj: D:/alarmer1/alarmmanager.cpp
+CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj -MF CMakeFiles\appalarmer1.dir\alarmmanager.cpp.obj.d -o CMakeFiles\appalarmer1.dir\alarmmanager.cpp.obj -c D:\alarmer1\alarmmanager.cpp
+
+CMakeFiles/appalarmer1.dir/alarmmanager.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appalarmer1.dir/alarmmanager.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\alarmer1\alarmmanager.cpp > CMakeFiles\appalarmer1.dir\alarmmanager.cpp.i
+
+CMakeFiles/appalarmer1.dir/alarmmanager.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appalarmer1.dir/alarmmanager.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\alarmer1\alarmmanager.cpp -o CMakeFiles\appalarmer1.dir\alarmmanager.cpp.s
+
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj: .rcc/qmlcache/appalarmer1_qmlcache_loader.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_qmlcache_loader.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_qmlcache_loader.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_qmlcache_loader.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.i: cmake_force
@@ -588,7 +633,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.obj: .rcc/qmlcache/appalarmer1_Main_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_Main_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_Main_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_Main_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.i: cmake_force
@@ -599,26 +644,11 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_Main_qml.cpp -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_Main_qml.cpp.s
 
-CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
-CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
-CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj: .rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp
-CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmModel_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmModel_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmModel_qml.cpp
-
-CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.i: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.i"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmModel_qml.cpp > CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmModel_qml.cpp.i
-
-CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.s: cmake_force
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.s"
-	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmModel_qml.cpp -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmModel_qml.cpp.s
-
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj: CMakeFiles/appalarmer1.dir/flags.make
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj: .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmItem_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmItem_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmItem_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.i: cmake_force
@@ -633,7 +663,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj: .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmRingDialog_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmRingDialog_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmRingDialog_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.i: cmake_force
@@ -648,7 +678,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.obj: .rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_CustomSwitch_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_CustomSwitch_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_CustomSwitch_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.i: cmake_force
@@ -663,7 +693,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.obj: .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_CustomButton_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_CustomButton_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_CustomButton_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp.i: cmake_force
@@ -678,7 +708,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.obj: .rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_TimeDisplay_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_TimeDisplay_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_TimeDisplay_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_TimeDisplay_qml.cpp.i: cmake_force
@@ -693,7 +723,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.obj: .rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_NextAlarmInfo_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_NextAlarmInfo_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_NextAlarmInfo_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp.i: cmake_force
@@ -708,7 +738,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.obj: .rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_48) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_NavigationBar_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_NavigationBar_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_NavigationBar_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NavigationBar_qml.cpp.i: cmake_force
@@ -723,7 +753,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.obj: .rcc/qmlcache/appalarmer1_SettingRow_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_49) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingRow_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingRow_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingRow_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.i: cmake_force
@@ -738,7 +768,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj: .rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_50) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingRowWithSwitch_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingRowWithSwitch_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingRowWithSwitch_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.i: cmake_force
@@ -753,7 +783,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.obj: .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_51) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmListPage_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmListPage_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmListPage_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.i: cmake_force
@@ -768,7 +798,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.obj: .rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_52) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmEditPage_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmEditPage_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_AlarmEditPage_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp.i: cmake_force
@@ -783,7 +813,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.obj: .rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_53) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PuzzlePages_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PuzzlePages_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PuzzlePages_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.i: cmake_force
@@ -798,7 +828,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.obj: .rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_54) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyPickerPage_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyPickerPage_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyPickerPage_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyPickerPage_qml.cpp.i: cmake_force
@@ -813,7 +843,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.obj: .rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_55) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistEditPage_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistEditPage_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistEditPage_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.i: cmake_force
@@ -828,7 +858,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.obj: .rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_56) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_VibrationPickerPage_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_VibrationPickerPage_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_VibrationPickerPage_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.i: cmake_force
@@ -843,7 +873,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.obj: .rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_57) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_DurationPickerPage_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_DurationPickerPage_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_DurationPickerPage_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_DurationPickerPage_qml.cpp.i: cmake_force
@@ -858,7 +888,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.obj: .rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_58) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyModel_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyModel_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyModel_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyModel_qml.cpp.i: cmake_force
@@ -873,7 +903,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.obj: .rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_59) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistModel_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistModel_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistModel_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.i: cmake_force
@@ -888,7 +918,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.obj: .rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_60) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_VibrationModel_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_VibrationModel_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_VibrationModel_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationModel_qml.cpp.i: cmake_force
@@ -903,7 +933,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.obj: .rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_61) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyItem_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyItem_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_MelodyItem_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_MelodyItem_qml.cpp.i: cmake_force
@@ -918,7 +948,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.obj: .rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_62) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistItem_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistItem_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PlaylistItem_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.i: cmake_force
@@ -933,7 +963,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj: .rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_63) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PuzzleSelectionScreen_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PuzzleSelectionScreen_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_PuzzleSelectionScreen_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.i: cmake_force
@@ -948,7 +978,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlca
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj: .rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_64) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingsScreen_qml.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingsScreen_qml.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.rcc\qmlcache\appalarmer1_SettingsScreen_qml.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.i: cmake_force
@@ -963,7 +993,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qr
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp.obj: .qt/rcc/qrc_appalarmer1_raw_qml_0.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_65) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_appalarmer1_raw_qml_0.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_appalarmer1_raw_qml_0.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_appalarmer1_raw_qml_0.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp.i: cmake_force
@@ -978,7 +1008,7 @@ CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qr
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp.obj: CMakeFiles/appalarmer1.dir/includes_CXX.rsp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp.obj: .qt/rcc/qrc_sounds.cpp
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp.obj: CMakeFiles/appalarmer1.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_66) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_68) "Building CXX object CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp.obj -MF CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_sounds.cpp.obj.d -o CMakeFiles\appalarmer1.dir\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_sounds.cpp.obj -c D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\rcc\qrc_sounds.cpp
 
 CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp.i: cmake_force
@@ -995,9 +1025,12 @@ appalarmer1_OBJECTS = \
 "CMakeFiles/appalarmer1.dir/main.cpp.obj" \
 "CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj" \
 "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.obj" \
+"CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj" \
+"CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj" \
+"CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj" \
+"CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj" \
 "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj" \
 "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.obj" \
-"CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj" \
 "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj" \
 "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj" \
 "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.obj" \
@@ -1031,9 +1064,12 @@ appalarmer1.exe: CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/main.cpp.obj
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/appalarmer1_qmltyperegistrations.cpp.obj
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp.obj
+appalarmer1.exe: CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj
+appalarmer1.exe: CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj
+appalarmer1.exe: CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj
+appalarmer1.exe: CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_Main_qml.cpp.obj
-appalarmer1.exe: CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.obj
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.obj
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.obj
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp.obj
@@ -1073,7 +1109,7 @@ appalarmer1.exe: appalarmer1.exe.manifest
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/linkLibs.rsp
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/objects1.rsp
 appalarmer1.exe: CMakeFiles/appalarmer1.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_67) "Linking CXX executable appalarmer1.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_69) "Linking CXX executable appalarmer1.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\appalarmer1.dir\link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -1093,8 +1129,6 @@ CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp
 CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp.aotstats
 CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp
 CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp.aotstats
-CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp
-CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp.aotstats
 CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp
 CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp.aotstats
 CMakeFiles/appalarmer1.dir/depend: .rcc/qmlcache/appalarmer1_CustomButton_qml.cpp

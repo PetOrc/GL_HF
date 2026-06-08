@@ -65,7 +65,6 @@ Dialog {
         }
     }
 
-    // Остальные компоненты (pincodeComp, mathComp, colorComp, memoryComp) оставляем без изменений
     Component {
         id: pincodeComp
         Rectangle {

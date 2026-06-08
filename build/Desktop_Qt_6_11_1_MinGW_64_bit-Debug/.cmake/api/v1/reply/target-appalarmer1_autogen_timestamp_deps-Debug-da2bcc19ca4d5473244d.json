@@ -65,11 +65,7 @@
 		},
 		{
 			"backtrace" : 0,
-			"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df"
-		},
-		{
-			"backtrace" : 0,
-			"id" : "appalarmer1_qmlimportscan::@6890427a1f51a3e7e1df"
+			"id" : "appalarmer1_generate_qmlls_ini_file::@6890427a1f51a3e7e1df"
 		},
 		{
 			"backtrace" : 6,
@@ -77,7 +73,11 @@
 		},
 		{
 			"backtrace" : 0,
-			"id" : "appalarmer1_generate_qmlls_ini_file::@6890427a1f51a3e7e1df"
+			"id" : "appalarmer1_qmlimportscan::@6890427a1f51a3e7e1df"
+		},
+		{
+			"backtrace" : 0,
+			"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df"
 		}
 	],
 	"folder" : 

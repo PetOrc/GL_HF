@@ -1184,7 +1184,28 @@
 	"CROSS_CONFIG" : false,
 	"DEP_FILE" : "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "appalarmer1_autogen/timestamp",
-	"HEADERS" : [],
+	"HEADERS" : 
+	[
+		[ "D:/alarmer1/alarmdata.h", "MU", "EWIEGA46WW/moc_alarmdata.cpp", null ],
+		[
+			"D:/alarmer1/alarmmanager.h",
+			"MU",
+			"EWIEGA46WW/moc_alarmmanager.cpp",
+			null
+		],
+		[
+			"D:/alarmer1/alarmmodel.h",
+			"MU",
+			"EWIEGA46WW/moc_alarmmodel.cpp",
+			null
+		],
+		[
+			"D:/alarmer1/storagemanager.h",
+			"MU",
+			"EWIEGA46WW/moc_storagemanager.cpp",
+			null
+		]
+	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
 	"INCLUDE_DIR" : "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include",
 	"MOC_COMPILATION_FILE" : "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/mocs_compilation.cpp",
@@ -1266,7 +1287,6 @@
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp",
-		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp",
@@ -1301,7 +1321,11 @@
 	"SETTINGS_FILE" : "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/appalarmer1_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
-		[ "D:/alarmer1/main.cpp", "MU", null ]
+		[ "D:/alarmer1/alarmdata.cpp", "MU", null ],
+		[ "D:/alarmer1/alarmmanager.cpp", "MU", null ],
+		[ "D:/alarmer1/alarmmodel.cpp", "MU", null ],
+		[ "D:/alarmer1/main.cpp", "MU", null ],
+		[ "D:/alarmer1/storagemanager.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],
@@ -1313,7 +1337,6 @@
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmItem_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmListPage_qml.cpp",
-		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmModel_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmRingDialog_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomButton_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_CustomSwitch_qml.cpp",

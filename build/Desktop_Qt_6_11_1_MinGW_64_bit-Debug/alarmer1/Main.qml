@@ -12,11 +12,19 @@ Window {
     visible: true
     title: "Будильник"
     color: "#0a1a14"
+    Material.theme: Material.Dark
+    Material.accent: Material.Green
 
-    property var alarmPlayer: appPlayer
     property string currentPage: "list"
     property var currentPageParams: ({})
     property var stackDepth: []
+
+    // Запускаем AlarmManager
+    Component.onCompleted: {
+        if (alarmManager) {
+            alarmManager.start()
+        }
+    }
 
     function pushPage(page, params) {
         stackDepth.push({page: currentPage, params: currentPageParams})
@@ -41,6 +49,7 @@ Window {
             "list": alarmListPage,
             "edit": alarmEditPage,
             "puzzle": puzzlePages,
+            "puzzleSelect": puzzleSelectionPage,
             "melody": melodyPickerPage,
             "playlist": playlistEditPage,
             "vibration": vibrationPickerPage,
@@ -63,6 +72,10 @@ Window {
         PuzzlePages { width: root.width; height: root.height }
     }
     Component {
+        id: puzzleSelectionPage
+        PuzzleSelectionScreen { width: root.width; height: root.height }
+    }
+    Component {
         id: melodyPickerPage
         MelodyPickerPage { width: root.width; height: root.height }
     }
@@ -78,12 +91,6 @@ Window {
         id: durationPickerPage
         DurationPickerPage { width: root.width; height: root.height }
     }
-
-    Component {
-        id: puzzleSelectionPage
-        PuzzleSelectionScreen { width: root.width; height: root.height }
-    }
-
     Component {
         id: settingsPage
         SettingsScreen { width: root.width; height: root.height }
@@ -102,37 +109,28 @@ Window {
         }
     }
 
-    Timer {
-        interval: 1000
-        running: true
-        repeat: true
-        onTriggered: checkAlarms()
-    }
-
-    function checkAlarms() {
-        var now = new Date()
-        var currentTime = String(now.getHours()).padStart(2, '0') + ":" + String(now.getMinutes()).padStart(2, '0')
-
-        if (!pageLoader.item || !pageLoader.item.alarmModel) return
-
-        var model = pageLoader.item.alarmModel
-        for (var i = 0; i < model.count; i++) {
-            var item = model.get(i)
-            if (item.enabled && item.time === currentTime) {
-                console.log("ALARM!", currentTime)
-                if (alarmPlayer) {
-                    alarmPlayer.setSource(item.melodyUrl || "qrc:/sounds/default_alarm.mp3")
-                    alarmPlayer.play()
-                }
-                alarmRingDialog.puzzleType = item.puzzleType || "slide"
-                alarmRingDialog.open()
-                break
+    // Диалог срабатывания будильника
+    AlarmRingDialog {
+        id: alarmRingDialog
+        onAccepted: {
+            if (alarmManager) {
+                alarmManager.stopRinging()
+            }
+        }
+        onRejected: {
+            if (alarmManager) {
+                alarmManager.stopRinging()
             }
         }
     }
 
-    AlarmRingDialog {
-        id: alarmRingDialog
-        onAccepted: { if (alarmPlayer) alarmPlayer.stop() }
+    // Подключаем сигнал от AlarmManager
+    Connections {
+        target: alarmManager
+        function onAlarmTriggered(index, time, puzzleType) {
+            console.log("Alarm from C++:", time, puzzleType)
+            alarmRingDialog.puzzleType = puzzleType
+            alarmRingDialog.open()
+        }
     }
 }

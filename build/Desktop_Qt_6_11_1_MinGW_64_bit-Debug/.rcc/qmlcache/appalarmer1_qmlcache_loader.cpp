@@ -12,13 +12,6 @@ namespace _qt_qml_alarmer1_Main_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_alarmer1_AlarmModel_qml { 
-    extern const unsigned char qmlData[];
-    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
-    const QQmlPrivate::CachedQmlUnit unit = {
-        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
-    };
-}
 namespace _qt_qml_alarmer1_AlarmItem_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
@@ -195,7 +188,6 @@ Q_GLOBAL_STATIC(Registry, unitRegistry)
 
 Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/Main.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_Main_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/AlarmModel.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_AlarmModel_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/AlarmItem.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_AlarmItem_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/AlarmRingDialog.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_AlarmRingDialog_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/CustomSwitch.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_CustomSwitch_qml::unit);

@@ -14,35 +14,59 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
-                            "column": 25,
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
+                            "functionName": "saveAlarms",
+                            "line": 27,
+                            "message": "Cannot access value for name storageManager"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "onCompleted",
+                            "line": 17,
+                            "message": "Cannot access value for name alarmManager"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 17,
+                            "durationMicroseconds": 0,
+                            "functionName": "target",
+                            "line": 34,
+                            "message": "Cannot retrieve a non-object type by ID: alarmModel"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onRowsInserted",
-                            "line": 16,
-                            "message": ""
+                            "line": 35,
+                            "message": "method saveAlarms cannot be resolved."
                         },
                         {
-                            "codegenResult": 0,
-                            "column": 24,
+                            "codegenResult": 2,
+                            "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onRowsRemoved",
-                            "line": 17,
-                            "message": ""
+                            "line": 36,
+                            "message": "method saveAlarms cannot be resolved."
                         },
                         {
-                            "codegenResult": 0,
-                            "column": 24,
+                            "codegenResult": 2,
+                            "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onDataChanged",
-                            "line": 18,
-                            "message": ""
+                            "line": 37,
+                            "message": "method saveAlarms cannot be resolved."
                         },
                         {
                             "codegenResult": 0,
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 22,
+                            "line": 41,
                             "message": ""
                         },
                         {
@@ -50,23 +74,23 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 26,
+                            "line": 45,
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
+                            "codegenResult": 2,
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "alarmModel",
-                            "line": 30,
-                            "message": ""
+                            "line": 50,
+                            "message": "Cannot retrieve a non-object type by ID: alarmModel"
                         },
                         {
                             "codegenResult": 0,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 29,
+                            "line": 49,
                             "message": ""
                         },
                         {
@@ -74,7 +98,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 33,
+                            "line": 53,
                             "message": ""
                         },
                         {
@@ -82,7 +106,7 @@
                             "column": 91,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 34,
+                            "line": 54,
                             "message": ""
                         },
                         {
@@ -90,7 +114,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 38,
+                            "line": 58,
                             "message": ""
                         },
                         {
@@ -98,23 +122,23 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 39,
+                            "line": 59,
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
+                            "codegenResult": 2,
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 42,
-                            "message": ""
+                            "line": 62,
+                            "message": "Cannot retrieve a non-object type by ID: alarmModel"
                         },
                         {
                             "codegenResult": 2,
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 44,
+                            "line": 64,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -122,7 +146,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "alarmTime",
-                            "line": 45,
+                            "line": 65,
                             "message": "Cannot access value for name model"
                         },
                         {
@@ -130,7 +154,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "alarmEnabled",
-                            "line": 46,
+                            "line": 66,
                             "message": "Cannot access value for name model"
                         },
                         {
@@ -138,15 +162,7 @@
                             "column": 29,
                             "durationMicroseconds": 0,
                             "functionName": "puzzleType",
-                            "line": 47,
-                            "message": "Cannot access value for name model"
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 29,
-                            "durationMicroseconds": 0,
-                            "functionName": "melodyName",
-                            "line": 48,
+                            "line": 67,
                             "message": "Cannot access value for name model"
                         },
                         {
@@ -154,7 +170,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "itemIndex",
-                            "line": 49,
+                            "line": 69,
                             "message": "Cannot access value for name index"
                         },
                         {
@@ -162,7 +178,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "onRemove",
-                            "line": 50,
+                            "line": 70,
                             "message": "Cannot access value for name alarmModel"
                         },
                         {
@@ -170,23 +186,23 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "onEdit",
-                            "line": 53,
+                            "line": 71,
                             "message": "Cannot access value for name root"
                         },
                         {
-                            "codegenResult": 0,
+                            "codegenResult": 2,
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 74,
-                            "message": ""
+                            "line": 92,
+                            "message": "Cannot retrieve a non-object type by ID: alarmModel"
                         },
                         {
                             "codegenResult": 0,
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 71,
+                            "line": 89,
                             "message": ""
                         },
                         {
@@ -194,7 +210,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 72,
+                            "line": 90,
                             "message": ""
                         },
                         {
@@ -202,7 +218,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 88,
+                            "line": 102,
                             "message": ""
                         },
                         {
@@ -210,7 +226,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 85,
+                            "line": 99,
                             "message": ""
                         },
                         {
@@ -218,7 +234,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "right",
-                            "line": 86,
+                            "line": 100,
                             "message": ""
                         }
                     ],

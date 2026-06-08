@@ -22,31 +22,39 @@ Rectangle {
         anchors.margins: 16
         spacing: 12
 
-        // Область для клика (время + название мелодии)
-        Column {
+        // Область для клика (время + название мелодии) - убираем Column, используем Item с вертикальным позиционированием
+        Item {
+            width: 100
+            height: parent.height
             anchors.verticalCenter: parent.verticalCenter
-            spacing: 4
+
             Text {
+                id: timeText
                 text: root.alarmTime
                 color: "white"
                 font.pixelSize: 28
                 font.weight: Font.Medium
+                anchors.top: parent.top
+                anchors.topMargin: 8
             }
+
             Text {
                 text: root.melodyName
                 color: "#8a9b95"
                 font.pixelSize: 12
+                anchors.top: timeText.bottom
+                anchors.topMargin: 4
                 visible: root.melodyName !== "По умолчанию"
             }
+
             MouseArea {
                 anchors.fill: parent
                 onClicked: root.edit()
             }
         }
 
-        Item { width: parent.width - 180; height: 1 }
+        Item { width: parent.width - 220; height: 1 }
 
-        // Переключатель отдельно
         CustomSwitch {
             id: alarmSwitch
             checked: root.alarmEnabled

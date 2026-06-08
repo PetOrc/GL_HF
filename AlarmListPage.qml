@@ -9,13 +9,32 @@ Rectangle {
     property var params: ({})
     signal openPage(string page, var params)
     signal closePage()
-    property alias alarmModel: alarmModel
 
     AlarmModel {
         id: alarmModel
-        onRowsInserted: nextInfo.updateNextAlarm()
-        onRowsRemoved: nextInfo.updateNextAlarm()
-        onDataChanged: nextInfo.updateNextAlarm()
+
+        // После загрузки модели передаём её в AlarmManager
+        Component.onCompleted: {
+            if (alarmManager) {
+                alarmManager.model = alarmModel
+            }
+            if (storageManager) {
+                storageManager.loadAlarms(alarmModel)
+            }
+        }
+    }
+
+    function saveAlarms() {
+        if (storageManager) {
+            storageManager.saveAlarms(alarmModel)
+        }
+    }
+
+    Connections {
+        target: alarmModel
+        function onRowsInserted() { saveAlarms() }
+        function onRowsRemoved() { saveAlarms() }
+        function onDataChanged() { saveAlarms() }
     }
 
     Column {
@@ -24,6 +43,7 @@ Rectangle {
         spacing: 24
 
         TimeDisplay { anchors.horizontalCenter: parent.horizontalCenter }
+
         NextAlarmInfo {
             id: nextInfo
             anchors.horizontalCenter: parent.horizontalCenter
@@ -42,24 +62,22 @@ Rectangle {
             model: alarmModel
             delegate: AlarmItem {
                 width: root.width - 40
-                alarmTime: model.time
+                alarmTime: model.timeString
                 alarmEnabled: model.enabled
                 puzzleType: model.puzzleType || "slide"
-                melodyName: model.melodyName || "По умолчанию"
+                melodyName: "По умолчанию"
                 itemIndex: index
-                onRemove: {
-                    alarmModel.remove(index)
-                }
+                onRemove: alarmModel.removeAlarm(index)
                 onEdit: {
                     root.openPage("edit", {
                         index: index,
-                        time: model.time,
+                        time: model.timeString,
                         enabled: model.enabled,
                         puzzleType: model.puzzleType || "slide",
-                        melodyUrl: model.melodyUrl || "qrc:/sounds/default_alarm.mp3",
-                        melodyName: model.melodyName || "По умолчанию",
+                        melodyUrl: "qrc:/sounds/default_alarm.mp3",
+                        melodyName: "По умолчанию",
                         vibrationPattern: model.vibrationPattern || "default",
-                        duration: model.duration || "until_stop"
+                        duration: model.duration || 0
                     })
                 }
             }
@@ -72,11 +90,7 @@ Rectangle {
         anchors.right: parent.right
         anchors.margins: 20
         onClicked: {
-            root.openPage("edit", {
-                index: -1, time: "07:00", enabled: true,
-                puzzleType: "slide", melodyUrl: "qrc:/sounds/default_alarm.mp3",
-                melodyName: "По умолчанию", vibrationPattern: "default", duration: "until_stop"
-            })
+            alarmModel.addAlarm()
         }
     }
 

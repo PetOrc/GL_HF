@@ -2,7 +2,6 @@ module alarmer1
 typeinfo appalarmer1.qmltypes
 prefer :/qt/qml/alarmer1/
 Main 254.0 Main.qml
-AlarmModel 254.0 AlarmModel.qml
 AlarmItem 254.0 AlarmItem.qml
 AlarmRingDialog 254.0 AlarmRingDialog.qml
 CustomSwitch 254.0 CustomSwitch.qml

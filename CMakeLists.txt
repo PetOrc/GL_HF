@@ -17,7 +17,6 @@ qt_add_qml_module(appalarmer1
     URI alarmer1
     QML_FILES
         Main.qml
-        AlarmModel.qml
         AlarmItem.qml
         AlarmRingDialog.qml
         CustomSwitch.qml
@@ -41,6 +40,14 @@ qt_add_qml_module(appalarmer1
         PlaylistItem.qml
         QML_FILES PuzzleSelectionScreen.qml
         QML_FILES SettingsScreen.qml
+        SOURCES alarmdata.h
+        SOURCES alarmdata.cpp
+        SOURCES alarmmodel.h
+        SOURCES alarmmodel.cpp
+        SOURCES storagemanager.h
+        SOURCES storagemanager.cpp
+        SOURCES alarmmanager.h
+        SOURCES alarmmanager.cpp
 )
 
 qt_add_resources(appalarmer1 "sounds"

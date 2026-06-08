@@ -10,6 +10,10 @@
 #include <QStandardPaths>
 #include <QDir>
 
+#include "alarmmodel.h"
+#include "storagemanager.h"
+#include "alarmmanager.h"
+
 int main(int argc, char *argv[])
 {
     qputenv("QT_IM_MODULE", QByteArray("qtvirtualkeyboard"));
@@ -20,13 +24,16 @@ int main(int argc, char *argv[])
 
     QQmlApplicationEngine engine;
 
-    // Создаём плеер для звука
-    QMediaPlayer *player = new QMediaPlayer(&app);
-    QAudioOutput *audioOutput = new QAudioOutput(&app);
-    player->setAudioOutput(audioOutput);
-    audioOutput->setVolume(0.7);
+    // Регистрируем C++ модели для QML
+    qmlRegisterType<AlarmModel>("alarmer1", 1, 0, "AlarmModel");
+    qmlRegisterType<StorageManager>("alarmer1", 1, 0, "StorageManager");
+    qmlRegisterType<AlarmManager>("alarmer1", 1, 0, "AlarmManager");
 
-    // Создаём дополнительный плеер для предпрослушивания
+    // Создаём менеджеры
+    StorageManager *storageManager = new StorageManager(&app);
+    AlarmManager *alarmManager = new AlarmManager(&app);
+
+    // Создаём плеер для предпрослушивания
     QMediaPlayer *previewPlayer = new QMediaPlayer(&app);
     QAudioOutput *previewOutput = new QAudioOutput(&app);
     previewPlayer->setAudioOutput(previewOutput);
@@ -37,7 +44,8 @@ int main(int argc, char *argv[])
     QDir().mkpath(melodiesPath);
 
     // Регистрируем типы для QML
-    engine.rootContext()->setContextProperty("appPlayer", player);
+    engine.rootContext()->setContextProperty("storageManager", storageManager);
+    engine.rootContext()->setContextProperty("alarmManager", alarmManager);
     engine.rootContext()->setContextProperty("previewPlayer", previewPlayer);
     engine.rootContext()->setContextProperty("melodiesPath", melodiesPath);
 

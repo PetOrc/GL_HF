@@ -67,7 +67,6 @@ include CMakeFiles/appalarmer1_qmllint_module.dir/progress.make
 
 CMakeFiles/appalarmer1_qmllint_module: D:/Qt/6.11.1/mingw_64/bin/qmllint.exe
 CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/Main.qml
-CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/AlarmModel.qml
 CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/AlarmItem.qml
 CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/AlarmRingDialog.qml
 CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/CustomSwitch.qml

@@ -72,7 +72,6 @@ CMakeFiles/appalarmer1_qmlimportscan: .qt/qml_imports/appalarmer1_build.cmake
 .qt/qml_imports/appalarmer1_build.cmake: .qt/rcc/appalarmer1_raw_qml_0.qrc
 .qt/qml_imports/appalarmer1_build.cmake: .qt/rcc/sounds.qrc
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/Main.qml
-.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmModel.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmItem.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmRingDialog.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/CustomSwitch.qml
