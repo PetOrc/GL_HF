@@ -35,6 +35,8 @@ file(REMOVE_RECURSE
   ".rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp"
   ".rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.aotstats"
+  ".rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp"
+  ".rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp"
   ".rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_SettingRow_qml.cpp"

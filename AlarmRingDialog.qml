@@ -5,15 +5,44 @@ Dialog {
     id: root
     modal: true
     property string puzzleType: "slide"
+    property int snoozeMinutes: 5
     width: parent ? parent.width : 400
     height: parent ? parent.height : 600
     x: 0; y: 0
     background: Rectangle { color: "#0a1a14" }
 
+    signal snooze()
+
     Loader {
         id: puzzleLoader
         anchors.fill: parent
+        anchors.bottomMargin: 70
         sourceComponent: getPuzzleComponent(puzzleType)
+    }
+
+    Rectangle {
+        width: 120
+        height: 50
+        radius: 25
+        color: "#2a3a34"
+        anchors.bottom: parent.bottom
+        anchors.bottomMargin: 20
+        anchors.horizontalCenter: parent.horizontalCenter
+
+        Text {
+            text: "Отложить " + snoozeMinutes + " мин"
+            color: "#ffffff"
+            font.pixelSize: 16
+            anchors.centerIn: parent
+        }
+
+        MouseArea {
+            anchors.fill: parent
+            onClicked: {
+                root.snooze()
+                root.close()
+            }
+        }
     }
 
     function getPuzzleComponent(type) {

@@ -9,6 +9,7 @@ appalarmer1_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -1128,6 +1129,8 @@ appalarmer1_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
 	D:/alarmer1/CMakeLists.txt \
+	D:/alarmer1/NotificationManager.cpp \
+	D:/alarmer1/NotificationManager.h \
 	D:/alarmer1/alarmdata.cpp \
 	D:/alarmer1/alarmdata.h \
 	D:/alarmer1/alarmmanager.cpp \
@@ -1143,6 +1146,10 @@ appalarmer1_autogen/timestamp: \
 	D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/3.30.5/CMakeSystem.cmake \
 	D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/moc_predefs.h \
 	D:/alarmer1/main.cpp \
+	D:/alarmer1/melodymodel.cpp \
+	D:/alarmer1/melodymodel.h \
+	D:/alarmer1/playlistmodel.cpp \
+	D:/alarmer1/playlistmodel.h \
 	D:/alarmer1/storagemanager.cpp \
 	D:/alarmer1/storagemanager.h \
 	D:/Qt/Tools/CMake_64/bin/cmake.exe

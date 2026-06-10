@@ -7,7 +7,7 @@ AlarmData::AlarmData(QObject *parent)
     , m_enabled(true)
     , m_repeatDays("")
     , m_melodyId("default")
-    , m_melodyUrl("qrc:/sounds/default_alarm.mp3")  // ДОБАВИТЬ
+    , m_melodyUrl("qrc:/sounds/default_alarm.mp3")
     , m_playlistId("")
     , m_puzzleType("slide")
     , m_vibrationPattern("default")
@@ -32,6 +32,9 @@ void AlarmData::setRepeatDays(const QString &repeatDays) { if (m_repeatDays != r
 QString AlarmData::melodyId() const { return m_melodyId; }
 void AlarmData::setMelodyId(const QString &melodyId) { if (m_melodyId != melodyId) { m_melodyId = melodyId; emit melodyIdChanged(); } }
 
+QString AlarmData::melodyUrl() const { return m_melodyUrl; }
+void AlarmData::setMelodyUrl(const QString &melodyUrl) { if (m_melodyUrl != melodyUrl) { m_melodyUrl = melodyUrl; emit melodyUrlChanged(); } }
+
 QString AlarmData::playlistId() const { return m_playlistId; }
 void AlarmData::setPlaylistId(const QString &playlistId) { if (m_playlistId != playlistId) { m_playlistId = playlistId; emit playlistIdChanged(); } }
 
@@ -52,16 +55,3 @@ void AlarmData::setSnoozeToday(bool snoozeToday) { if (m_snoozeToday != snoozeTo
 
 bool AlarmData::cannotBeStopped() const { return m_cannotBeStopped; }
 void AlarmData::setCannotBeStopped(bool cannotBeStopped) { if (m_cannotBeStopped != cannotBeStopped) { m_cannotBeStopped = cannotBeStopped; emit cannotBeStoppedChanged(); } }
-
-QString AlarmData::melodyUrl() const
-{
-    return m_melodyUrl;
-}
-
-void AlarmData::setMelodyUrl(const QString &melodyUrl)
-{
-    if (m_melodyUrl != melodyUrl) {
-        m_melodyUrl = melodyUrl;
-        emit melodyUrlChanged();
-    }
-}

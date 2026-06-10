@@ -32,7 +32,7 @@
                         {
                             "codegenResult": 2,
                             "column": 16,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "model",
                             "line": 26,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"

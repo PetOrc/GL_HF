@@ -6,7 +6,9 @@
 #include <QJsonArray>
 #include <QJsonObject>
 #include <QString>
-#include "alarmmodel.h"
+
+class AlarmModel;
+class PlaylistModel;  // forward declaration
 
 class StorageManager : public QObject
 {
@@ -24,6 +26,10 @@ public:
     Q_INVOKABLE void saveSettings(const QJsonObject &settings);
     Q_INVOKABLE QJsonObject loadSettings();
 
+    // Добавляем методы для плейлистов
+    Q_INVOKABLE void savePlaylists(PlaylistModel *model);
+    Q_INVOKABLE void loadPlaylists(PlaylistModel *model);
+
 signals:
     void storagePathChanged();
     void saveCompleted();
@@ -33,6 +39,7 @@ private:
     QString m_storagePath;
     QString getAlarmsFilePath() const;
     QString getSettingsFilePath() const;
+    QString getPlaylistsFilePath() const;  // Добавить
 };
 
 #endif // STORAGEMANAGER_H

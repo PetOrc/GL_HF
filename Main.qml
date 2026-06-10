@@ -19,7 +19,6 @@ Window {
     property var currentPageParams: ({})
     property var stackDepth: []
 
-    // Запускаем AlarmManager
     Component.onCompleted: {
         if (alarmManager) {
             alarmManager.start()
@@ -54,7 +53,8 @@ Window {
             "playlist": playlistEditPage,
             "vibration": vibrationPickerPage,
             "duration": durationPickerPage,
-            "settings": settingsPage
+            "settings": settingsPage,
+            "repeatDays": repeatDaysPickerPage
         }
         return components[page] || alarmListPage
     }
@@ -95,21 +95,23 @@ Window {
         id: settingsPage
         SettingsScreen { width: root.width; height: root.height }
     }
+    Component {
+        id: repeatDaysPickerPage
+        RepeatDaysPicker { width: root.width; height: root.height }
+    }
 
     Loader {
         id: pageLoader
+
         anchors.fill: parent
         sourceComponent: alarmListPage
+
         onLoaded: {
-            if (pageLoader.item) {
-                if (pageLoader.item.openPage) pageLoader.item.openPage.connect(pushPage)
-                if (pageLoader.item.closePage) pageLoader.item.closePage.connect(popPage)
-                if (pageLoader.item.params !== undefined) pageLoader.item.params = currentPageParams
-            }
+            if (item && item.params !== undefined)
+                item.params = currentPageParams
         }
     }
 
-    // Диалог срабатывания будильника
     AlarmRingDialog {
         id: alarmRingDialog
         onAccepted: {
@@ -122,9 +124,13 @@ Window {
                 alarmManager.stopRinging()
             }
         }
+        onSnooze: {
+            if (alarmManager) {
+                alarmManager.snooze(5)
+            }
+        }
     }
 
-    // Подключаем сигнал от AlarmManager
     Connections {
         target: alarmManager
         function onAlarmTriggered(index, time, puzzleType) {

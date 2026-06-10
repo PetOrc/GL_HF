@@ -90,6 +90,7 @@ CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/MelodyItem.qml
 CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/PlaylistItem.qml
 CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/PuzzleSelectionScreen.qml
 CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/SettingsScreen.qml
+CMakeFiles/appalarmer1_qmllint_module: D:/alarmer1/RepeatDaysPicker.qml
 CMakeFiles/appalarmer1_qmllint_module: .rcc/qmllint/appalarmer1_module.rsp
 	cd /d D:\alarmer1 && call D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\.qt\bin\qt_setup_tool_path.bat D:/Qt/6.11.1/mingw_64/bin/qmllint.exe @D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmllint/appalarmer1_module.rsp
 

@@ -48,7 +48,7 @@
                         {
                             "codegenResult": 2,
                             "column": 13,
-                            "durationMicroseconds": 6000,
+                            "durationMicroseconds": 19000,
                             "functionName": "drawIcon",
                             "line": 28,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
@@ -66,7 +66,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 98,
+                            "line": 112,
                             "message": ""
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 97,
+                            "line": 111,
                             "message": ""
                         }
                     ],

@@ -79,18 +79,34 @@
                         },
                         {
                             "codegenResult": 2,
+                            "column": 33,
+                            "durationMicroseconds": 0,
+                            "functionName": "repeatDays",
+                            "line": 21,
+                            "message": "Cannot load property repeatDays from AlarmEditPage::params with type QVariant."
+                        },
+                        {
+                            "codegenResult": 2,
                             "column": 5,
                             "durationMicroseconds": 2000,
                             "functionName": "saveAndClose",
-                            "line": 426,
+                            "line": 471,
                             "message": "Cannot load property alarmModel from conversion to QQuickItem."
                         },
                         {
                             "codegenResult": 2,
                             "column": 5,
                             "durationMicroseconds": 0,
+                            "functionName": "getRepeatDaysDisplay",
+                            "line": 509,
+                            "message": "Functions without type annotations won't be compiled"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 5,
+                            "durationMicroseconds": 0,
                             "functionName": "getPuzzleName",
-                            "line": 463,
+                            "line": 520,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -98,7 +114,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "getVibrationName",
-                            "line": 474,
+                            "line": 531,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -106,7 +122,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "getDurationName",
-                            "line": 485,
+                            "line": 542,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -114,7 +130,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 25,
+                            "line": 26,
                             "message": ""
                         },
                         {
@@ -122,7 +138,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 36,
+                            "line": 37,
                             "message": ""
                         },
                         {
@@ -130,7 +146,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 33,
+                            "line": 34,
                             "message": ""
                         },
                         {
@@ -138,7 +154,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 35,
+                            "line": 36,
                             "message": ""
                         },
                         {
@@ -146,7 +162,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 40,
+                            "line": 41,
                             "message": "Cannot access value for name editIndex"
                         },
                         {
@@ -154,7 +170,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 43,
+                            "line": 44,
                             "message": ""
                         },
                         {
@@ -162,7 +178,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 44,
+                            "line": 45,
                             "message": ""
                         },
                         {
@@ -170,7 +186,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "contentHeight",
-                            "line": 51,
+                            "line": 52,
                             "message": ""
                         },
                         {
@@ -178,7 +194,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 49,
+                            "line": 50,
                             "message": ""
                         },
                         {
@@ -186,7 +202,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 56,
+                            "line": 57,
                             "message": ""
                         },
                         {
@@ -194,7 +210,7 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 66,
+                            "line": 67,
                             "message": ""
                         },
                         {
@@ -202,7 +218,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 69,
+                            "line": 70,
                             "message": ""
                         },
                         {
@@ -210,7 +226,7 @@
                             "column": 51,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 73,
+                            "line": 74,
                             "message": ""
                         },
                         {
@@ -218,7 +234,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 78,
+                            "line": 79,
                             "message": "Cannot access value for name alarmTime"
                         },
                         {
@@ -226,7 +242,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 81,
+                            "line": 82,
                             "message": ""
                         },
                         {
@@ -234,7 +250,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 92,
+                            "line": 93,
                             "message": "Cannot access value for name alarmTime"
                         },
                         {
@@ -242,7 +258,7 @@
                             "column": 42,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 95,
+                            "line": 96,
                             "message": ""
                         },
                         {
@@ -250,23 +266,23 @@
                             "column": 51,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 100,
+                            "line": 101,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 48,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onClicked",
+                            "line": 110,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 51,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
                             "line": 109,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 51,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 108,
                             "message": ""
                         },
                         {
@@ -274,7 +290,7 @@
                             "column": 107,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 115,
+                            "line": 116,
                             "message": ""
                         },
                         {
@@ -282,15 +298,15 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
+                            "line": 122,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 51,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
                             "line": 121,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 51,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 120,
                             "message": ""
                         },
                         {
@@ -298,23 +314,23 @@
                             "column": 107,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 127,
+                            "line": 128,
                             "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 48,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "onClicked",
+                            "line": 138,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 51,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
                             "line": 137,
-                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 51,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 136,
                             "message": ""
                         },
                         {
@@ -322,7 +338,7 @@
                             "column": 107,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 143,
+                            "line": 144,
                             "message": ""
                         },
                         {
@@ -330,7 +346,7 @@
                             "column": 48,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 149,
+                            "line": 150,
                             "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
@@ -338,7 +354,7 @@
                             "column": 51,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 148,
+                            "line": 149,
                             "message": ""
                         },
                         {
@@ -346,7 +362,7 @@
                             "column": 107,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 155,
+                            "line": 156,
                             "message": ""
                         },
                         {
@@ -354,7 +370,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 164,
+                            "line": 165,
                             "message": ""
                         },
                         {
@@ -362,7 +378,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 170,
+                            "line": 171,
                             "message": ""
                         },
                         {
@@ -370,7 +386,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 178,
+                            "line": 179,
                             "message": ""
                         },
                         {
@@ -378,7 +394,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 181,
+                            "line": 182,
                             "message": ""
                         },
                         {
@@ -386,7 +402,79 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 184,
+                            "line": 185,
+                            "message": "Cannot access value for name repeatDays"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 188,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 195,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 32,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 201,
+                            "message": "Cannot access value for name repeatDays"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 200,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 209,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 215,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 223,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 226,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 229,
                             "message": "Cannot access value for name melodyName"
                         },
                         {
@@ -394,7 +482,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 187,
+                            "line": 232,
                             "message": ""
                         },
                         {
@@ -402,7 +490,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 194,
+                            "line": 239,
                             "message": ""
                         },
                         {
@@ -410,7 +498,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 200,
+                            "line": 245,
                             "message": "Cannot access value for name melodyUrl"
                         },
                         {
@@ -418,7 +506,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 199,
+                            "line": 244,
                             "message": ""
                         },
                         {
@@ -426,7 +514,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 211,
+                            "line": 256,
                             "message": ""
                         },
                         {
@@ -434,7 +522,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 217,
+                            "line": 262,
                             "message": ""
                         },
                         {
@@ -442,7 +530,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 225,
+                            "line": 270,
                             "message": ""
                         },
                         {
@@ -450,7 +538,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 228,
+                            "line": 273,
                             "message": ""
                         },
                         {
@@ -458,7 +546,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 231,
+                            "line": 276,
                             "message": "Cannot access value for name puzzleType"
                         },
                         {
@@ -466,7 +554,7 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 234,
+                            "line": 279,
                             "message": ""
                         },
                         {
@@ -474,103 +562,15 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 237,
-                            "message": "Cannot access value for name puzzleType"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 43,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 236,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "onToggled",
-                            "line": 246,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "onToggled",
-                            "line": 246,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 49,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 245,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 24,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 257,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 35,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 263,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 49,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 271,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 35,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 274,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 31,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 277,
-                            "message": "Cannot access value for name vibrationPattern"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 49,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 280,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 40,
-                            "durationMicroseconds": 0,
-                            "functionName": "onClicked",
-                            "line": 283,
-                            "message": "Cannot access value for name vibrationPattern"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 43,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
                             "line": 282,
+                            "message": "Cannot access value for name puzzleType"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 281,
                             "message": ""
                         },
                         {
@@ -578,39 +578,15 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onToggled",
-                            "line": 292,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "onToggled",
-                            "line": 292,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 49,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
                             "line": 291,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 24,
+                            "column": 36,
                             "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 299,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 35,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
-                            "line": 305,
+                            "functionName": "onToggled",
+                            "line": 291,
                             "message": ""
                         },
                         {
@@ -618,7 +594,31 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 313,
+                            "line": 290,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 302,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 308,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 316,
                             "message": ""
                         },
                         {
@@ -626,7 +626,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 316,
+                            "line": 319,
                             "message": ""
                         },
                         {
@@ -634,15 +634,47 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 319,
-                            "message": "Cannot access value for name duration"
+                            "line": 322,
+                            "message": "Cannot access value for name vibrationPattern"
                         },
                         {
                             "codegenResult": 0,
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 322,
+                            "line": 325,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 40,
+                            "durationMicroseconds": 0,
+                            "functionName": "onClicked",
+                            "line": 328,
+                            "message": "Cannot access value for name vibrationPattern"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 43,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 327,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "onToggled",
+                            "line": 337,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "onToggled",
+                            "line": 337,
                             "message": ""
                         },
                         {
@@ -650,7 +682,63 @@
                             "column": 49,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 329,
+                            "line": 336,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 344,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 350,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 358,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 361,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 31,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 364,
+                            "message": "Cannot access value for name duration"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 367,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 374,
                             "message": ""
                         },
                         {
@@ -658,7 +746,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 335,
+                            "line": 380,
                             "message": "Cannot access value for name duration"
                         },
                         {
@@ -666,7 +754,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 334,
+                            "line": 379,
                             "message": ""
                         },
                         {
@@ -674,92 +762,20 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 343,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 353,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 32,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 359,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 49,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 363,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 36,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 367,
-                            "message": "Cannot access value for name volumeValue"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 368,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 28,
-                            "durationMicroseconds": 0,
-                            "functionName": "x",
-                            "line": 383,
-                            "message": "Cannot access value for name volumeValue"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 49,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 382,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 44,
-                            "durationMicroseconds": 1000,
-                            "functionName": "onPositionChanged",
-                            "line": 389,
-                            "message": "Cannot find name volumeValue"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 44,
-                            "durationMicroseconds": 0,
-                            "functionName": "onPositionChanged",
-                            "line": 389,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 39,
-                            "durationMicroseconds": 0,
-                            "functionName": "fill",
                             "line": 388,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 24,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 398,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "width",
                             "line": 404,
@@ -767,10 +783,82 @@
                         },
                         {
                             "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 408,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 412,
+                            "message": "Cannot access value for name volumeValue"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 37,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 413,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 28,
+                            "durationMicroseconds": 0,
+                            "functionName": "x",
+                            "line": 428,
+                            "message": "Cannot access value for name volumeValue"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 49,
+                            "durationMicroseconds": 0,
+                            "functionName": "verticalCenter",
+                            "line": 427,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 44,
+                            "durationMicroseconds": 1000,
+                            "functionName": "onPositionChanged",
+                            "line": 434,
+                            "message": "Cannot find name volumeValue"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 44,
+                            "durationMicroseconds": 0,
+                            "functionName": "onPositionChanged",
+                            "line": 434,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 39,
+                            "durationMicroseconds": 0,
+                            "functionName": "fill",
+                            "line": 433,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 24,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 449,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 413,
+                            "line": 458,
                             "message": ""
                         },
                         {
@@ -778,7 +866,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 418,
+                            "line": 463,
                             "message": "method saveAndClose cannot be resolved."
                         },
                         {
@@ -786,7 +874,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 417,
+                            "line": 462,
                             "message": ""
                         }
                     ],

@@ -363,7 +363,7 @@ CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QAbstractListModel \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList D:\alarmer1\alarmdata.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTime D:\alarmer1\playlistmodel.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QFile \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfiledevice.h \

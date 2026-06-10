@@ -401,10 +401,6 @@ CMakeFiles/appalarmer1.dir/main.cpp.obj: D:\alarmer1\main.cpp \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlabstracturlinterceptor.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/QQmlContext \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlcontext.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
@@ -414,7 +410,6 @@ CMakeFiles/appalarmer1.dir/main.cpp.obj: D:\alarmer1\main.cpp \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QStandardPaths \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstandardpaths.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
@@ -475,4 +470,7 @@ CMakeFiles/appalarmer1.dir/main.cpp.obj: D:\alarmer1\main.cpp \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h \
- D:\alarmer1\alarmmanager.h
+ D:\alarmer1\alarmmanager.h D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime D:\alarmer1\melodymodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl D:\alarmer1\playlistmodel.h

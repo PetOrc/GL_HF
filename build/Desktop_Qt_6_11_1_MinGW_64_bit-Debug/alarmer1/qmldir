@@ -25,5 +25,6 @@ MelodyItem 254.0 MelodyItem.qml
 PlaylistItem 254.0 PlaylistItem.qml
 PuzzleSelectionScreen 254.0 PuzzleSelectionScreen.qml
 SettingsScreen 254.0 SettingsScreen.qml
+RepeatDaysPicker 254.0 RepeatDaysPicker.qml
 depends QtQuick
 

@@ -9,6 +9,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "" "appalarmer1_autogen/timestamp" "custom" "appalarmer1_autogen/deps"
+  "D:/alarmer1/NotificationManager.cpp" "CMakeFiles/appalarmer1.dir/NotificationManager.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/NotificationManager.cpp.obj.d"
   "D:/alarmer1/alarmdata.cpp" "CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj.d"
   "D:/alarmer1/alarmmanager.cpp" "CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj.d"
   "D:/alarmer1/alarmmodel.cpp" "CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj.d"
@@ -35,6 +36,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.obj.d"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.obj.d"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.obj.d"
+  "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.obj.d"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj.d"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.obj.d"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.obj.d"
@@ -43,6 +45,8 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_VibrationPickerPage_qml.cpp.obj.d"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_qmlcache_loader.cpp.obj.d"
   "D:/alarmer1/main.cpp" "CMakeFiles/appalarmer1.dir/main.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/main.cpp.obj.d"
+  "D:/alarmer1/melodymodel.cpp" "CMakeFiles/appalarmer1.dir/melodymodel.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/melodymodel.cpp.obj.d"
+  "D:/alarmer1/playlistmodel.cpp" "CMakeFiles/appalarmer1.dir/playlistmodel.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/playlistmodel.cpp.obj.d"
   "D:/alarmer1/storagemanager.cpp" "CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj" "gcc" "CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj.d"
   )
 
@@ -66,6 +70,7 @@ set(CMAKE_MULTIPLE_OUTPUT_PAIRS
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp"
+  "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp"
   "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp.aotstats" "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp"

@@ -9,6 +9,8 @@ Rectangle {
     property var params: ({})
     property string currentUrl: params.currentUrl || ""
     property string currentName: params.currentName || ""
+    property bool forPlaylist: params.forPlaylist || false
+    property int playlistId: params.playlistId || -1
     signal openPage(string page, var params)
     signal closePage()
 
@@ -61,7 +63,7 @@ Rectangle {
                         Item { width: parent.width - 150; height: 1 }
 
                         Text {
-                            text: melodiesExpanded ? "▼" : "►"
+                            text: melodiesExpanded ? "▼" : "▶"
                             color: "#5a9b7f"
                             font.pixelSize: 18
                             anchors.verticalCenter: parent.verticalCenter
@@ -81,19 +83,71 @@ Rectangle {
 
                     Repeater {
                         model: melodyModel
-                        delegate: MelodyItem {
+                        delegate: Rectangle {
                             width: parent.width
-                            melodyName: model.name
-                            melodyDuration: model.duration
-                            isSelected: currentUrl === model.url
-                            onSelected: {
-                                currentUrl = model.url
-                                currentName = model.name
-                                root.closePage()
+                            height: 60
+                            radius: 12
+                            color: mouseArea.containsMouse ? "#2a3a34" : "#1a2a24"
+
+                            Row {
+                                anchors.fill: parent
+                                anchors.margins: 12
+                                spacing: 12
+
+                                CustomButton {
+                                    iconType: "play"
+                                    width: 36
+                                    height: 36
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    onClicked: {
+                                        previewPlayer.setSource(model.url)
+                                        previewPlayer.play()
+                                    }
+                                }
+
+                                Column {
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    spacing: 4
+                                    Text {
+                                        text: model.name
+                                        color: currentUrl === model.url ? "#5a9b7f" : "#ffffff"
+                                        font.pixelSize: 16
+                                    }
+                                    Text {
+                                        text: model.duration
+                                        color: "#8a9b95"
+                                        font.pixelSize: 12
+                                        visible: model.duration !== ""
+                                    }
+                                }
+
+                                Item { width: parent.width - 250; height: 1 }
+
+                                Text {
+                                    text: model.duration
+                                    color: "#8a9b95"
+                                    font.pixelSize: 14
+                                    anchors.verticalCenter: parent.verticalCenter
+                                    visible: model.duration !== ""
+                                }
                             }
-                            onPlayRequested: {
-                                previewPlayer.setSource(model.url)
-                                previewPlayer.play()
+
+                            MouseArea {
+                                id: mouseArea
+                                anchors.fill: parent
+                                hoverEnabled: true
+                                onClicked: {
+                                    if (forPlaylist && playlistId >= 0) {
+                                        // Добавляем в плейлист
+                                        playlistModel.addMelodyToPlaylist(playlistId, model.id)
+                                        root.closePage()
+                                    } else {
+                                        // Выбираем мелодию для будильника
+                                        currentUrl = model.url
+                                        currentName = model.name
+                                        root.closePage()
+                                    }
+                                }
                             }
                         }
                     }
@@ -120,7 +174,7 @@ Rectangle {
                         MouseArea {
                             anchors.fill: parent
                             onClicked: {
-                                // Открыть системный диалог выбора файлов
+                                // TODO: Открыть системный диалог выбора файлов
                                 console.log("Выбор файлов мелодий")
                             }
                         }
@@ -154,7 +208,7 @@ Rectangle {
                         Item { width: parent.width - 150; height: 1 }
 
                         Text {
-                            text: playlistsExpanded ? "▼" : "►"
+                            text: playlistsExpanded ? "▼" : "▶"
                             color: "#5a9b7f"
                             font.pixelSize: 18
                             anchors.verticalCenter: parent.verticalCenter
@@ -176,7 +230,7 @@ Rectangle {
                         model: playlistModel
                         delegate: Rectangle {
                             width: parent.width
-                            height: 50
+                            height: 60
                             radius: 12
                             color: "#1a2a24"
 
@@ -185,19 +239,27 @@ Rectangle {
                                 anchors.margins: 16
                                 spacing: 12
 
-                                Text {
-                                    text: model.name
-                                    color: "#ffffff"
-                                    font.pixelSize: 16
+                                Column {
                                     anchors.verticalCenter: parent.verticalCenter
+                                    spacing: 4
+                                    Text {
+                                        text: model.name
+                                        color: "#ffffff"
+                                        font.pixelSize: 16
+                                    }
+                                    Text {
+                                        text: model.melodyCount + " мелодий"
+                                        color: "#8a9b95"
+                                        font.pixelSize: 12
+                                    }
                                 }
 
-                                Item { width: parent.width - 150; height: 1 }
+                                Item { width: parent.width - 200; height: 1 }
 
                                 Text {
-                                    text: model.melodyCount + " мел."
-                                    color: "#8a9b95"
-                                    font.pixelSize: 12
+                                    text: "›"
+                                    color: "#5a9b7f"
+                                    font.pixelSize: 24
                                     anchors.verticalCenter: parent.verticalCenter
                                 }
                             }
@@ -205,10 +267,18 @@ Rectangle {
                             MouseArea {
                                 anchors.fill: parent
                                 onClicked: {
-                                    root.openPage("playlist", {
-                                        playlistId: model.id,
-                                        playlistName: model.name
-                                    })
+                                    if (forPlaylist) {
+                                        // Выбираем плейлист как источник
+                                        currentUrl = "playlist:" + model.id
+                                        currentName = model.name
+                                        root.closePage()
+                                    } else {
+                                        // Открываем редактор плейлиста
+                                        root.openPage("playlist", {
+                                            playlistId: model.id,
+                                            playlistName: model.name
+                                        })
+                                    }
                                 }
                             }
                         }
@@ -237,7 +307,7 @@ Rectangle {
                             anchors.fill: parent
                             onClicked: {
                                 var newName = "Плейлист " + (playlistModel.count + 1)
-                                playlistModel.append({ name: newName, melodyCount: 0, melodies: [] })
+                                playlistModel.addPlaylist(newName)
                             }
                         }
                     }

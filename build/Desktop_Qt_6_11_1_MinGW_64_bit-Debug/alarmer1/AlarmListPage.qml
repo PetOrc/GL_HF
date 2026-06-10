@@ -10,24 +10,15 @@ Rectangle {
     signal openPage(string page, var params)
     signal closePage()
 
-    AlarmModel {
-        id: alarmModel
+    AlarmModel { id: alarmModel }
 
-        // После загрузки модели передаём её в AlarmManager
-        Component.onCompleted: {
-            if (alarmManager) {
-                alarmManager.model = alarmModel
-            }
-            if (storageManager) {
-                storageManager.loadAlarms(alarmModel)
-            }
-        }
+    Component.onCompleted: {
+        if (alarmManager) alarmManager.model = alarmModel
+        if (storageManager) storageManager.loadAlarms(alarmModel)
     }
 
     function saveAlarms() {
-        if (storageManager) {
-            storageManager.saveAlarms(alarmModel)
-        }
+        if (storageManager) storageManager.saveAlarms(alarmModel)
     }
 
     Connections {
@@ -43,7 +34,6 @@ Rectangle {
         spacing: 24
 
         TimeDisplay { anchors.horizontalCenter: parent.horizontalCenter }
-
         NextAlarmInfo {
             id: nextInfo
             anchors.horizontalCenter: parent.horizontalCenter
@@ -54,7 +44,6 @@ Rectangle {
         Text { text: "Мои будильники"; color: "#ffffff"; font.pixelSize: 20; font.weight: Font.Medium }
 
         ListView {
-            id: listView
             width: parent.width
             height: parent.height - 300
             spacing: 12
@@ -66,18 +55,17 @@ Rectangle {
                 alarmEnabled: model.enabled
                 puzzleType: model.puzzleType || "slide"
                 melodyName: "По умолчанию"
+                repeatDays: model.repeatDays || ""
                 itemIndex: index
                 onRemove: alarmModel.removeAlarm(index)
                 onEdit: {
                     root.openPage("edit", {
-                        index: index,
-                        time: model.timeString,
-                        enabled: model.enabled,
+                        index: index, time: model.timeString, enabled: model.enabled,
                         puzzleType: model.puzzleType || "slide",
-                        melodyUrl: "qrc:/sounds/default_alarm.mp3",
+                        melodyUrl: model.melodyUrl || "qrc:/sounds/default_alarm.mp3",
                         melodyName: "По умолчанию",
                         vibrationPattern: model.vibrationPattern || "default",
-                        duration: model.duration || 0
+                        duration: model.duration || 0, repeatDays: model.repeatDays || ""
                     })
                 }
             }
@@ -89,9 +77,7 @@ Rectangle {
         anchors.bottom: parent.bottom
         anchors.right: parent.right
         anchors.margins: 20
-        onClicked: {
-            alarmModel.addAlarm()
-        }
+        onClicked: alarmModel.addAlarm()
     }
 
     CustomButton {
@@ -99,8 +85,6 @@ Rectangle {
         anchors.bottom: parent.bottom
         anchors.right: parent.right
         anchors.rightMargin: 96
-        onClicked: {
-            root.openPage("settings", {})
-        }
+        onClicked: root.openPage("settings", {})
     }
 }

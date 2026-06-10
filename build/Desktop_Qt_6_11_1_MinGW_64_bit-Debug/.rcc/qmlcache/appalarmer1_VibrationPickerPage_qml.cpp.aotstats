@@ -24,7 +24,7 @@
                         {
                             "codegenResult": 2,
                             "column": 28,
-                            "durationMicroseconds": 0,
+                            "durationMicroseconds": 1000,
                             "functionName": "patterns",
                             "line": 12,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"

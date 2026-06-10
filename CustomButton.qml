@@ -83,6 +83,20 @@ Item {
                     ctx.lineTo(8, height-8)
                     ctx.stroke()
                     break
+                case "tomorrow":
+                    ctx.beginPath()
+                    ctx.moveTo(width/2, 4)
+                    ctx.lineTo(width/2, height-4)
+                    ctx.moveTo(4, height/2)
+                    ctx.lineTo(width-4, height/2)
+                    ctx.stroke()
+                    ctx.beginPath()
+                    ctx.moveTo(width-8, height/2)
+                    ctx.lineTo(width-4, height/2-4)
+                    ctx.moveTo(width-8, height/2)
+                    ctx.lineTo(width-4, height/2+4)
+                    ctx.stroke()
+                    break
                 }
             }
         }

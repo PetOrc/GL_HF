@@ -5,7 +5,6 @@ AlarmModel::AlarmModel(QObject *parent)
     : QAbstractListModel(parent)
     , m_nextId(0)
 {
-    // Тестовые данные
     addAlarm();
     addAlarm();
     if (m_alarms.size() >= 2) {
@@ -78,7 +77,7 @@ void AlarmModel::addAlarm()
     AlarmData *alarm = new AlarmData(this);
     alarm->setId(m_nextId++);
     alarm->setTime(time);
-    alarm->setMelodyUrl("qrc:/sounds/default_alarm.mp3");  // ДОБАВИТЬ
+    alarm->setMelodyUrl("qrc:/sounds/default_alarm.mp3");
     m_alarms.append(alarm);
     endInsertRows();
     emit countChanged();
@@ -103,13 +102,14 @@ void AlarmModel::setProperty(int idx, const QString &property, const QVariant &v
     if (property == "time") alarm->setTime(value.toTime());
     else if (property == "timeString") alarm->setTime(QTime::fromString(value.toString(), "hh:mm"));
     else if (property == "enabled") alarm->setEnabled(value.toBool());
+    else if (property == "repeatDays") alarm->setRepeatDays(value.toString());
     else if (property == "puzzleType") alarm->setPuzzleType(value.toString());
     else if (property == "melodyId") alarm->setMelodyId(value.toString());
     else if (property == "melodyUrl") alarm->setMelodyUrl(value.toString());
     else if (property == "vibrationPattern") alarm->setVibrationPattern(value.toString());
     else if (property == "duration") alarm->setDuration(value.toInt());
+    else if (property == "volume") alarm->setVolume(value.toInt());
 
-    // ИСПРАВЛЕНО: используем QAbstractListModel::index
     QModelIndex modelIndex = QAbstractListModel::index(idx, 0);
     emit dataChanged(modelIndex, modelIndex);
 }
@@ -124,11 +124,13 @@ QVariant AlarmModel::get(int index, const QString &role) const
     if (role == "time") return alarm->time();
     if (role == "timeString") return alarm->time().toString("hh:mm");
     if (role == "enabled") return alarm->enabled();
+    if (role == "repeatDays") return alarm->repeatDays();
     if (role == "puzzleType") return alarm->puzzleType();
     if (role == "melodyId") return alarm->melodyId();
     if (role == "melodyUrl") return alarm->melodyUrl();
     if (role == "vibrationPattern") return alarm->vibrationPattern();
     if (role == "duration") return alarm->duration();
+    if (role == "volume") return alarm->volume();
 
     return QVariant();
 }

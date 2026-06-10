@@ -13,7 +13,7 @@ class AlarmData : public QObject
     Q_PROPERTY(bool enabled READ enabled WRITE setEnabled NOTIFY enabledChanged)
     Q_PROPERTY(QString repeatDays READ repeatDays WRITE setRepeatDays NOTIFY repeatDaysChanged)
     Q_PROPERTY(QString melodyId READ melodyId WRITE setMelodyId NOTIFY melodyIdChanged)
-    Q_PROPERTY(QString melodyUrl READ melodyUrl WRITE setMelodyUrl NOTIFY melodyUrlChanged)  // ДОБАВИТЬ
+    Q_PROPERTY(QString melodyUrl READ melodyUrl WRITE setMelodyUrl NOTIFY melodyUrlChanged)
     Q_PROPERTY(QString playlistId READ playlistId WRITE setPlaylistId NOTIFY playlistIdChanged)
     Q_PROPERTY(QString puzzleType READ puzzleType WRITE setPuzzleType NOTIFY puzzleTypeChanged)
     Q_PROPERTY(QString vibrationPattern READ vibrationPattern WRITE setVibrationPattern NOTIFY vibrationPatternChanged)
@@ -40,8 +40,8 @@ public:
     QString melodyId() const;
     void setMelodyId(const QString &melodyId);
 
-    QString melodyUrl() const;           // ДОБАВИТЬ
-    void setMelodyUrl(const QString &melodyUrl);  // ДОБАВИТЬ
+    QString melodyUrl() const;
+    void setMelodyUrl(const QString &melodyUrl);
 
     QString playlistId() const;
     void setPlaylistId(const QString &playlistId);
@@ -70,7 +70,7 @@ signals:
     void enabledChanged();
     void repeatDaysChanged();
     void melodyIdChanged();
-    void melodyUrlChanged();  // ДОБАВИТЬ
+    void melodyUrlChanged();
     void playlistIdChanged();
     void puzzleTypeChanged();
     void vibrationPatternChanged();
@@ -85,7 +85,7 @@ private:
     bool m_enabled;
     QString m_repeatDays;
     QString m_melodyId;
-    QString m_melodyUrl;  // ДОБАВИТЬ
+    QString m_melodyUrl;
     QString m_playlistId;
     QString m_puzzleType;
     QString m_vibrationPattern;

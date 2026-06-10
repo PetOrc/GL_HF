@@ -173,6 +173,13 @@ namespace _qt_qml_alarmer1_SettingsScreen_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
+namespace _qt_qml_alarmer1_RepeatDaysPicker_qml { 
+    extern const unsigned char qmlData[];
+    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
+    const QQmlPrivate::CachedQmlUnit unit = {
+        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
+    };
+}
 
 }
 namespace {
@@ -211,6 +218,7 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/PlaylistItem.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_PlaylistItem_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/PuzzleSelectionScreen.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_PuzzleSelectionScreen_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/SettingsScreen.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_SettingsScreen_qml::unit);
+    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/RepeatDaysPicker.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_RepeatDaysPicker_qml::unit);
     QQmlPrivate::RegisterQmlUnitCacheHook registration;
     registration.structVersion = 0;
     registration.lookupCachedQmlUnit = &lookupCachedUnit;

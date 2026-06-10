@@ -51,6 +51,9 @@ template <> constexpr inline auto StorageManager::qt_create_metaobjectdata<qt_me
         "QJsonObject",
         "settings",
         "loadSettings",
+        "savePlaylists",
+        "PlaylistModel*",
+        "loadPlaylists",
         "storagePath"
     };
 
@@ -75,10 +78,18 @@ template <> constexpr inline auto StorageManager::qt_create_metaobjectdata<qt_me
         }}),
         // Method 'loadSettings'
         QtMocHelpers::MethodData<QJsonObject()>(12, 2, QMC::AccessPublic, 0x80000000 | 10),
+        // Method 'savePlaylists'
+        QtMocHelpers::MethodData<void(PlaylistModel *)>(13, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { 0x80000000 | 14, 7 },
+        }}),
+        // Method 'loadPlaylists'
+        QtMocHelpers::MethodData<void(PlaylistModel *)>(15, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { 0x80000000 | 14, 7 },
+        }}),
     };
     QtMocHelpers::UintData qt_properties {
         // property 'storagePath'
-        QtMocHelpers::PropertyData<QString>(13, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 0),
+        QtMocHelpers::PropertyData<QString>(16, QMetaType::QString, QMC::DefaultPropertyFlags | QMC::Writable | QMC::StdCppSet, 0),
     };
     QtMocHelpers::UintData qt_enums {
     };
@@ -108,26 +119,9 @@ void StorageManager::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _
         case 5: _t->saveSettings((*reinterpret_cast<std::add_pointer_t<QJsonObject>>(_a[1]))); break;
         case 6: { QJsonObject _r = _t->loadSettings();
             if (_a[0]) *reinterpret_cast<QJsonObject*>(_a[0]) = std::move(_r); }  break;
+        case 7: _t->savePlaylists((*reinterpret_cast<std::add_pointer_t<PlaylistModel*>>(_a[1]))); break;
+        case 8: _t->loadPlaylists((*reinterpret_cast<std::add_pointer_t<PlaylistModel*>>(_a[1]))); break;
         default: ;
-        }
-    }
-    if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        switch (_id) {
-        default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
-        case 3:
-            switch (*reinterpret_cast<int*>(_a[1])) {
-            default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
-            case 0:
-                *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< AlarmModel* >(); break;
-            }
-            break;
-        case 4:
-            switch (*reinterpret_cast<int*>(_a[1])) {
-            default: *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType(); break;
-            case 0:
-                *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType::fromType< AlarmModel* >(); break;
-            }
-            break;
         }
     }
     if (_c == QMetaObject::IndexOfMethod) {
@@ -173,14 +167,14 @@ int StorageManager::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 7)
+        if (_id < 9)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 7;
+        _id -= 9;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 7)
-            qt_static_metacall(this, _c, _id, _a);
-        _id -= 7;
+        if (_id < 9)
+            *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
+        _id -= 9;
     }
     if (_c == QMetaObject::ReadProperty || _c == QMetaObject::WriteProperty
             || _c == QMetaObject::ResetProperty || _c == QMetaObject::BindableProperty

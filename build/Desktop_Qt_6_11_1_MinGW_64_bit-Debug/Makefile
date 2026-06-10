@@ -420,6 +420,30 @@ appalarmer1_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1_autogen.dir\build.make CMakeFiles/appalarmer1_autogen.dir/build
 .PHONY : appalarmer1_autogen/fast
 
+NotificationManager.obj: NotificationManager.cpp.obj
+.PHONY : NotificationManager.obj
+
+# target to build an object file
+NotificationManager.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/NotificationManager.cpp.obj
+.PHONY : NotificationManager.cpp.obj
+
+NotificationManager.i: NotificationManager.cpp.i
+.PHONY : NotificationManager.i
+
+# target to preprocess a source file
+NotificationManager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/NotificationManager.cpp.i
+.PHONY : NotificationManager.cpp.i
+
+NotificationManager.s: NotificationManager.cpp.s
+.PHONY : NotificationManager.s
+
+# target to generate assembly for a file
+NotificationManager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/NotificationManager.cpp.s
+.PHONY : NotificationManager.cpp.s
+
 alarmdata.obj: alarmdata.cpp.obj
 .PHONY : alarmdata.obj
 
@@ -1044,6 +1068,30 @@ build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelec
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.s
 .PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp.s
 
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.obj: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.obj
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.obj
+
+# target to build an object file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.obj
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.obj
+
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.i: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.i
+
+# target to preprocess a source file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.i
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.i
+
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.s: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.s
+
+# target to generate assembly for a file
+build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.s
+.PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp.s
+
 build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.obj: build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp.obj
 .PHONY : build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.obj
 
@@ -1236,6 +1284,54 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+melodymodel.obj: melodymodel.cpp.obj
+.PHONY : melodymodel.obj
+
+# target to build an object file
+melodymodel.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/melodymodel.cpp.obj
+.PHONY : melodymodel.cpp.obj
+
+melodymodel.i: melodymodel.cpp.i
+.PHONY : melodymodel.i
+
+# target to preprocess a source file
+melodymodel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/melodymodel.cpp.i
+.PHONY : melodymodel.cpp.i
+
+melodymodel.s: melodymodel.cpp.s
+.PHONY : melodymodel.s
+
+# target to generate assembly for a file
+melodymodel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/melodymodel.cpp.s
+.PHONY : melodymodel.cpp.s
+
+playlistmodel.obj: playlistmodel.cpp.obj
+.PHONY : playlistmodel.obj
+
+# target to build an object file
+playlistmodel.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/playlistmodel.cpp.obj
+.PHONY : playlistmodel.cpp.obj
+
+playlistmodel.i: playlistmodel.cpp.i
+.PHONY : playlistmodel.i
+
+# target to preprocess a source file
+playlistmodel.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/playlistmodel.cpp.i
+.PHONY : playlistmodel.cpp.i
+
+playlistmodel.s: playlistmodel.cpp.s
+.PHONY : playlistmodel.s
+
+# target to generate assembly for a file
+playlistmodel.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\appalarmer1.dir\build.make CMakeFiles/appalarmer1.dir/playlistmodel.cpp.s
+.PHONY : playlistmodel.cpp.s
+
 storagemanager.obj: storagemanager.cpp.obj
 .PHONY : storagemanager.obj
 
@@ -1292,6 +1388,9 @@ help:
 	@echo ... generate_qmlls_build_ini_file
 	@echo ... module_appalarmer1_aotstats_target
 	@echo ... appalarmer1
+	@echo ... NotificationManager.obj
+	@echo ... NotificationManager.i
+	@echo ... NotificationManager.s
 	@echo ... alarmdata.obj
 	@echo ... alarmdata.i
 	@echo ... alarmdata.s
@@ -1370,6 +1469,9 @@ help:
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.obj
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.i
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.s
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.obj
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.i
+	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.s
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.obj
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.i
 	@echo ... build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.s
@@ -1394,6 +1496,12 @@ help:
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s
+	@echo ... melodymodel.obj
+	@echo ... melodymodel.i
+	@echo ... melodymodel.s
+	@echo ... playlistmodel.obj
+	@echo ... playlistmodel.i
+	@echo ... playlistmodel.s
 	@echo ... storagemanager.obj
 	@echo ... storagemanager.i
 	@echo ... storagemanager.s

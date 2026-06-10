@@ -18,6 +18,7 @@ Rectangle {
     property string melodyName: params && params.melodyName !== undefined ? params.melodyName : "По умолчанию"
     property string vibrationPattern: params && params.vibrationPattern !== undefined ? params.vibrationPattern : "default"
     property string duration: params && params.duration !== undefined ? params.duration : "until_stop"
+    property string repeatDays: params && params.repeatDays !== undefined ? params.repeatDays : ""
     property int volumeValue: 70
 
     // Навигационная панель
@@ -155,6 +156,50 @@ Rectangle {
                                 Text { text: "-"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
                             }
                         }
+                    }
+                }
+            }
+
+            // Повторение
+            Rectangle {
+                width: parent.width
+                height: 60
+                radius: 12
+                color: "#1a2a24"
+
+                Row {
+                    anchors.fill: parent
+                    anchors.margins: 16
+                    spacing: 12
+
+                    Text {
+                        text: "Повторение"
+                        color: "#ffffff"
+                        font.pixelSize: 16
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    Item { width: parent.width - 200; height: 1 }
+
+                    Text {
+                        text: getRepeatDaysDisplay(repeatDays)
+                        color: "#8a9b95"
+                        font.pixelSize: 14
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+
+                    Text {
+                        text: "›"
+                        color: "#5a9b7f"
+                        font.pixelSize: 24
+                        anchors.verticalCenter: parent.verticalCenter
+                    }
+                }
+
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: {
+                        root.openPage("repeatDays", { currentDays: repeatDays })
                     }
                 }
             }
@@ -426,38 +471,50 @@ Rectangle {
     function saveAndClose() {
         var timeStr = hourText.text + ":" + minuteText.text
 
-        var alarmModel = null
+        var alarmModelObj = null
         var obj = root.parent
         while (obj) {
             if (obj.alarmModel) {
-                alarmModel = obj.alarmModel
+                alarmModelObj = obj.alarmModel
                 break
             }
             obj = obj.parent
         }
 
-        if (alarmModel) {
+        if (alarmModelObj) {
             if (editIndex === -1) {
-                alarmModel.append({
-                    time: timeStr,
-                    enabled: alarmEnabled,
-                    puzzleType: puzzleType,
-                    melodyUrl: melodyUrl,
-                    melodyName: melodyName,
-                    vibrationPattern: vibrationPattern,
-                    duration: duration
-                })
+                alarmModelObj.addAlarm()
+                var newIndex = alarmModelObj.rowCount() - 1
+                alarmModelObj.setProperty(newIndex, "timeString", timeStr)
+                alarmModelObj.setProperty(newIndex, "repeatDays", repeatDays)
+                alarmModelObj.setProperty(newIndex, "puzzleType", puzzleType)
+                alarmModelObj.setProperty(newIndex, "melodyUrl", melodyUrl)
+                alarmModelObj.setProperty(newIndex, "vibrationPattern", vibrationPattern)
+                alarmModelObj.setProperty(newIndex, "duration", duration)
+                alarmModelObj.setProperty(newIndex, "volume", volumeValue)
             } else {
-                alarmModel.setProperty(editIndex, "time", timeStr)
-                alarmModel.setProperty(editIndex, "puzzleType", puzzleType)
-                alarmModel.setProperty(editIndex, "melodyUrl", melodyUrl)
-                alarmModel.setProperty(editIndex, "melodyName", melodyName)
-                alarmModel.setProperty(editIndex, "vibrationPattern", vibrationPattern)
-                alarmModel.setProperty(editIndex, "duration", duration)
+                alarmModelObj.setProperty(editIndex, "timeString", timeStr)
+                alarmModelObj.setProperty(editIndex, "repeatDays", repeatDays)
+                alarmModelObj.setProperty(editIndex, "puzzleType", puzzleType)
+                alarmModelObj.setProperty(editIndex, "melodyUrl", melodyUrl)
+                alarmModelObj.setProperty(editIndex, "vibrationPattern", vibrationPattern)
+                alarmModelObj.setProperty(editIndex, "duration", duration)
+                alarmModelObj.setProperty(editIndex, "volume", volumeValue)
             }
         }
 
         root.closePage()
+    }
+
+    function getRepeatDaysDisplay(days) {
+        if (!days || days === "") return "Никогда"
+        var names = { "mon": "Пн", "tue": "Вт", "wed": "Ср", "thu": "Чт", "fri": "Пт", "sat": "Сб", "sun": "Вс" }
+        var result = []
+        var daysArray = days.split(",")
+        for (var i = 0; i < daysArray.length; i++) {
+            if (names[daysArray[i]]) result.push(names[daysArray[i]])
+        }
+        return result.join(" ")
     }
 
     function getPuzzleName(type) {

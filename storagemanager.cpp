@@ -1,4 +1,6 @@
 #include "storagemanager.h"
+#include "alarmmodel.h"
+#include "playlistmodel.h"  // Добавить этот include
 #include <QFile>
 #include <QDir>
 #include <QDebug>
@@ -10,7 +12,6 @@
 StorageManager::StorageManager(QObject *parent)
     : QObject(parent)
 {
-    // Путь по умолчанию
     m_storagePath = QStandardPaths::writableLocation(QStandardPaths::AppLocalDataLocation);
     QDir().mkpath(m_storagePath);
     qDebug() << "Storage path:" << m_storagePath;
@@ -40,6 +41,11 @@ QString StorageManager::getSettingsFilePath() const
     return m_storagePath + "/settings.json";
 }
 
+QString StorageManager::getPlaylistsFilePath() const
+{
+    return m_storagePath + "/playlists.json";
+}
+
 void StorageManager::saveAlarms(AlarmModel *model)
 {
     if (!model) return;
@@ -54,6 +60,7 @@ void StorageManager::saveAlarms(AlarmModel *model)
         alarmObj["enabled"] = model->get(i, "enabled").toBool();
         alarmObj["puzzleType"] = model->get(i, "puzzleType").toString();
         alarmObj["melodyId"] = model->get(i, "melodyId").toString();
+        alarmObj["melodyUrl"] = model->get(i, "melodyUrl").toString();
         alarmObj["vibrationPattern"] = model->get(i, "vibrationPattern").toString();
         alarmObj["duration"] = model->get(i, "duration").toInt();
         alarmsArray.append(alarmObj);
@@ -105,12 +112,10 @@ void StorageManager::loadAlarms(AlarmModel *model)
     QJsonObject root = doc.object();
     QJsonArray alarmsArray = root["alarms"].toArray();
 
-    // Очищаем существующие будильники
     while (model->rowCount() > 0) {
         model->removeAlarm(0);
     }
 
-    // Загружаем будильники
     for (const QJsonValue &value : alarmsArray) {
         QJsonObject alarmObj = value.toObject();
         model->addAlarm();
@@ -120,6 +125,7 @@ void StorageManager::loadAlarms(AlarmModel *model)
         model->setProperty(lastIndex, "enabled", alarmObj["enabled"].toBool());
         model->setProperty(lastIndex, "puzzleType", alarmObj["puzzleType"].toString());
         model->setProperty(lastIndex, "melodyId", alarmObj["melodyId"].toString());
+        model->setProperty(lastIndex, "melodyUrl", alarmObj["melodyUrl"].toString());
         model->setProperty(lastIndex, "vibrationPattern", alarmObj["vibrationPattern"].toString());
         model->setProperty(lastIndex, "duration", alarmObj["duration"].toInt());
     }
@@ -154,4 +160,47 @@ QJsonObject StorageManager::loadSettings()
     }
 
     return doc.object();
+}
+
+// Реализация методов для плейлистов
+void StorageManager::savePlaylists(PlaylistModel *model)
+{
+    if (!model) return;
+
+    QFile file(getPlaylistsFilePath());
+    if (file.open(QIODevice::WriteOnly)) {
+        file.write(QJsonDocument(model->toJson()).toJson());
+        file.close();
+        qDebug() << "Playlists saved";
+    } else {
+        qDebug() << "Failed to save playlists:" << file.errorString();
+    }
+}
+
+void StorageManager::loadPlaylists(PlaylistModel *model)
+{
+    if (!model) return;
+
+    QFile file(getPlaylistsFilePath());
+    if (!file.exists()) {
+        qDebug() << "No playlists file found";
+        return;
+    }
+
+    if (!file.open(QIODevice::ReadOnly)) {
+        qDebug() << "Failed to open playlists file:" << file.errorString();
+        return;
+    }
+
+    QByteArray data = file.readAll();
+    file.close();
+
+    QJsonDocument doc = QJsonDocument::fromJson(data);
+    if (doc.isNull()) {
+        qDebug() << "Invalid JSON in playlists file";
+        return;
+    }
+
+    model->fromJson(doc.array());
+    qDebug() << "Playlists loaded";
 }

@@ -49,6 +49,9 @@ private:
     QString m_currentMelodyUrl;
 
     QDateTime m_nextCheckTime;
+
+    bool m_hasTriggeredToday;
+    QString m_lastTriggeredTime;
 };
 
 #endif // ALARMMANAGER_H

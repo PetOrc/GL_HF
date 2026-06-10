@@ -1122,6 +1122,21 @@
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QuickControls2/Qt6QuickControls2Targets-relwithdebinfo.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QuickControls2/Qt6QuickControls2AdditionalTargetInfo.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QuickControls2/Qt6QuickControls2VersionlessAliasTargets.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigVersion.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigVersionImpl.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake",
+		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreDependencies.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersion.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfigVersionImpl.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsConfig.cmake",
+		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsDependencies.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6CoreTools/Qt6CoreToolsTargetsPrecheck.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreTargetsPrecheck.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreMacros.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreVersionlessAliasTargets.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/Qt6Config.cmake",
@@ -1186,6 +1201,12 @@
 	"DEP_FILE_RULE_NAME" : "appalarmer1_autogen/timestamp",
 	"HEADERS" : 
 	[
+		[
+			"D:/alarmer1/NotificationManager.h",
+			"MU",
+			"EWIEGA46WW/moc_NotificationManager.cpp",
+			null
+		],
 		[ "D:/alarmer1/alarmdata.h", "MU", "EWIEGA46WW/moc_alarmdata.cpp", null ],
 		[
 			"D:/alarmer1/alarmmanager.h",
@@ -1197,6 +1218,18 @@
 			"D:/alarmer1/alarmmodel.h",
 			"MU",
 			"EWIEGA46WW/moc_alarmmodel.cpp",
+			null
+		],
+		[
+			"D:/alarmer1/melodymodel.h",
+			"MU",
+			"EWIEGA46WW/moc_melodymodel.cpp",
+			null
+		],
+		[
+			"D:/alarmer1/playlistmodel.h",
+			"MU",
+			"EWIEGA46WW/moc_playlistmodel.cpp",
 			null
 		],
 		[
@@ -1302,6 +1335,7 @@
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp",
+		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp",
@@ -1321,10 +1355,13 @@
 	"SETTINGS_FILE" : "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/appalarmer1_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
+		[ "D:/alarmer1/NotificationManager.cpp", "MU", null ],
 		[ "D:/alarmer1/alarmdata.cpp", "MU", null ],
 		[ "D:/alarmer1/alarmmanager.cpp", "MU", null ],
 		[ "D:/alarmer1/alarmmodel.cpp", "MU", null ],
 		[ "D:/alarmer1/main.cpp", "MU", null ],
+		[ "D:/alarmer1/melodymodel.cpp", "MU", null ],
+		[ "D:/alarmer1/playlistmodel.cpp", "MU", null ],
 		[ "D:/alarmer1/storagemanager.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
@@ -1352,6 +1389,7 @@
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp",
+		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRowWithSwitch_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingRow_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_SettingsScreen_qml.cpp",

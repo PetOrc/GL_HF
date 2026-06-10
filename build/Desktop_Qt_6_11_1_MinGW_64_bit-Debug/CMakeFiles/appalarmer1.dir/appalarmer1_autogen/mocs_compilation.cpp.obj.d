@@ -1,7 +1,8 @@
 CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: \
  D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\mocs_compilation.cpp \
- D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_alarmdata.cpp \
- D:/alarmer1/alarmdata.h D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_NotificationManager.cpp \
+ D:/alarmer1/NotificationManager.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qnamespace.h \
@@ -322,7 +323,11 @@ CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/chrono.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ratio \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ctime \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtmochelpers.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtmocconstants.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/q20algorithm.h \
+ D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_alarmdata.cpp \
+ D:/alarmer1/alarmdata.h D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
@@ -348,9 +353,6 @@ CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtmochelpers.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtmocconstants.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/q20algorithm.h \
  D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_alarmmanager.cpp \
  D:/alarmer1/alarmmanager.h D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
@@ -381,11 +383,10 @@ CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList D:/alarmer1/alarmdata.h \
  D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_alarmmodel.cpp \
  D:/alarmer1/alarmmodel.h \
- D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_storagemanager.cpp \
- D:/alarmer1/storagemanager.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonDocument \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h \
+ D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_melodymodel.cpp \
+ D:/alarmer1/melodymodel.h D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
+ D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_playlistmodel.cpp \
+ D:/alarmer1/playlistmodel.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonarray.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonvalue.h \
@@ -394,5 +395,10 @@ CMakeFiles/appalarmer1.dir/appalarmer1_autogen/mocs_compilation.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/quuid.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h \
+ D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\appalarmer1_autogen\EWIEGA46WW/moc_storagemanager.cpp \
+ D:/alarmer1/storagemanager.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonDocument \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h

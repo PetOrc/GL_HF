@@ -1,13 +1,10 @@
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEGA46WW/moc_storagemanager.cpp: D:/alarmer1/storagemanager.h \
   D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/moc_predefs.h \
-  D:/Qt/6.11.1/mingw_64/include/QtCore/QAbstractListModel \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonDocument \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
-  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
-  D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -16,7 +13,6 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23type_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
-  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qanystringview.h \
@@ -353,6 +349,4 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/sys/types.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
-  D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/alarmer1/alarmdata.h \
-  D:/alarmer1/alarmmodel.h
+  D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
