@@ -38,8 +38,6 @@ set(src_and_dest_list
     "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/DurationPickerPage.qml"
     "D:/alarmer1/MelodyModel.qml"
     "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/MelodyModel.qml"
-    "D:/alarmer1/PlaylistModel.qml"
-    "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/PlaylistModel.qml"
     "D:/alarmer1/VibrationModel.qml"
     "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/alarmer1/VibrationModel.qml"
     "D:/alarmer1/MelodyItem.qml"

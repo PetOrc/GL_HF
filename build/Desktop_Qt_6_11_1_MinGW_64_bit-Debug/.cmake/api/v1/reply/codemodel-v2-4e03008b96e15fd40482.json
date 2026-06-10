@@ -1,0 +1,232 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-Debug-c84f217be879cbb617a2.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "alarmer1",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18,
+						19
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "all_aotstats::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_aotstats-Debug-ea912740e53d34382fa4.json",
+					"name" : "all_aotstats",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint-Debug-8913d67d5946b6e8e87e.json",
+					"name" : "all_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_json-Debug-1c3cadadeccfb75649ec.json",
+					"name" : "all_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmllint_module-Debug-1aab89aa7d2b4875ba1c.json",
+					"name" : "all_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "all_qmltyperegistrations::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-all_qmltyperegistrations-Debug-fa274e1069a8b28e446f.json",
+					"name" : "all_qmltyperegistrations",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1-Debug-3d6268cf67c2d7d1819b.json",
+					"name" : "appalarmer1",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_autogen-Debug-a353dc88f2754db03488.json",
+					"name" : "appalarmer1_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_autogen_timestamp_deps-Debug-0603addcdba95f7e259c.json",
+					"name" : "appalarmer1_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_copy_qml::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_copy_qml-Debug-96efabba063e5603be95.json",
+					"name" : "appalarmer1_copy_qml",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_copy_res::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_copy_res-Debug-977e2e7eb3b53f71460a.json",
+					"name" : "appalarmer1_copy_res",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_generate_qmlls_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_generate_qmlls_ini_file-Debug-82239fb26afee03290b5.json",
+					"name" : "appalarmer1_generate_qmlls_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_qmlimportscan::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_qmlimportscan-Debug-3f35444cd594e3e6ff90.json",
+					"name" : "appalarmer1_qmlimportscan",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_qmllint::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_qmllint-Debug-7f9b3031cb485d4cd6fb.json",
+					"name" : "appalarmer1_qmllint",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_qmllint_json::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_qmllint_json-Debug-a22b450195fffbb393a8.json",
+					"name" : "appalarmer1_qmllint_json",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_qmllint_module::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_qmllint_module-Debug-a28cf8f2688899c5b41f.json",
+					"name" : "appalarmer1_qmllint_module",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "appalarmer1_qmltyperegistration::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-appalarmer1_qmltyperegistration-Debug-76c09d7dd7afca0c1186.json",
+					"name" : "appalarmer1_qmltyperegistration",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "clean_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-clean_qml_context_properties-Debug-c89df7766f23d9d4b4f7.json",
+					"name" : "clean_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dump_qml_context_properties::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dump_qml_context_properties-Debug-155a077fa128ac0848de.json",
+					"name" : "dump_qml_context_properties",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "generate_qmlls_build_ini_file::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-generate_qmlls_build_ini_file-Debug-6a87d9bf8d6b3493ff3e.json",
+					"name" : "generate_qmlls_build_ini_file",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "module_appalarmer1_aotstats_target::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-module_appalarmer1_aotstats_target-Debug-f387bae08a030a13e5d6.json",
+					"name" : "module_appalarmer1_aotstats_target",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug",
+		"source" : "D:/alarmer1"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

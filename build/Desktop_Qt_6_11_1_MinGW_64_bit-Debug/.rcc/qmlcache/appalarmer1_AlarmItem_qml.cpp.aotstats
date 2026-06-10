@@ -10,7 +10,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "formatRepeatDays",
-                            "line": 104,
+                            "line": 100,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -26,7 +26,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 30,
+                            "line": 29,
                             "message": ""
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 31,
+                            "line": 30,
                             "message": ""
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 35,
+                            "line": 34,
                             "message": ""
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 38,
+                            "line": 37,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 39,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 44,
+                            "line": 43,
                             "message": ""
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 49,
+                            "line": 48,
                             "message": ""
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 47,
+                            "line": 46,
                             "message": ""
                         },
                         {
@@ -90,7 +90,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 53,
+                            "line": 52,
                             "message": "method formatRepeatDays cannot be resolved."
                         },
                         {
@@ -98,7 +98,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "visible",
-                            "line": 58,
+                            "line": 57,
                             "message": ""
                         },
                         {
@@ -106,7 +106,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "top",
-                            "line": 56,
+                            "line": 55,
                             "message": ""
                         },
                         {
@@ -114,7 +114,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "topMargin",
-                            "line": 57,
+                            "line": 56,
                             "message": ""
                         },
                         {
@@ -122,7 +122,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 63,
+                            "line": 62,
                             "message": ""
                         },
                         {
@@ -130,7 +130,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 62,
+                            "line": 61,
                             "message": ""
                         },
                         {
@@ -138,7 +138,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 67,
+                            "line": 66,
                             "message": ""
                         },
                         {
@@ -146,7 +146,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 76,
+                            "line": 74,
                             "message": ""
                         },
                         {
@@ -154,7 +154,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 75,
+                            "line": 73,
                             "message": ""
                         },
                         {
@@ -162,7 +162,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "checked",
-                            "line": 82,
+                            "line": 79,
                             "message": ""
                         },
                         {
@@ -170,7 +170,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onToggled",
-                            "line": 84,
+                            "line": 81,
                             "message": "Cannot load property model from QQuickItem::parent with type QQuickItem."
                         },
                         {
@@ -178,7 +178,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onToggled",
-                            "line": 84,
+                            "line": 81,
                             "message": ""
                         },
                         {
@@ -186,7 +186,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 83,
+                            "line": 80,
                             "message": ""
                         },
                         {
@@ -194,7 +194,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 100,
+                            "line": 96,
                             "message": ""
                         },
                         {
@@ -202,7 +202,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 99,
+                            "line": 95,
                             "message": ""
                         }
                     ],

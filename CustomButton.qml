@@ -5,7 +5,7 @@ Item {
     width: 56
     height: 56
 
-    property string iconType: "add" // add, settings, back, play, pause, delete
+    property string iconType: "add"
     property color buttonColor: "#3d6b57"
     property color pressedColor: "#2d5b47"
     signal clicked()
@@ -17,7 +17,6 @@ Item {
         radius: width / 2
         color: mouseArea.pressed ? root.pressedColor : root.buttonColor
 
-        // Иконка
         Canvas {
             id: iconCanvas
             anchors.centerIn: parent

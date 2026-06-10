@@ -2,48 +2,190 @@
     {
         "classes": [
             {
-                "className": "NotificationManager",
-                "lineNumber": 6,
+                "className": "PlaylistManager",
+                "lineNumber": 16,
                 "methods": [
                     {
                         "access": "public",
                         "arguments": [
                             {
-                                "name": "title",
-                                "type": "QString"
-                            },
+                                "name": "index",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 2,
+                        "isConst": true,
+                        "lineNumber": 25,
+                        "name": "getName",
+                        "returnType": "QString"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
                             {
-                                "name": "message",
+                                "name": "index",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 3,
+                        "isConst": true,
+                        "lineNumber": 26,
+                        "name": "getMelodyCount",
+                        "returnType": "int"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 4,
+                        "isConst": true,
+                        "lineNumber": 27,
+                        "name": "getMelodyIds",
+                        "returnType": "QVariantList"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "name",
                                 "type": "QString"
                             }
                         ],
-                        "index": 1,
-                        "lineNumber": 13,
-                        "name": "showNotification",
+                        "index": 5,
+                        "lineNumber": 29,
+                        "name": "addPlaylist",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "arguments": [
                             {
-                                "name": "id",
+                                "name": "index",
                                 "type": "int"
                             }
                         ],
-                        "index": 2,
-                        "lineNumber": 14,
-                        "name": "cancelNotification",
+                        "index": 6,
+                        "lineNumber": 30,
+                        "name": "removePlaylist",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            },
+                            {
+                                "name": "name",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 7,
+                        "lineNumber": 31,
+                        "name": "renamePlaylist",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "playlistIndex",
+                                "type": "int"
+                            },
+                            {
+                                "name": "melodyId",
+                                "type": "QString"
+                            }
+                        ],
+                        "index": 8,
+                        "lineNumber": 32,
+                        "name": "addMelody",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "playlistIndex",
+                                "type": "int"
+                            },
+                            {
+                                "name": "melodyPosition",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 9,
+                        "lineNumber": 33,
+                        "name": "removeMelody",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "playlistIndex",
+                                "type": "int"
+                            },
+                            {
+                                "name": "from",
+                                "type": "int"
+                            },
+                            {
+                                "name": "to",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 10,
+                        "lineNumber": 34,
+                        "name": "moveMelody",
                         "returnType": "void"
                     }
                 ],
                 "object": true,
-                "qualifiedClassName": "NotificationManager",
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 19,
+                        "name": "count",
+                        "notify": "countChanged",
+                        "override": false,
+                        "read": "count",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "int",
+                        "user": false,
+                        "virtual": false
+                    }
+                ],
+                "qualifiedClassName": "PlaylistManager",
                 "signals": [
                     {
                         "access": "public",
                         "index": 0,
-                        "lineNumber": 17,
-                        "name": "notificationClicked",
+                        "lineNumber": 40,
+                        "name": "countChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 1,
+                        "lineNumber": 41,
+                        "name": "playlistChanged",
                         "returnType": "void"
                     }
                 ],
@@ -55,14 +197,14 @@
                 ]
             }
         ],
-        "inputFile": "NotificationManager.h",
+        "inputFile": "PlaylistManager.h",
         "outputRevision": 69
     },
     {
         "classes": [
             {
-                "className": "AlarmData",
-                "lineNumber": 8,
+                "className": "ThemeManager",
+                "lineNumber": 7,
                 "object": true,
                 "properties": [
                     {
@@ -70,7 +212,179 @@
                         "designable": true,
                         "final": false,
                         "index": 0,
+                        "lineNumber": 10,
+                        "name": "isDark",
+                        "notify": "isDarkChanged",
+                        "override": false,
+                        "read": "isDark",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "bool",
+                        "user": false,
+                        "virtual": false,
+                        "write": "setIsDark"
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
                         "lineNumber": 11,
+                        "name": "backgroundColor",
+                        "notify": "themeChanged",
+                        "override": false,
+                        "read": "backgroundColor",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 2,
+                        "lineNumber": 12,
+                        "name": "cardColor",
+                        "notify": "themeChanged",
+                        "override": false,
+                        "read": "cardColor",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 3,
+                        "lineNumber": 13,
+                        "name": "accentColor",
+                        "notify": "themeChanged",
+                        "override": false,
+                        "read": "accentColor",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 4,
+                        "lineNumber": 14,
+                        "name": "textColor",
+                        "notify": "themeChanged",
+                        "override": false,
+                        "read": "textColor",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 5,
+                        "lineNumber": 15,
+                        "name": "secondaryTextColor",
+                        "notify": "themeChanged",
+                        "override": false,
+                        "read": "secondaryTextColor",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "QString",
+                        "user": false,
+                        "virtual": false
+                    }
+                ],
+                "qualifiedClassName": "ThemeManager",
+                "signals": [
+                    {
+                        "access": "public",
+                        "index": 0,
+                        "lineNumber": 30,
+                        "name": "isDarkChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 1,
+                        "lineNumber": 31,
+                        "name": "themeChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "ThemeManager.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "AlarmScheduler",
+                "lineNumber": 8,
+                "object": true,
+                "qualifiedClassName": "AlarmScheduler",
+                "signals": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "alarmId",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 0,
+                        "lineNumber": 21,
+                        "name": "alarmTriggered",
+                        "returnType": "void"
+                    }
+                ],
+                "superClasses": [
+                    {
+                        "access": "public",
+                        "name": "QObject"
+                    }
+                ]
+            }
+        ],
+        "inputFile": "alarm_scheduler.h",
+        "outputRevision": 69
+    },
+    {
+        "classes": [
+            {
+                "className": "AlarmData",
+                "lineNumber": 9,
+                "object": true,
+                "properties": [
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 0,
+                        "lineNumber": 12,
                         "name": "id",
                         "notify": "idChanged",
                         "override": false,
@@ -88,7 +402,7 @@
                         "designable": true,
                         "final": false,
                         "index": 1,
-                        "lineNumber": 12,
+                        "lineNumber": 13,
                         "name": "time",
                         "notify": "timeChanged",
                         "override": false,
@@ -106,7 +420,7 @@
                         "designable": true,
                         "final": false,
                         "index": 2,
-                        "lineNumber": 13,
+                        "lineNumber": 14,
                         "name": "enabled",
                         "notify": "enabledChanged",
                         "override": false,
@@ -124,7 +438,7 @@
                         "designable": true,
                         "final": false,
                         "index": 3,
-                        "lineNumber": 14,
+                        "lineNumber": 15,
                         "name": "repeatDays",
                         "notify": "repeatDaysChanged",
                         "override": false,
@@ -142,7 +456,7 @@
                         "designable": true,
                         "final": false,
                         "index": 4,
-                        "lineNumber": 15,
+                        "lineNumber": 16,
                         "name": "melodyId",
                         "notify": "melodyIdChanged",
                         "override": false,
@@ -160,7 +474,7 @@
                         "designable": true,
                         "final": false,
                         "index": 5,
-                        "lineNumber": 16,
+                        "lineNumber": 17,
                         "name": "melodyUrl",
                         "notify": "melodyUrlChanged",
                         "override": false,
@@ -178,7 +492,7 @@
                         "designable": true,
                         "final": false,
                         "index": 6,
-                        "lineNumber": 17,
+                        "lineNumber": 18,
                         "name": "playlistId",
                         "notify": "playlistIdChanged",
                         "override": false,
@@ -196,7 +510,7 @@
                         "designable": true,
                         "final": false,
                         "index": 7,
-                        "lineNumber": 18,
+                        "lineNumber": 19,
                         "name": "puzzleType",
                         "notify": "puzzleTypeChanged",
                         "override": false,
@@ -214,7 +528,7 @@
                         "designable": true,
                         "final": false,
                         "index": 8,
-                        "lineNumber": 19,
+                        "lineNumber": 20,
                         "name": "vibrationPattern",
                         "notify": "vibrationPatternChanged",
                         "override": false,
@@ -232,7 +546,7 @@
                         "designable": true,
                         "final": false,
                         "index": 9,
-                        "lineNumber": 20,
+                        "lineNumber": 21,
                         "name": "volume",
                         "notify": "volumeChanged",
                         "override": false,
@@ -250,7 +564,7 @@
                         "designable": true,
                         "final": false,
                         "index": 10,
-                        "lineNumber": 21,
+                        "lineNumber": 22,
                         "name": "duration",
                         "notify": "durationChanged",
                         "override": false,
@@ -268,7 +582,7 @@
                         "designable": true,
                         "final": false,
                         "index": 11,
-                        "lineNumber": 22,
+                        "lineNumber": 23,
                         "name": "snoozeToday",
                         "notify": "snoozeTodayChanged",
                         "override": false,
@@ -286,7 +600,7 @@
                         "designable": true,
                         "final": false,
                         "index": 12,
-                        "lineNumber": 23,
+                        "lineNumber": 24,
                         "name": "cannotBeStopped",
                         "notify": "cannotBeStoppedChanged",
                         "override": false,
@@ -305,91 +619,91 @@
                     {
                         "access": "public",
                         "index": 0,
-                        "lineNumber": 68,
+                        "lineNumber": 72,
                         "name": "idChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 1,
-                        "lineNumber": 69,
+                        "lineNumber": 73,
                         "name": "timeChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 2,
-                        "lineNumber": 70,
+                        "lineNumber": 74,
                         "name": "enabledChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 3,
-                        "lineNumber": 71,
+                        "lineNumber": 75,
                         "name": "repeatDaysChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 4,
-                        "lineNumber": 72,
+                        "lineNumber": 76,
                         "name": "melodyIdChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 5,
-                        "lineNumber": 73,
+                        "lineNumber": 77,
                         "name": "melodyUrlChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 6,
-                        "lineNumber": 74,
+                        "lineNumber": 78,
                         "name": "playlistIdChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 7,
-                        "lineNumber": 75,
+                        "lineNumber": 79,
                         "name": "puzzleTypeChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 8,
-                        "lineNumber": 76,
+                        "lineNumber": 80,
                         "name": "vibrationPatternChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 9,
-                        "lineNumber": 77,
+                        "lineNumber": 81,
                         "name": "volumeChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 10,
-                        "lineNumber": 78,
+                        "lineNumber": 82,
                         "name": "durationChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 11,
-                        "lineNumber": 79,
+                        "lineNumber": 83,
                         "name": "snoozeTodayChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 12,
-                        "lineNumber": 80,
+                        "lineNumber": 84,
                         "name": "cannotBeStoppedChanged",
                         "returnType": "void"
                     }
@@ -409,7 +723,77 @@
         "classes": [
             {
                 "className": "AlarmManager",
-                "lineNumber": 11,
+                "lineNumber": 10,
+                "methods": [
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 11,
+                        "isConst": true,
+                        "lineNumber": 23,
+                        "name": "get",
+                        "returnType": "AlarmData*"
+                    },
+                    {
+                        "access": "public",
+                        "index": 12,
+                        "lineNumber": 24,
+                        "name": "addAlarm",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 13,
+                        "lineNumber": 25,
+                        "name": "removeAlarm",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            },
+                            {
+                                "name": "data",
+                                "type": "QJsonObject"
+                            }
+                        ],
+                        "index": 14,
+                        "lineNumber": 26,
+                        "name": "updateAlarm",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            },
+                            {
+                                "name": "enabled",
+                                "type": "bool"
+                            }
+                        ],
+                        "index": 15,
+                        "lineNumber": 27,
+                        "name": "setEnabled",
+                        "returnType": "void"
+                    }
+                ],
                 "object": true,
                 "properties": [
                     {
@@ -417,6 +801,23 @@
                         "designable": true,
                         "final": false,
                         "index": 0,
+                        "lineNumber": 13,
+                        "name": "count",
+                        "notify": "countChanged",
+                        "override": false,
+                        "read": "count",
+                        "required": false,
+                        "scriptable": true,
+                        "stored": true,
+                        "type": "int",
+                        "user": false,
+                        "virtual": false
+                    },
+                    {
+                        "constant": false,
+                        "designable": true,
+                        "final": false,
+                        "index": 1,
                         "lineNumber": 14,
                         "name": "isRinging",
                         "notify": "isRingingChanged",
@@ -428,24 +829,6 @@
                         "type": "bool",
                         "user": false,
                         "virtual": false
-                    },
-                    {
-                        "constant": false,
-                        "designable": true,
-                        "final": false,
-                        "index": 1,
-                        "lineNumber": 15,
-                        "name": "model",
-                        "notify": "modelChanged",
-                        "override": false,
-                        "read": "model",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "AlarmModel*",
-                        "user": false,
-                        "virtual": false,
-                        "write": "setModel"
                     }
                 ],
                 "qualifiedClassName": "AlarmManager",
@@ -453,15 +836,15 @@
                     {
                         "access": "public",
                         "index": 0,
-                        "lineNumber": 33,
-                        "name": "isRingingChanged",
+                        "lineNumber": 40,
+                        "name": "countChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 1,
-                        "lineNumber": 34,
-                        "name": "modelChanged",
+                        "lineNumber": 41,
+                        "name": "isRingingChanged",
                         "returnType": "void"
                     },
                     {
@@ -481,44 +864,57 @@
                             }
                         ],
                         "index": 2,
-                        "lineNumber": 35,
+                        "lineNumber": 42,
                         "name": "alarmTriggered",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 3,
-                        "lineNumber": 36,
+                        "lineNumber": 43,
                         "name": "alarmStopped",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 4,
+                        "lineNumber": 44,
+                        "name": "dataChanged",
                         "returnType": "void"
                     }
                 ],
                 "slots": [
                     {
                         "access": "public",
-                        "index": 4,
-                        "lineNumber": 26,
+                        "index": 5,
+                        "lineNumber": 33,
                         "name": "start",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "index": 5,
-                        "lineNumber": 27,
+                        "index": 6,
+                        "lineNumber": 34,
                         "name": "stop",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "index": 6,
-                        "lineNumber": 28,
+                        "index": 7,
+                        "lineNumber": 35,
                         "name": "checkAlarms",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "index": 7,
-                        "lineNumber": 29,
+                        "index": 8,
+                        "lineNumber": 36,
                         "name": "stopRinging",
                         "returnType": "void"
                     },
@@ -530,16 +926,16 @@
                                 "type": "int"
                             }
                         ],
-                        "index": 8,
-                        "lineNumber": 30,
+                        "index": 9,
+                        "lineNumber": 37,
                         "name": "snooze",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "index": 9,
+                        "index": 10,
                         "isCloned": true,
-                        "lineNumber": 30,
+                        "lineNumber": 37,
                         "name": "snooze",
                         "returnType": "void"
                     }
@@ -559,12 +955,25 @@
         "classes": [
             {
                 "className": "AlarmModel",
-                "lineNumber": 8,
+                "lineNumber": 7,
                 "methods": [
                     {
                         "access": "public",
-                        "index": 1,
-                        "lineNumber": 37,
+                        "arguments": [
+                            {
+                                "name": "manager",
+                                "type": "AlarmManager*"
+                            }
+                        ],
+                        "index": 3,
+                        "lineNumber": 34,
+                        "name": "setAlarmManager",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 4,
+                        "lineNumber": 35,
                         "name": "addAlarm",
                         "returnType": "void"
                     },
@@ -576,8 +985,8 @@
                                 "type": "int"
                             }
                         ],
-                        "index": 2,
-                        "lineNumber": 38,
+                        "index": 5,
+                        "lineNumber": 36,
                         "name": "removeAlarm",
                         "returnType": "void"
                     },
@@ -597,8 +1006,8 @@
                                 "type": "QVariant"
                             }
                         ],
-                        "index": 3,
-                        "lineNumber": 39,
+                        "index": 6,
+                        "lineNumber": 37,
                         "name": "setProperty",
                         "returnType": "void"
                     },
@@ -614,9 +1023,9 @@
                                 "type": "QString"
                             }
                         ],
-                        "index": 4,
+                        "index": 7,
                         "isConst": true,
-                        "lineNumber": 40,
+                        "lineNumber": 38,
                         "name": "get",
                         "returnType": "QVariant"
                     }
@@ -628,7 +1037,7 @@
                         "designable": true,
                         "final": false,
                         "index": 0,
-                        "lineNumber": 11,
+                        "lineNumber": 10,
                         "name": "count",
                         "notify": "countChanged",
                         "override": false,
@@ -646,8 +1055,30 @@
                     {
                         "access": "public",
                         "index": 0,
-                        "lineNumber": 43,
+                        "lineNumber": 41,
                         "name": "countChanged",
+                        "returnType": "void"
+                    }
+                ],
+                "slots": [
+                    {
+                        "access": "private",
+                        "index": 1,
+                        "lineNumber": 44,
+                        "name": "onAlarmsChanged",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "private",
+                        "arguments": [
+                            {
+                                "name": "index",
+                                "type": "int"
+                            }
+                        ],
+                        "index": 2,
+                        "lineNumber": 45,
+                        "name": "onDataChanged",
                         "returnType": "void"
                     }
                 ],
@@ -761,202 +1192,8 @@
     {
         "classes": [
             {
-                "className": "PlaylistModel",
-                "lineNumber": 14,
-                "methods": [
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "name",
-                                "type": "QString"
-                            }
-                        ],
-                        "index": 2,
-                        "lineNumber": 33,
-                        "name": "addPlaylist",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "index",
-                                "type": "int"
-                            }
-                        ],
-                        "index": 3,
-                        "lineNumber": 34,
-                        "name": "removePlaylist",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "index",
-                                "type": "int"
-                            },
-                            {
-                                "name": "newName",
-                                "type": "QString"
-                            }
-                        ],
-                        "index": 4,
-                        "lineNumber": 35,
-                        "name": "renamePlaylist",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "playlistIndex",
-                                "type": "int"
-                            },
-                            {
-                                "name": "melodyId",
-                                "type": "int"
-                            }
-                        ],
-                        "index": 5,
-                        "lineNumber": 36,
-                        "name": "addMelodyToPlaylist",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "playlistIndex",
-                                "type": "int"
-                            },
-                            {
-                                "name": "melodyPosition",
-                                "type": "int"
-                            }
-                        ],
-                        "index": 6,
-                        "lineNumber": 37,
-                        "name": "removeMelodyFromPlaylist",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "playlistIndex",
-                                "type": "int"
-                            },
-                            {
-                                "name": "from",
-                                "type": "int"
-                            },
-                            {
-                                "name": "to",
-                                "type": "int"
-                            }
-                        ],
-                        "index": 7,
-                        "lineNumber": 38,
-                        "name": "moveMelody",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "playlistIndex",
-                                "type": "int"
-                            }
-                        ],
-                        "index": 8,
-                        "isConst": true,
-                        "lineNumber": 39,
-                        "name": "getMelodyIds",
-                        "returnType": "QVariantList"
-                    },
-                    {
-                        "access": "public",
-                        "index": 9,
-                        "isConst": true,
-                        "lineNumber": 41,
-                        "name": "toJson",
-                        "returnType": "QJsonArray"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "array",
-                                "type": "QJsonArray"
-                            }
-                        ],
-                        "index": 10,
-                        "lineNumber": 42,
-                        "name": "fromJson",
-                        "returnType": "void"
-                    }
-                ],
-                "object": true,
-                "properties": [
-                    {
-                        "constant": false,
-                        "designable": true,
-                        "final": false,
-                        "index": 0,
-                        "lineNumber": 17,
-                        "name": "count",
-                        "notify": "countChanged",
-                        "override": false,
-                        "read": "rowCount",
-                        "required": false,
-                        "scriptable": true,
-                        "stored": true,
-                        "type": "int",
-                        "user": false,
-                        "virtual": false
-                    }
-                ],
-                "qualifiedClassName": "PlaylistModel",
-                "signals": [
-                    {
-                        "access": "public",
-                        "index": 0,
-                        "lineNumber": 45,
-                        "name": "countChanged",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "index",
-                                "type": "int"
-                            }
-                        ],
-                        "index": 1,
-                        "lineNumber": 46,
-                        "name": "playlistChanged",
-                        "returnType": "void"
-                    }
-                ],
-                "superClasses": [
-                    {
-                        "access": "public",
-                        "name": "QAbstractListModel"
-                    }
-                ]
-            }
-        ],
-        "inputFile": "playlistmodel.h",
-        "outputRevision": 69
-    },
-    {
-        "classes": [
-            {
                 "className": "StorageManager",
-                "lineNumber": 13,
+                "lineNumber": 12,
                 "methods": [
                     {
                         "access": "public",
@@ -967,7 +1204,7 @@
                             }
                         ],
                         "index": 3,
-                        "lineNumber": 24,
+                        "lineNumber": 23,
                         "name": "saveAlarms",
                         "returnType": "void"
                     },
@@ -980,9 +1217,49 @@
                             }
                         ],
                         "index": 4,
-                        "lineNumber": 25,
+                        "lineNumber": 24,
                         "name": "loadAlarms",
                         "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "playlists",
+                                "type": "QJsonArray"
+                            }
+                        ],
+                        "index": 5,
+                        "lineNumber": 26,
+                        "name": "savePlaylists",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 6,
+                        "lineNumber": 27,
+                        "name": "loadPlaylists",
+                        "returnType": "QJsonArray"
+                    },
+                    {
+                        "access": "public",
+                        "arguments": [
+                            {
+                                "name": "melodies",
+                                "type": "QJsonArray"
+                            }
+                        ],
+                        "index": 7,
+                        "lineNumber": 29,
+                        "name": "saveMelodies",
+                        "returnType": "void"
+                    },
+                    {
+                        "access": "public",
+                        "index": 8,
+                        "lineNumber": 30,
+                        "name": "loadMelodies",
+                        "returnType": "QJsonArray"
                     },
                     {
                         "access": "public",
@@ -992,43 +1269,17 @@
                                 "type": "QJsonObject"
                             }
                         ],
-                        "index": 5,
-                        "lineNumber": 26,
+                        "index": 9,
+                        "lineNumber": 32,
                         "name": "saveSettings",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
-                        "index": 6,
-                        "lineNumber": 27,
+                        "index": 10,
+                        "lineNumber": 33,
                         "name": "loadSettings",
                         "returnType": "QJsonObject"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "model",
-                                "type": "PlaylistModel*"
-                            }
-                        ],
-                        "index": 7,
-                        "lineNumber": 30,
-                        "name": "savePlaylists",
-                        "returnType": "void"
-                    },
-                    {
-                        "access": "public",
-                        "arguments": [
-                            {
-                                "name": "model",
-                                "type": "PlaylistModel*"
-                            }
-                        ],
-                        "index": 8,
-                        "lineNumber": 31,
-                        "name": "loadPlaylists",
-                        "returnType": "void"
                     }
                 ],
                 "object": true,
@@ -1038,7 +1289,7 @@
                         "designable": true,
                         "final": false,
                         "index": 0,
-                        "lineNumber": 16,
+                        "lineNumber": 15,
                         "name": "storagePath",
                         "notify": "storagePathChanged",
                         "override": false,
@@ -1057,21 +1308,21 @@
                     {
                         "access": "public",
                         "index": 0,
-                        "lineNumber": 34,
+                        "lineNumber": 36,
                         "name": "storagePathChanged",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 1,
-                        "lineNumber": 35,
+                        "lineNumber": 37,
                         "name": "saveCompleted",
                         "returnType": "void"
                     },
                     {
                         "access": "public",
                         "index": 2,
-                        "lineNumber": 36,
+                        "lineNumber": 38,
                         "name": "loadCompleted",
                         "returnType": "void"
                     }

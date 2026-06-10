@@ -2,7 +2,77 @@
     "classes": [
         {
             "className": "AlarmManager",
-            "lineNumber": 11,
+            "lineNumber": 10,
+            "methods": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 11,
+                    "isConst": true,
+                    "lineNumber": 23,
+                    "name": "get",
+                    "returnType": "AlarmData*"
+                },
+                {
+                    "access": "public",
+                    "index": 12,
+                    "lineNumber": 24,
+                    "name": "addAlarm",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 13,
+                    "lineNumber": 25,
+                    "name": "removeAlarm",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        },
+                        {
+                            "name": "data",
+                            "type": "QJsonObject"
+                        }
+                    ],
+                    "index": 14,
+                    "lineNumber": 26,
+                    "name": "updateAlarm",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        },
+                        {
+                            "name": "enabled",
+                            "type": "bool"
+                        }
+                    ],
+                    "index": 15,
+                    "lineNumber": 27,
+                    "name": "setEnabled",
+                    "returnType": "void"
+                }
+            ],
             "object": true,
             "properties": [
                 {
@@ -10,6 +80,23 @@
                     "designable": true,
                     "final": false,
                     "index": 0,
+                    "lineNumber": 13,
+                    "name": "count",
+                    "notify": "countChanged",
+                    "override": false,
+                    "read": "count",
+                    "required": false,
+                    "scriptable": true,
+                    "stored": true,
+                    "type": "int",
+                    "user": false,
+                    "virtual": false
+                },
+                {
+                    "constant": false,
+                    "designable": true,
+                    "final": false,
+                    "index": 1,
                     "lineNumber": 14,
                     "name": "isRinging",
                     "notify": "isRingingChanged",
@@ -21,24 +108,6 @@
                     "type": "bool",
                     "user": false,
                     "virtual": false
-                },
-                {
-                    "constant": false,
-                    "designable": true,
-                    "final": false,
-                    "index": 1,
-                    "lineNumber": 15,
-                    "name": "model",
-                    "notify": "modelChanged",
-                    "override": false,
-                    "read": "model",
-                    "required": false,
-                    "scriptable": true,
-                    "stored": true,
-                    "type": "AlarmModel*",
-                    "user": false,
-                    "virtual": false,
-                    "write": "setModel"
                 }
             ],
             "qualifiedClassName": "AlarmManager",
@@ -46,15 +115,15 @@
                 {
                     "access": "public",
                     "index": 0,
-                    "lineNumber": 33,
-                    "name": "isRingingChanged",
+                    "lineNumber": 40,
+                    "name": "countChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 1,
-                    "lineNumber": 34,
-                    "name": "modelChanged",
+                    "lineNumber": 41,
+                    "name": "isRingingChanged",
                     "returnType": "void"
                 },
                 {
@@ -74,44 +143,57 @@
                         }
                     ],
                     "index": 2,
-                    "lineNumber": 35,
+                    "lineNumber": 42,
                     "name": "alarmTriggered",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 3,
-                    "lineNumber": 36,
+                    "lineNumber": 43,
                     "name": "alarmStopped",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "index",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 4,
+                    "lineNumber": 44,
+                    "name": "dataChanged",
                     "returnType": "void"
                 }
             ],
             "slots": [
                 {
                     "access": "public",
-                    "index": 4,
-                    "lineNumber": 26,
+                    "index": 5,
+                    "lineNumber": 33,
                     "name": "start",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
-                    "index": 5,
-                    "lineNumber": 27,
+                    "index": 6,
+                    "lineNumber": 34,
                     "name": "stop",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
-                    "index": 6,
-                    "lineNumber": 28,
+                    "index": 7,
+                    "lineNumber": 35,
                     "name": "checkAlarms",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
-                    "index": 7,
-                    "lineNumber": 29,
+                    "index": 8,
+                    "lineNumber": 36,
                     "name": "stopRinging",
                     "returnType": "void"
                 },
@@ -123,16 +205,16 @@
                             "type": "int"
                         }
                     ],
-                    "index": 8,
-                    "lineNumber": 30,
+                    "index": 9,
+                    "lineNumber": 37,
                     "name": "snooze",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
-                    "index": 9,
+                    "index": 10,
                     "isCloned": true,
-                    "lineNumber": 30,
+                    "lineNumber": 37,
                     "name": "snooze",
                     "returnType": "void"
                 }

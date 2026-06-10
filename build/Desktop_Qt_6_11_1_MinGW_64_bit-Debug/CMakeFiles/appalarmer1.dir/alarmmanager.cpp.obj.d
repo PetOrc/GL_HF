@@ -352,27 +352,21 @@ CMakeFiles/appalarmer1.dir/alarmmanager.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qspan.h \
- D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert \
- D:/Qt/6.11.1/mingw_64/include/QtCore/q20iterator.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
- D:\alarmer1\alarmmodel.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QAbstractListModel \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList D:\alarmer1\alarmdata.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonvalue.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcborvalue.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcborcommon.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/quuid.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h \
+ D:\alarmer1\storagemanager.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonarray.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug

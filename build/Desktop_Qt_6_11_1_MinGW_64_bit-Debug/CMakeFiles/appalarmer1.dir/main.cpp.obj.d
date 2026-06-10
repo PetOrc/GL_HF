@@ -449,28 +449,33 @@ CMakeFiles/appalarmer1.dir/main.cpp.obj: D:\alarmer1\main.cpp \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_ops.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
- D:\alarmer1\alarmmodel.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QAbstractListModel \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
+ D:\alarmer1\alarmmanager.h D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList D:\alarmer1\alarmdata.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:\alarmer1\storagemanager.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonDocument \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonarray.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonvalue.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcborvalue.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcborcommon.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/quuid.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h \
- D:\alarmer1\alarmmanager.h D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime D:\alarmer1\melodymodel.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl D:\alarmer1\playlistmodel.h
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h \
+ D:\alarmer1\alarmmodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QAbstractListModel \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
+ D:\alarmer1\storagemanager.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonarray.h \
+ D:\alarmer1\melodymodel.h D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
+ D:\alarmer1\playlistmanager.h D:\alarmer1\thememanager.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QColor \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qcolor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h \
+ D:\alarmer1\alarm_scheduler.h

@@ -19,7 +19,6 @@ PlaylistEditPage 254.0 PlaylistEditPage.qml
 VibrationPickerPage 254.0 VibrationPickerPage.qml
 DurationPickerPage 254.0 DurationPickerPage.qml
 MelodyModel 254.0 MelodyModel.qml
-PlaylistModel 254.0 PlaylistModel.qml
 VibrationModel 254.0 VibrationModel.qml
 MelodyItem 254.0 MelodyItem.qml
 PlaylistItem 254.0 PlaylistItem.qml

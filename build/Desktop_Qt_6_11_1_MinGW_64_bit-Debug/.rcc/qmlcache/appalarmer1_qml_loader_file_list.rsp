@@ -3,6 +3,8 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qr
 --resource
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc
 --resource
+D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_res_0.qrc
+--resource
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc
 /qt/qml/alarmer1/Main.qml
 /qt/qml/alarmer1/AlarmItem.qml
@@ -22,7 +24,6 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc
 /qt/qml/alarmer1/VibrationPickerPage.qml
 /qt/qml/alarmer1/DurationPickerPage.qml
 /qt/qml/alarmer1/MelodyModel.qml
-/qt/qml/alarmer1/PlaylistModel.qml
 /qt/qml/alarmer1/VibrationModel.qml
 /qt/qml/alarmer1/MelodyItem.qml
 /qt/qml/alarmer1/PlaylistItem.qml

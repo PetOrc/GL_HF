@@ -4,6 +4,7 @@
 #include <QObject>
 #include <QTime>
 #include <QString>
+#include <QJsonObject>
 
 class AlarmData : public QObject
 {
@@ -64,6 +65,9 @@ public:
     bool cannotBeStopped() const;
     void setCannotBeStopped(bool cannotBeStopped);
 
+    QJsonObject toJson() const;
+    void fromJson(const QJsonObject &obj);
+
 signals:
     void idChanged();
     void timeChanged();
@@ -95,4 +99,4 @@ private:
     bool m_cannotBeStopped;
 };
 
-#endif // ALARMDATA_H
+#endif

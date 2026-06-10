@@ -5,7 +5,7 @@ Rectangle {
     color: "#0a1a14"
 
     property var params: ({})
-    property string currentDays: params.currentDays || ""
+    property string currentDays: (params && params.currentDays !== undefined) ? params.currentDays : ""
     signal closePage()
     signal daysSelected(string days)
 
@@ -30,6 +30,7 @@ Rectangle {
                 selectedDays.push(weekDays[i].key)
             }
         }
+        selectedDays = selectedDays.slice()
     }
 
     NavigationBar {
@@ -43,12 +44,7 @@ Rectangle {
         anchors.margins: 20
         spacing: 16
 
-        Text {
-            text: "Выберите дни недели"
-            color: "#ffffff"
-            font.pixelSize: 18
-            font.weight: Font.Medium
-        }
+        Text { text: "Выберите дни недели"; color: "#ffffff"; font.pixelSize: 18; font.weight: Font.Medium }
 
         Grid {
             width: parent.width
@@ -66,20 +62,15 @@ Rectangle {
                     border.width: selectedDays.indexOf(modelData.key) !== -1 ? 0 : 1
 
                     Column {
-                        anchors.centerIn: parent
-                        spacing: 4
+                        anchors.centerIn: parent; spacing: 4
                         Text {
                             text: modelData.name
                             color: selectedDays.indexOf(modelData.key) !== -1 ? "#ffffff" : "#8a9b95"
-                            font.pixelSize: 20
-                            font.weight: Font.Medium
-                            anchors.horizontalCenter: parent.horizontalCenter
+                            font.pixelSize: 20; font.weight: Font.Medium; anchors.horizontalCenter: parent.horizontalCenter
                         }
                         Text {
                             text: modelData.full
-                            color: "#8a9b95"
-                            font.pixelSize: 10
-                            anchors.horizontalCenter: parent.horizontalCenter
+                            color: "#8a9b95"; font.pixelSize: 10; anchors.horizontalCenter: parent.horizontalCenter
                         }
                     }
 
@@ -87,11 +78,9 @@ Rectangle {
                         anchors.fill: parent
                         onClicked: {
                             var idx = selectedDays.indexOf(modelData.key)
-                            if (idx === -1) {
-                                selectedDays.push(modelData.key)
-                            } else {
-                                selectedDays.splice(idx, 1)
-                            }
+                            if (idx === -1) selectedDays.push(modelData.key)
+                            else selectedDays.splice(idx, 1)
+                            selectedDays = selectedDays.slice()
                         }
                     }
                 }
@@ -99,19 +88,8 @@ Rectangle {
         }
 
         Rectangle {
-            width: parent.width
-            height: 50
-            radius: 25
-            color: "#3d6b57"
-            anchors.horizontalCenter: parent.horizontalCenter
-
-            Text {
-                text: "Сохранить"
-                color: "white"
-                font.pixelSize: 18
-                anchors.centerIn: parent
-            }
-
+            width: parent.width; height: 50; radius: 25; color: "#3d6b57"; anchors.horizontalCenter: parent.horizontalCenter
+            Text { text: "Сохранить"; color: "white"; font.pixelSize: 18; anchors.centerIn: parent }
             MouseArea {
                 anchors.fill: parent
                 onClicked: {

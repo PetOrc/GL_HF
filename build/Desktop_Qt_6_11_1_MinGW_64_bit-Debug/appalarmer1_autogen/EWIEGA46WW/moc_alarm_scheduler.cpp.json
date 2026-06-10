@@ -1,0 +1,33 @@
+{
+    "classes": [
+        {
+            "className": "AlarmScheduler",
+            "lineNumber": 8,
+            "object": true,
+            "qualifiedClassName": "AlarmScheduler",
+            "signals": [
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "alarmId",
+                            "type": "int"
+                        }
+                    ],
+                    "index": 0,
+                    "lineNumber": 21,
+                    "name": "alarmTriggered",
+                    "returnType": "void"
+                }
+            ],
+            "superClasses": [
+                {
+                    "access": "public",
+                    "name": "QObject"
+                }
+            ]
+        }
+    ],
+    "inputFile": "alarm_scheduler.h",
+    "outputRevision": 69
+}

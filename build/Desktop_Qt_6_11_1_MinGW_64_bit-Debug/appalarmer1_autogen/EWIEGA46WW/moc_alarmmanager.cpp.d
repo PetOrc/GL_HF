@@ -1,7 +1,7 @@
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEGA46WW/moc_alarmmanager.cpp: D:/alarmer1/alarmmanager.h \
   D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/moc_predefs.h \
-  D:/Qt/6.11.1/mingw_64/include/QtCore/QAbstractListModel \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
@@ -10,14 +10,12 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
-  D:/Qt/6.11.1/mingw_64/include/QtCore/q20iterator.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20type_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23type_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
-  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qanystringview.h \
@@ -35,6 +33,8 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearraylist.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearrayview.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qcborcommon.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qcborvalue.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcompare.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcompare_impl.h \
@@ -51,6 +51,7 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qexceptionhandling.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qflags.h \
@@ -66,6 +67,10 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevicebase.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonvalue.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlatin1stringview.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
@@ -86,6 +91,7 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/6.11.1/mingw_64/include/QtCore/qpair.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qprocessordetection.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qrefcount.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qscopedpointer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
@@ -93,7 +99,6 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer_impl.h \
-  D:/Qt/6.11.1/mingw_64/include/QtCore/qspan.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstdlibdetection.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstringalgorithms.h \
@@ -133,23 +138,12 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypes.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qutf8stringview.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/quuid.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
-  D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
-  D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
-  D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
-  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/algorithm \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/array \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/atomic \
@@ -243,7 +237,6 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uses_allocator_args.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/utility.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/vector.tcc \
-  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cctype \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cerrno \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/chrono \
@@ -363,5 +356,4 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/EWIEG
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/alarmer1/alarmdata.h \
-  D:/alarmer1/alarmmodel.h
+  D:/alarmer1/alarmdata.h

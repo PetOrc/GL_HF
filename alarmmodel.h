@@ -2,8 +2,7 @@
 #define ALARMMODEL_H
 
 #include <QAbstractListModel>
-#include <QList>
-#include "alarmdata.h"
+#include "alarmmanager.h"
 
 class AlarmModel : public QAbstractListModel
 {
@@ -23,9 +22,7 @@ public:
         PuzzleTypeRole,
         VibrationPatternRole,
         VolumeRole,
-        DurationRole,
-        SnoozeTodayRole,
-        CannotBeStoppedRole
+        DurationRole
     };
 
     explicit AlarmModel(QObject *parent = nullptr);
@@ -34,6 +31,7 @@ public:
     QVariant data(const QModelIndex &index, int role = Qt::DisplayRole) const override;
     QHash<int, QByteArray> roleNames() const override;
 
+    Q_INVOKABLE void setAlarmManager(AlarmManager *manager);
     Q_INVOKABLE void addAlarm();
     Q_INVOKABLE void removeAlarm(int index);
     Q_INVOKABLE void setProperty(int index, const QString &property, const QVariant &value);
@@ -42,9 +40,12 @@ public:
 signals:
     void countChanged();
 
+private slots:
+    void onAlarmsChanged();
+    void onDataChanged(int index);
+
 private:
-    QList<AlarmData*> m_alarms;
-    int m_nextId;
+    AlarmManager *m_manager;
 };
 
-#endif // ALARMMODEL_H
+#endif

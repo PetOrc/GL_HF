@@ -18,7 +18,6 @@
     <file alias="VibrationPickerPage.qml">D:/alarmer1/VibrationPickerPage.qml</file>
     <file alias="DurationPickerPage.qml">D:/alarmer1/DurationPickerPage.qml</file>
     <file alias="MelodyModel.qml">D:/alarmer1/MelodyModel.qml</file>
-    <file alias="PlaylistModel.qml">D:/alarmer1/PlaylistModel.qml</file>
     <file alias="VibrationModel.qml">D:/alarmer1/VibrationModel.qml</file>
     <file alias="MelodyItem.qml">D:/alarmer1/MelodyItem.qml</file>
     <file alias="PlaylistItem.qml">D:/alarmer1/PlaylistItem.qml</file>

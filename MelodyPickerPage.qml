@@ -1,11 +1,12 @@
 import QtQuick
 import QtQuick.Controls
-import alarmer1
 
 Rectangle {
     id: root
     color: "#0a1a14"
 
+    property var melodyModel: null
+    property var playlistManager: null
     property var params: ({})
     property string currentUrl: params.currentUrl || ""
     property string currentName: params.currentName || ""
@@ -13,9 +14,6 @@ Rectangle {
     property int playlistId: params.playlistId || -1
     signal openPage(string page, var params)
     signal closePage()
-
-    MelodyModel { id: melodyModel }
-    PlaylistModel { id: playlistModel }
 
     property bool melodiesExpanded: true
     property bool playlistsExpanded: false
@@ -37,7 +35,6 @@ Rectangle {
             x: 20
             spacing: 20
 
-            // Список мелодий
             Column {
                 width: parent.width
                 spacing: 8
@@ -82,7 +79,7 @@ Rectangle {
                     spacing: 8
 
                     Repeater {
-                        model: melodyModel
+                        model: root.melodyModel
                         delegate: Rectangle {
                             width: parent.width
                             height: 60
@@ -100,8 +97,10 @@ Rectangle {
                                     height: 36
                                     anchors.verticalCenter: parent.verticalCenter
                                     onClicked: {
-                                        previewPlayer.setSource(model.url)
-                                        previewPlayer.play()
+                                        if (model.url) {
+                                            previewPlayer.setSource(model.url)
+                                            previewPlayer.play()
+                                        }
                                     }
                                 }
 
@@ -137,12 +136,10 @@ Rectangle {
                                 anchors.fill: parent
                                 hoverEnabled: true
                                 onClicked: {
-                                    if (forPlaylist && playlistId >= 0) {
-                                        // Добавляем в плейлист
-                                        playlistModel.addMelodyToPlaylist(playlistId, model.id)
+                                    if (forPlaylist && playlistId >= 0 && root.playlistManager) {
+                                        root.playlistManager.addMelody(playlistId, String(model.id))
                                         root.closePage()
                                     } else {
-                                        // Выбираем мелодию для будильника
                                         currentUrl = model.url
                                         currentName = model.name
                                         root.closePage()
@@ -174,7 +171,6 @@ Rectangle {
                         MouseArea {
                             anchors.fill: parent
                             onClicked: {
-                                // TODO: Открыть системный диалог выбора файлов
                                 console.log("Выбор файлов мелодий")
                             }
                         }
@@ -182,7 +178,6 @@ Rectangle {
                 }
             }
 
-            // Список плейлистов
             Column {
                 width: parent.width
                 spacing: 8
@@ -227,7 +222,7 @@ Rectangle {
                     spacing: 8
 
                     Repeater {
-                        model: playlistModel
+                        model: root.playlistManager ? root.playlistManager.count : 0
                         delegate: Rectangle {
                             width: parent.width
                             height: 60
@@ -243,12 +238,12 @@ Rectangle {
                                     anchors.verticalCenter: parent.verticalCenter
                                     spacing: 4
                                     Text {
-                                        text: model.name
+                                        text: root.playlistManager ? root.playlistManager.getName(index) : ""
                                         color: "#ffffff"
                                         font.pixelSize: 16
                                     }
                                     Text {
-                                        text: model.melodyCount + " мелодий"
+                                        text: (root.playlistManager ? root.playlistManager.getMelodyCount(index) : 0) + " мелодий"
                                         color: "#8a9b95"
                                         font.pixelSize: 12
                                     }
@@ -267,16 +262,18 @@ Rectangle {
                             MouseArea {
                                 anchors.fill: parent
                                 onClicked: {
-                                    if (forPlaylist) {
-                                        // Выбираем плейлист как источник
-                                        currentUrl = "playlist:" + model.id
-                                        currentName = model.name
+                                    if (forPlaylist && playlistId >= 0) {
+                                        if (root.playlistManager) {
+                                            var playlistMelodies = root.playlistManager.getMelodyIds(index)
+                                            for (var i = 0; i < playlistMelodies.length; i++) {
+                                                root.playlistManager.addMelody(playlistId, playlistMelodies[i].toString())
+                                            }
+                                        }
                                         root.closePage()
                                     } else {
-                                        // Открываем редактор плейлиста
                                         root.openPage("playlist", {
-                                            playlistId: model.id,
-                                            playlistName: model.name
+                                            playlistId: index,
+                                            playlistName: root.playlistManager ? root.playlistManager.getName(index) : ""
                                         })
                                     }
                                 }
@@ -306,8 +303,10 @@ Rectangle {
                         MouseArea {
                             anchors.fill: parent
                             onClicked: {
-                                var newName = "Плейлист " + (playlistModel.count + 1)
-                                playlistModel.addPlaylist(newName)
+                                if (root.playlistManager) {
+                                    var newName = "Плейлист " + (root.playlistManager.count + 1)
+                                    root.playlistManager.addPlaylist(newName)
+                                }
                             }
                         }
                     }

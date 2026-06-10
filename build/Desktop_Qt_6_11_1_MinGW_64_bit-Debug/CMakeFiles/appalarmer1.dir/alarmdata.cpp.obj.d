@@ -345,4 +345,15 @@ CMakeFiles/appalarmer1.dir/alarmdata.cpp.obj: D:\alarmer1\alarmdata.cpp \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QString
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonvalue.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcborvalue.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcborcommon.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/quuid.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h

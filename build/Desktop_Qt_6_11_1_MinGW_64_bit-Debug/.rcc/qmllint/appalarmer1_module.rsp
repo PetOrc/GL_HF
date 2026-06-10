@@ -11,6 +11,8 @@ D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qmake_alarmer1.qr
 --resource
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_qml_0.qrc
 --resource
+D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/appalarmer1_raw_res_0.qrc
+--resource
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/sounds.qrc
 --module
 alarmer1

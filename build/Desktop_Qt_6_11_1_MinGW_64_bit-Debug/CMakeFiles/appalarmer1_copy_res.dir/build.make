@@ -68,6 +68,7 @@ include CMakeFiles/appalarmer1_copy_res.dir/progress.make
 CMakeFiles/appalarmer1_copy_res: .qt/appalarmer1_res.txt
 
 .qt/appalarmer1_res.txt: D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
+.qt/appalarmer1_res.txt: D:/alarmer1/AlarmHelper.java
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\alarmer1\build\Desktop_Qt_6_11_1_MinGW_64_bit-Debug\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Copying appalarmer1 qml resources into build dir"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -DFILES_INFO_PATH=D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/appalarmer1_res.cmake -P D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlCopyFiles.cmake
 

@@ -10,7 +10,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "currentPageParams",
-                            "line": 19,
+                            "line": 17,
                             "message": ""
                         },
                         {
@@ -18,7 +18,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "stackDepth",
-                            "line": 20,
+                            "line": 18,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -26,7 +26,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "pushPage",
-                            "line": 28,
+                            "line": 24,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "popPage",
-                            "line": 36,
+                            "line": 31,
                             "message": "Cannot load property length from Main::stackDepth with type QVariant."
                         },
                         {
@@ -42,7 +42,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "getPageComponent",
-                            "line": 46,
+                            "line": 39,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -50,7 +50,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "theme",
-                            "line": 15,
+                            "line": 13,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 22,
                             "durationMicroseconds": 0,
                             "functionName": "accent",
-                            "line": 16,
+                            "line": 14,
                             "message": ""
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 22,
+                            "line": 20,
                             "message": "Cannot access value for name alarmManager"
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 64,
+                            "line": 52,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -82,31 +82,47 @@
                             "column": 52,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 64,
+                            "line": 52,
                             "message": "Cannot access value for name root"
                         },
                         {
+                            "codegenResult": 0,
+                            "column": 77,
+                            "durationMicroseconds": 0,
+                            "functionName": "alarmModel",
+                            "line": 52,
+                            "message": ""
+                        },
+                        {
                             "codegenResult": 2,
-                            "column": 32,
+                            "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 68,
+                            "line": 57,
                             "message": "Cannot access value for name root"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 52,
+                            "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 68,
+                            "line": 58,
                             "message": "Cannot access value for name root"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 25,
+                            "durationMicroseconds": 0,
+                            "functionName": "alarmModel",
+                            "line": 59,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 72,
+                            "line": 64,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -114,7 +130,7 @@
                             "column": 50,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 72,
+                            "line": 64,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -122,7 +138,7 @@
                             "column": 40,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 76,
+                            "line": 68,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -130,47 +146,79 @@
                             "column": 60,
                             "durationMicroseconds": 0,
                             "functionName": "height",
+                            "line": 68,
+                            "message": "Cannot access value for name root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 20,
+                            "durationMicroseconds": 0,
+                            "functionName": "width",
+                            "line": 73,
+                            "message": "Cannot access value for name root"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 21,
+                            "durationMicroseconds": 0,
+                            "functionName": "height",
+                            "line": 74,
+                            "message": "Cannot access value for name root"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 26,
+                            "durationMicroseconds": 0,
+                            "functionName": "melodyModel",
+                            "line": 75,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "playlistManager",
                             "line": 76,
-                            "message": "Cannot access value for name root"
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
-                            "column": 35,
+                            "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 80,
+                            "line": 82,
                             "message": "Cannot access value for name root"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 55,
+                            "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 80,
+                            "line": 83,
                             "message": "Cannot access value for name root"
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 35,
+                            "codegenResult": 0,
+                            "column": 30,
                             "durationMicroseconds": 0,
-                            "functionName": "width",
+                            "functionName": "playlistManager",
                             "line": 84,
-                            "message": "Cannot access value for name root"
+                            "message": ""
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 55,
+                            "codegenResult": 0,
+                            "column": 26,
                             "durationMicroseconds": 0,
-                            "functionName": "height",
-                            "line": 84,
-                            "message": "Cannot access value for name root"
+                            "functionName": "melodyModel",
+                            "line": 85,
+                            "message": ""
                         },
                         {
                             "codegenResult": 2,
                             "column": 38,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 88,
+                            "line": 90,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -178,7 +226,7 @@
                             "column": 58,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 88,
+                            "line": 90,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -186,7 +234,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 92,
+                            "line": 94,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -194,7 +242,7 @@
                             "column": 57,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 92,
+                            "line": 94,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -202,7 +250,7 @@
                             "column": 33,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 96,
+                            "line": 98,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -210,7 +258,7 @@
                             "column": 53,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 96,
+                            "line": 98,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -218,7 +266,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 100,
+                            "line": 102,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -226,7 +274,7 @@
                             "column": 55,
                             "durationMicroseconds": 0,
                             "functionName": "height",
-                            "line": 100,
+                            "line": 102,
                             "message": "Cannot access value for name root"
                         },
                         {
@@ -234,7 +282,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "sourceComponent",
-                            "line": 106,
+                            "line": 108,
                             "message": ""
                         },
                         {
@@ -242,15 +290,15 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "onLoaded",
-                            "line": 107,
-                            "message": "Cannot load property openPage from QQuickLoader::item with type QObject."
+                            "line": 109,
+                            "message": "Cannot load property params from (component in D:/alarmer1/Main.qml)::item with type QObject."
                         },
                         {
                             "codegenResult": 0,
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 105,
+                            "line": 107,
                             "message": ""
                         },
                         {
@@ -258,7 +306,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onAccepted",
-                            "line": 118,
+                            "line": 116,
                             "message": "Could not find signal \"accepted\"."
                         },
                         {
@@ -266,7 +314,7 @@
                             "column": 21,
                             "durationMicroseconds": 0,
                             "functionName": "onRejected",
-                            "line": 123,
+                            "line": 117,
                             "message": "Could not find signal \"rejected\"."
                         },
                         {
@@ -274,15 +322,15 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "onSnooze",
-                            "line": 128,
-                            "message": "Could not find signal \"snooze\"."
+                            "line": 118,
+                            "message": "Cannot access value for name alarmManager"
                         },
                         {
                             "codegenResult": 2,
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "target",
-                            "line": 136,
+                            "line": 122,
                             "message": "Cannot access value for name alarmManager"
                         },
                         {
@@ -290,7 +338,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onAlarmTriggered",
-                            "line": 137,
+                            "line": 123,
                             "message": "Functions without type annotations won't be compiled"
                         }
                     ],

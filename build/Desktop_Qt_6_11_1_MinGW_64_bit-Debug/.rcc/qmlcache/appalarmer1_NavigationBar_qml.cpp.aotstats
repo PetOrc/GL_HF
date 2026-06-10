@@ -18,7 +18,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 20,
+                            "line": 16,
                             "message": ""
                         },
                         {
@@ -26,15 +26,15 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 17,
+                            "line": 15,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 33,
+                            "column": 84,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 19,
+                            "line": 15,
                             "message": ""
                         },
                         {
@@ -42,15 +42,15 @@
                             "column": 15,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 24,
+                            "line": 20,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 22,
+                            "column": 60,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 27,
+                            "line": 21,
                             "message": ""
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 28,
+                            "line": 22,
                             "message": ""
                         }
                     ],

@@ -10,7 +10,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "params",
-                            "line": 8,
+                            "line": 7,
                             "message": ""
                         },
                         {
@@ -18,15 +18,15 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "currentPattern",
-                            "line": 9,
+                            "line": 8,
                             "message": "Cannot load property currentPattern from VibrationPickerPage::params with type QVariant."
                         },
                         {
                             "codegenResult": 2,
                             "column": 28,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 0,
                             "functionName": "patterns",
-                            "line": 12,
+                            "line": 11,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -34,16 +34,16 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onBackClicked",
-                            "line": 22,
+                            "line": 21,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "model",
                             "line": 33,
-                            "message": "Cannot access value for name patterns"
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
@@ -54,12 +54,12 @@
                             "message": ""
                         },
                         {
-                            "codegenResult": 0,
+                            "codegenResult": 2,
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
                             "line": 35,
-                            "message": ""
+                            "message": "Cannot access value for name listView"
                         },
                         {
                             "codegenResult": 2,
@@ -67,7 +67,7 @@
                             "durationMicroseconds": 0,
                             "functionName": "color",
                             "line": 38,
-                            "message": "Cannot access value for name currentPattern"
+                            "message": "Cannot access value for name root"
                         },
                         {
                             "codegenResult": 0,
@@ -79,18 +79,18 @@
                         },
                         {
                             "codegenResult": 2,
-                            "column": 27,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 46,
+                            "line": 44,
                             "message": "Cannot access value for name modelData"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 27,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 52,
+                            "line": 45,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -98,15 +98,15 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 60,
-                            "message": "Cannot access value for name modelData"
+                            "line": 50,
+                            "message": "Cannot access value for name root"
                         },
                         {
                             "codegenResult": 0,
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 59,
+                            "line": 49,
                             "message": ""
                         }
                     ],

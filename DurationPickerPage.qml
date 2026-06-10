@@ -5,7 +5,7 @@ Rectangle {
     color: "#0a1a14"
 
     property var params: ({})
-    property string currentDuration: params.currentDuration || "until_stop"
+    property string currentDuration: (params && params.currentDuration !== undefined) ? params.currentDuration : "until_stop"
     signal closePage()
 
     property var durations: [
@@ -38,26 +38,13 @@ Rectangle {
                 anchors.fill: parent
                 anchors.margins: 16
                 spacing: 4
-
-                Text {
-                    text: modelData.name
-                    color: "#ffffff"
-                    font.pixelSize: 16
-                }
-
-                Text {
-                    text: modelData.desc
-                    color: "#8a9b95"
-                    font.pixelSize: 12
-                }
+                Text { text: modelData.name; color: "#ffffff"; font.pixelSize: 16 }
+                Text { text: modelData.desc; color: "#8a9b95"; font.pixelSize: 12 }
             }
 
             MouseArea {
                 anchors.fill: parent
-                onClicked: {
-                    currentDuration = modelData.value
-                    root.closePage()
-                }
+                onClicked: { currentDuration = modelData.value; root.closePage() }
             }
         }
     }

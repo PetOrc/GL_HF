@@ -1,6 +1,5 @@
 import QtQuick
 import QtQuick.Controls
-import alarmer1
 
 Rectangle {
     id: root
@@ -9,15 +8,13 @@ Rectangle {
     property var params: ({})
     property int playlistId: params.playlistId || -1
     property string playlistName: params.playlistName || "Новый плейлист"
+    property var playlistManager: null
+    property var melodyModel: null
     property var playlistMelodyIds: []
 
     signal openPage(string page, var params)
     signal closePage()
 
-    MelodyModel { id: melodyModel }
-    PlaylistModel { id: playlistModel }
-
-    // Навигация
     Rectangle {
         width: parent.width
         height: 60
@@ -42,14 +39,13 @@ Rectangle {
             anchors.centerIn: parent
             onTextChanged: {
                 playlistName = text
-                if (playlistId >= 0) {
-                    playlistModel.renamePlaylist(playlistId, text)
+                if (playlistId >= 0 && root.playlistManager) {
+                    root.playlistManager.renamePlaylist(playlistId, text)
                 }
             }
         }
     }
 
-    // Список мелодий в плейлисте
     ListView {
         id: melodiesList
         anchors.fill: parent
@@ -71,7 +67,6 @@ Rectangle {
                 anchors.margins: 12
                 spacing: 12
 
-                // Кнопка удаления
                 CustomButton {
                     iconType: "delete"
                     width: 36
@@ -79,16 +74,15 @@ Rectangle {
                     buttonColor: "#7d3c3c"
                     anchors.verticalCenter: parent.verticalCenter
                     onClicked: {
-                        if (playlistId >= 0) {
-                            playlistModel.removeMelodyFromPlaylist(playlistId, index)
+                        if (playlistId >= 0 && root.playlistManager) {
+                            root.playlistManager.removeMelody(playlistId, index)
                             loadPlaylistMelodies()
                         }
                     }
                 }
 
-                // Название мелодии (нужно найти по id)
                 Text {
-                    text: getMelodyName(modelData)
+                    text: playlistMelodyIds.length > 0 ? getMelodyName(modelData) : "Нет мелодий"
                     color: "#ffffff"
                     font.pixelSize: 16
                     anchors.verticalCenter: parent.verticalCenter
@@ -96,12 +90,12 @@ Rectangle {
 
                 Item { width: parent.width - 200; height: 1 }
 
-                // Кнопка воспроизведения
                 CustomButton {
                     iconType: "play"
                     width: 36
                     height: 36
                     anchors.verticalCenter: parent.verticalCenter
+                    enabled: playlistMelodyIds.length > 0
                     onClicked: {
                         var url = getMelodyUrl(modelData)
                         if (url) {
@@ -111,20 +105,9 @@ Rectangle {
                     }
                 }
             }
-
-            // Drag-and-drop для переупорядочивания
-            DragHandler {
-                id: dragHandler
-                onActiveChanged: {
-                    if (!active) {
-                        // TODO: реализовать перемещение
-                    }
-                }
-            }
         }
     }
 
-    // Кнопка добавления мелодии
     CustomButton {
         iconType: "add"
         anchors.bottom: parent.bottom
@@ -138,27 +121,28 @@ Rectangle {
         }
     }
 
-    // Загрузка мелодий плейлиста
     function loadPlaylistMelodies() {
-        if (playlistId >= 0) {
-            playlistMelodyIds = playlistModel.getMelodyIds(playlistId)
+        if (playlistId >= 0 && root.playlistManager) {
+            playlistMelodyIds = root.playlistManager.getMelodyIds(playlistId)
             melodiesList.model = playlistMelodyIds
         }
     }
 
     function getMelodyName(melodyId) {
-        for (var i = 0; i < melodyModel.count; i++) {
-            if (melodyModel.get(i).id === melodyId) {
-                return melodyModel.get(i).name
+        if (!root.melodyModel) return "Неизвестно"
+        for (var i = 0; i < root.melodyModel.count; i++) {
+            if (String(root.melodyModel.get(i).id) === String(melodyId)) {
+                return root.melodyModel.get(i).name
             }
         }
         return "Неизвестно"
     }
 
     function getMelodyUrl(melodyId) {
-        for (var i = 0; i < melodyModel.count; i++) {
-            if (melodyModel.get(i).id === melodyId) {
-                return melodyModel.get(i).url
+        if (!root.melodyModel) return ""
+        for (var i = 0; i < root.melodyModel.count; i++) {
+            if (String(root.melodyModel.get(i).id) === String(melodyId)) {
+                return root.melodyModel.get(i).url
             }
         }
         return ""
@@ -169,7 +153,7 @@ Rectangle {
     }
 
     Connections {
-        target: playlistModel
+        target: root.playlistManager
         function onPlaylistChanged(index) {
             if (index === playlistId) {
                 loadPlaylistMelodies()

@@ -1191,6 +1191,7 @@
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlModuleDirMappingTemplate.qrc.in",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigureFileTemplate.in",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6qmldirTemplate.cmake.in",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/qml_imports/appalarmer1_conf.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/windows/app.exe.manifest.in"
@@ -1202,9 +1203,21 @@
 	"HEADERS" : 
 	[
 		[
-			"D:/alarmer1/NotificationManager.h",
+			"D:/alarmer1/PlaylistManager.h",
 			"MU",
-			"EWIEGA46WW/moc_NotificationManager.cpp",
+			"EWIEGA46WW/moc_PlaylistManager.cpp",
+			null
+		],
+		[
+			"D:/alarmer1/ThemeManager.h",
+			"MU",
+			"EWIEGA46WW/moc_ThemeManager.cpp",
+			null
+		],
+		[
+			"D:/alarmer1/alarm_scheduler.h",
+			"MU",
+			"EWIEGA46WW/moc_alarm_scheduler.cpp",
 			null
 		],
 		[ "D:/alarmer1/alarmdata.h", "MU", "EWIEGA46WW/moc_alarmdata.cpp", null ],
@@ -1224,12 +1237,6 @@
 			"D:/alarmer1/melodymodel.h",
 			"MU",
 			"EWIEGA46WW/moc_melodymodel.cpp",
-			null
-		],
-		[
-			"D:/alarmer1/playlistmodel.h",
-			"MU",
-			"EWIEGA46WW/moc_playlistmodel.cpp",
 			null
 		],
 		[
@@ -1315,6 +1322,7 @@
 	"MOC_SKIP" : 
 	[
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp",
+		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_res_0.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp",
@@ -1332,7 +1340,6 @@
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp",
-		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp",
@@ -1355,20 +1362,22 @@
 	"SETTINGS_FILE" : "D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/CMakeFiles/appalarmer1_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
-		[ "D:/alarmer1/NotificationManager.cpp", "MU", null ],
+		[ "D:/alarmer1/alarm_scheduler.cpp", "MU", null ],
 		[ "D:/alarmer1/alarmdata.cpp", "MU", null ],
 		[ "D:/alarmer1/alarmmanager.cpp", "MU", null ],
 		[ "D:/alarmer1/alarmmodel.cpp", "MU", null ],
 		[ "D:/alarmer1/main.cpp", "MU", null ],
 		[ "D:/alarmer1/melodymodel.cpp", "MU", null ],
-		[ "D:/alarmer1/playlistmodel.cpp", "MU", null ],
-		[ "D:/alarmer1/storagemanager.cpp", "MU", null ]
+		[ "D:/alarmer1/playlistmanager.cpp", "MU", null ],
+		[ "D:/alarmer1/storagemanager.cpp", "MU", null ],
+		[ "D:/alarmer1/thememanager.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],
 	"UIC_SKIP" : 
 	[
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_qml_0.cpp",
+		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_appalarmer1_raw_res_0.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_qmake_alarmer1.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.qt/rcc/qrc_sounds.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_AlarmEditPage_qml.cpp",
@@ -1386,7 +1395,6 @@
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_NextAlarmInfo_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp",
-		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp",
 		"D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/.rcc/qmlcache/appalarmer1_RepeatDaysPicker_qml.cpp",

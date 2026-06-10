@@ -1,6 +1,5 @@
 #include "storagemanager.h"
 #include "alarmmodel.h"
-#include "playlistmodel.h"  // Добавить этот include
 #include <QFile>
 #include <QDir>
 #include <QDebug>
@@ -17,10 +16,7 @@ StorageManager::StorageManager(QObject *parent)
     qDebug() << "Storage path:" << m_storagePath;
 }
 
-QString StorageManager::storagePath() const
-{
-    return m_storagePath;
-}
+QString StorageManager::storagePath() const { return m_storagePath; }
 
 void StorageManager::setStoragePath(const QString &path)
 {
@@ -31,20 +27,10 @@ void StorageManager::setStoragePath(const QString &path)
     }
 }
 
-QString StorageManager::getAlarmsFilePath() const
-{
-    return m_storagePath + "/alarms.json";
-}
-
-QString StorageManager::getSettingsFilePath() const
-{
-    return m_storagePath + "/settings.json";
-}
-
-QString StorageManager::getPlaylistsFilePath() const
-{
-    return m_storagePath + "/playlists.json";
-}
+QString StorageManager::getAlarmsFilePath() const { return m_storagePath + "/alarms.json"; }
+QString StorageManager::getPlaylistsFilePath() const { return m_storagePath + "/playlists.json"; }
+QString StorageManager::getMelodiesFilePath() const { return m_storagePath + "/melodies.json"; }
+QString StorageManager::getSettingsFilePath() const { return m_storagePath + "/settings.json"; }
 
 void StorageManager::saveAlarms(AlarmModel *model)
 {
@@ -58,11 +44,12 @@ void StorageManager::saveAlarms(AlarmModel *model)
         alarmObj["id"] = model->get(i, "id").toInt();
         alarmObj["time"] = model->get(i, "timeString").toString();
         alarmObj["enabled"] = model->get(i, "enabled").toBool();
+        alarmObj["repeatDays"] = model->get(i, "repeatDays").toString();
         alarmObj["puzzleType"] = model->get(i, "puzzleType").toString();
-        alarmObj["melodyId"] = model->get(i, "melodyId").toString();
         alarmObj["melodyUrl"] = model->get(i, "melodyUrl").toString();
         alarmObj["vibrationPattern"] = model->get(i, "vibrationPattern").toString();
         alarmObj["duration"] = model->get(i, "duration").toInt();
+        alarmObj["volume"] = model->get(i, "volume").toInt();
         alarmsArray.append(alarmObj);
     }
 
@@ -77,8 +64,6 @@ void StorageManager::saveAlarms(AlarmModel *model)
         file.close();
         qDebug() << "Alarms saved:" << count;
         emit saveCompleted();
-    } else {
-        qDebug() << "Failed to save alarms:" << file.errorString();
     }
 }
 
@@ -112,22 +97,20 @@ void StorageManager::loadAlarms(AlarmModel *model)
     QJsonObject root = doc.object();
     QJsonArray alarmsArray = root["alarms"].toArray();
 
-    while (model->rowCount() > 0) {
-        model->removeAlarm(0);
-    }
+    while (model->rowCount() > 0) model->removeAlarm(0);
 
-    for (const QJsonValue &value : alarmsArray) {
-        QJsonObject alarmObj = value.toObject();
+    for (int i = 0; i < alarmsArray.size(); ++i) {
+        QJsonObject alarmObj = alarmsArray[i].toObject();
         model->addAlarm();
         int lastIndex = model->rowCount() - 1;
-
         model->setProperty(lastIndex, "timeString", alarmObj["time"].toString());
         model->setProperty(lastIndex, "enabled", alarmObj["enabled"].toBool());
+        model->setProperty(lastIndex, "repeatDays", alarmObj["repeatDays"].toString());
         model->setProperty(lastIndex, "puzzleType", alarmObj["puzzleType"].toString());
-        model->setProperty(lastIndex, "melodyId", alarmObj["melodyId"].toString());
         model->setProperty(lastIndex, "melodyUrl", alarmObj["melodyUrl"].toString());
         model->setProperty(lastIndex, "vibrationPattern", alarmObj["vibrationPattern"].toString());
         model->setProperty(lastIndex, "duration", alarmObj["duration"].toInt());
+        model->setProperty(lastIndex, "volume", alarmObj["volume"].toInt());
     }
 
     qDebug() << "Alarms loaded:" << alarmsArray.size();
@@ -150,57 +133,55 @@ QJsonObject StorageManager::loadSettings()
     if (!file.exists() || !file.open(QIODevice::ReadOnly)) {
         return QJsonObject();
     }
-
     QByteArray data = file.readAll();
     file.close();
-
     QJsonDocument doc = QJsonDocument::fromJson(data);
-    if (doc.isNull()) {
-        return QJsonObject();
-    }
-
+    if (doc.isNull()) return QJsonObject();
     return doc.object();
 }
 
-// Реализация методов для плейлистов
-void StorageManager::savePlaylists(PlaylistModel *model)
+void StorageManager::savePlaylists(const QJsonArray &playlists)
 {
-    if (!model) return;
-
     QFile file(getPlaylistsFilePath());
     if (file.open(QIODevice::WriteOnly)) {
-        file.write(QJsonDocument(model->toJson()).toJson());
+        file.write(QJsonDocument(playlists).toJson());
         file.close();
         qDebug() << "Playlists saved";
-    } else {
-        qDebug() << "Failed to save playlists:" << file.errorString();
     }
 }
 
-void StorageManager::loadPlaylists(PlaylistModel *model)
+QJsonArray StorageManager::loadPlaylists()
 {
-    if (!model) return;
-
     QFile file(getPlaylistsFilePath());
-    if (!file.exists()) {
-        qDebug() << "No playlists file found";
-        return;
+    if (!file.exists() || !file.open(QIODevice::ReadOnly)) {
+        return QJsonArray();
     }
-
-    if (!file.open(QIODevice::ReadOnly)) {
-        qDebug() << "Failed to open playlists file:" << file.errorString();
-        return;
-    }
-
     QByteArray data = file.readAll();
     file.close();
-
     QJsonDocument doc = QJsonDocument::fromJson(data);
-    if (doc.isNull()) {
-        qDebug() << "Invalid JSON in playlists file";
-        return;
-    }
+    if (doc.isNull()) return QJsonArray();
+    return doc.array();
+}
 
-    model->fromJson(doc.array());
-    qDebug() << "Playlists loaded";
+void StorageManager::saveMelodies(const QJsonArray &melodies)
+{
+    QFile file(getMelodiesFilePath());
+    if (file.open(QIODevice::WriteOnly)) {
+        file.write(QJsonDocument(melodies).toJson());
+        file.close();
+        qDebug() << "Melodies saved";
+    }
+}
+
+QJsonArray StorageManager::loadMelodies()
+{
+    QFile file(getMelodiesFilePath());
+    if (!file.exists() || !file.open(QIODevice::ReadOnly)) {
+        return QJsonArray();
+    }
+    QByteArray data = file.readAll();
+    file.close();
+    QJsonDocument doc = QJsonDocument::fromJson(data);
+    if (doc.isNull()) return QJsonArray();
+    return doc.array();
 }

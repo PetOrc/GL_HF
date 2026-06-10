@@ -1,0 +1,6 @@
+<RCC>
+  <qresource prefix="/qt/qml/alarmer1/">
+    <file alias="AlarmHelper.java">D:/alarmer1/AlarmHelper.java</file>
+  </qresource>
+</RCC>
+

@@ -16,8 +16,6 @@ qt_add_executable(appalarmer1
     storagemanager.cpp
     alarmmanager.cpp
     melodymodel.cpp
-    playlistmodel.cpp
-    notificationmanager.cpp
 )
 
 qt_add_qml_module(appalarmer1
@@ -41,13 +39,25 @@ qt_add_qml_module(appalarmer1
         VibrationPickerPage.qml
         DurationPickerPage.qml
         MelodyModel.qml
-        PlaylistModel.qml
         VibrationModel.qml
         MelodyItem.qml
         PlaylistItem.qml
         PuzzleSelectionScreen.qml
         SettingsScreen.qml
         RepeatDaysPicker.qml
+    SOURCES
+        alarmdata.h
+        alarmmanager.h
+        alarmmodel.h
+        melodymodel.h
+        storagemanager.h
+        SOURCES alarm_scheduler.h
+        SOURCES alarm_scheduler.cpp
+        RESOURCES AlarmHelper.java
+        SOURCES ThemeManager.h
+        SOURCES PlaylistManager.h
+        SOURCES playlistmanager.cpp
+        SOURCES thememanager.cpp
 )
 
 qt_add_resources(appalarmer1 "sounds"

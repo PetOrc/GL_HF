@@ -10,7 +10,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "params",
-                            "line": 9,
+                            "line": 8,
                             "message": ""
                         },
                         {
@@ -18,7 +18,7 @@
                             "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "playlistId",
-                            "line": 10,
+                            "line": 9,
                             "message": "Cannot load property playlistId from PlaylistEditPage::params with type QVariant."
                         },
                         {
@@ -26,7 +26,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "playlistName",
-                            "line": 11,
+                            "line": 10,
                             "message": "Cannot load property playlistName from PlaylistEditPage::params with type QVariant."
                         },
                         {
@@ -34,7 +34,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "playlistMelodyIds",
-                            "line": 12,
+                            "line": 13,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
                         },
                         {
@@ -42,15 +42,15 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "loadPlaylistMelodies",
-                            "line": 142,
-                            "message": "Type  does not have a property getMelodyIds for calling"
+                            "line": 124,
+                            "message": "Cannot generate efficient code for call to untyped JavaScript function"
                         },
                         {
                             "codegenResult": 2,
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "getMelodyName",
-                            "line": 149,
+                            "line": 131,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -58,7 +58,7 @@
                             "column": 5,
                             "durationMicroseconds": 0,
                             "functionName": "getMelodyUrl",
-                            "line": 158,
+                            "line": 141,
                             "message": "Functions without type annotations won't be compiled"
                         },
                         {
@@ -66,7 +66,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 22,
+                            "line": 19,
                             "message": ""
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 33,
+                            "line": 30,
                             "message": ""
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 30,
+                            "line": 27,
                             "message": ""
                         },
                         {
@@ -90,7 +90,7 @@
                             "column": 37,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 32,
+                            "line": 29,
                             "message": ""
                         },
                         {
@@ -98,7 +98,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 38,
+                            "line": 35,
                             "message": "Cannot access value for name playlistName"
                         },
                         {
@@ -106,7 +106,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onTextChanged",
-                            "line": 43,
+                            "line": 40,
                             "message": "Cannot find name playlistName"
                         },
                         {
@@ -114,7 +114,7 @@
                             "column": 26,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 41,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -122,7 +122,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 42,
+                            "line": 39,
                             "message": ""
                         },
                         {
@@ -130,7 +130,7 @@
                             "column": 16,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 60,
+                            "line": 56,
                             "message": "Cannot access value for name playlistMelodyIds"
                         },
                         {
@@ -138,7 +138,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 55,
+                            "line": 51,
                             "message": ""
                         },
                         {
@@ -146,7 +146,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 63,
+                            "line": 59,
                             "message": ""
                         },
                         {
@@ -154,7 +154,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 70,
+                            "line": 66,
                             "message": ""
                         },
                         {
@@ -162,7 +162,7 @@
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 81,
+                            "line": 76,
                             "message": "Cannot access value for name playlistId"
                         },
                         {
@@ -170,7 +170,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 80,
+                            "line": 75,
                             "message": ""
                         },
                         {
@@ -178,15 +178,15 @@
                             "column": 27,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 91,
-                            "message": "Cannot access value for name modelData"
+                            "line": 85,
+                            "message": "Cannot access value for name playlistMelodyIds"
                         },
                         {
                             "codegenResult": 0,
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 94,
+                            "line": 88,
                             "message": ""
                         },
                         {
@@ -194,15 +194,23 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 97,
+                            "line": 91,
                             "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 30,
+                            "durationMicroseconds": 0,
+                            "functionName": "enabled",
+                            "line": 98,
+                            "message": "Cannot access value for name playlistMelodyIds"
                         },
                         {
                             "codegenResult": 2,
                             "column": 32,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 105,
+                            "line": 99,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -210,15 +218,7 @@
                             "column": 45,
                             "durationMicroseconds": 0,
                             "functionName": "verticalCenter",
-                            "line": 104,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 34,
-                            "durationMicroseconds": 0,
-                            "functionName": "onActiveChanged",
-                            "line": 118,
+                            "line": 97,
                             "message": ""
                         },
                         {
@@ -226,7 +226,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 133,
+                            "line": 116,
                             "message": "Cannot access value for name playlistId"
                         },
                         {
@@ -234,7 +234,7 @@
                             "column": 25,
                             "durationMicroseconds": 0,
                             "functionName": "bottom",
-                            "line": 130,
+                            "line": 113,
                             "message": ""
                         },
                         {
@@ -242,7 +242,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "left",
-                            "line": 131,
+                            "line": 114,
                             "message": ""
                         },
                         {
@@ -250,7 +250,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 167,
+                            "line": 151,
                             "message": ""
                         },
                         {
@@ -258,7 +258,7 @@
                             "column": 17,
                             "durationMicroseconds": 0,
                             "functionName": "target",
-                            "line": 172,
+                            "line": 156,
                             "message": ""
                         },
                         {
@@ -266,7 +266,7 @@
                             "column": 9,
                             "durationMicroseconds": 0,
                             "functionName": "onPlaylistChanged",
-                            "line": 173,
+                            "line": 157,
                             "message": "Functions without type annotations won't be compiled"
                         }
                     ],

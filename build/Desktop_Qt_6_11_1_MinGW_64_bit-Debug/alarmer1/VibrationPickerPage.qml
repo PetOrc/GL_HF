@@ -1,12 +1,11 @@
 import QtQuick
-import QtQuick.Controls
 
 Rectangle {
     id: root
     color: "#0a1a14"
 
     property var params: ({})
-    property string currentPattern: params.currentPattern || "default"
+    property string currentPattern: (params && params.currentPattern !== undefined) ? params.currentPattern : "default"
     signal closePage()
 
     property var patterns: [
@@ -23,6 +22,7 @@ Rectangle {
     }
 
     ListView {
+        id: listView
         anchors.fill: parent
         anchors.topMargin: 60
         anchors.leftMargin: 20
@@ -30,35 +30,25 @@ Rectangle {
         spacing: 8
         clip: true
 
-        model: patterns
+        model: root.patterns
         delegate: Rectangle {
-            width: parent.width
+            width: listView.width
             height: 70
             radius: 12
-            color: currentPattern === modelData.pattern ? "#2a4a3a" : "#1a2a24"
+            color: root.currentPattern === modelData.pattern ? "#2a4a3a" : "#1a2a24"
 
             Column {
                 anchors.fill: parent
                 anchors.margins: 16
                 spacing: 4
-
-                Text {
-                    text: modelData.name
-                    color: "#ffffff"
-                    font.pixelSize: 16
-                }
-
-                Text {
-                    text: modelData.desc
-                    color: "#8a9b95"
-                    font.pixelSize: 12
-                }
+                Text { text: modelData.name; color: "#ffffff"; font.pixelSize: 16 }
+                Text { text: modelData.desc; color: "#8a9b95"; font.pixelSize: 12 }
             }
 
             MouseArea {
                 anchors.fill: parent
                 onClicked: {
-                    currentPattern = modelData.pattern
+                    root.currentPattern = modelData.pattern
                     root.closePage()
                 }
             }

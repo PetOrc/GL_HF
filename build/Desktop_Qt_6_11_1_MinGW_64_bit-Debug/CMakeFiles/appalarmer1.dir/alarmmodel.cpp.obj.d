@@ -343,11 +343,28 @@ CMakeFiles/appalarmer1.dir/alarmmodel.cpp.obj: D:\alarmer1\alarmmodel.cpp \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QList D:\alarmer1\alarmdata.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
+ D:\alarmer1\alarmmanager.h D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList D:\alarmer1\alarmdata.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonvalue.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcborvalue.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcborcommon.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/quuid.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h

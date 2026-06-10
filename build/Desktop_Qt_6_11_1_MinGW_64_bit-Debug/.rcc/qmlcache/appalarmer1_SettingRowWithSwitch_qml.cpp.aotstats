@@ -10,7 +10,7 @@
                             "column": 12,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 5,
+                            "line": 6,
                             "message": ""
                         },
                         {
@@ -18,7 +18,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 19,
+                            "line": 20,
                             "message": ""
                         },
                         {
@@ -26,23 +26,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 24,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 27,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 23,
-                            "durationMicroseconds": 0,
-                            "functionName": "width",
-                            "line": 30,
+                            "line": 25,
                             "message": ""
                         },
                         {
@@ -50,15 +34,7 @@
                             "column": 19,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 33,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 37,
-                            "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
-                            "line": 36,
+                            "line": 34,
                             "message": ""
                         },
                         {
@@ -71,25 +47,25 @@
                         },
                         {
                             "codegenResult": 0,
-                            "column": 22,
+                            "column": 28,
                             "durationMicroseconds": 0,
-                            "functionName": "enabled",
+                            "functionName": "switchEnabled",
                             "line": 41,
                             "message": ""
                         },
                         {
-                            "codegenResult": 2,
+                            "codegenResult": 0,
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onToggled",
-                            "line": 43,
-                            "message": "Cannot access value for name newState"
+                            "line": 42,
+                            "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 37,
+                            "column": 24,
                             "durationMicroseconds": 0,
-                            "functionName": "verticalCenter",
+                            "functionName": "onToggled",
                             "line": 42,
                             "message": ""
                         },
@@ -98,7 +74,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 52,
+                            "line": 51,
                             "message": ""
                         },
                         {
@@ -106,7 +82,7 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 51,
+                            "line": 50,
                             "message": ""
                         }
                     ],

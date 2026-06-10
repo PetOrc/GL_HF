@@ -8,7 +8,7 @@
                         {
                             "codegenResult": 2,
                             "column": 5,
-                            "durationMicroseconds": 91000,
+                            "durationMicroseconds": 44000,
                             "functionName": "updateNextAlarm",
                             "line": 33,
                             "message": "Cannot load property rowCount from NextAlarmInfo::alarmModel with type QVariant."

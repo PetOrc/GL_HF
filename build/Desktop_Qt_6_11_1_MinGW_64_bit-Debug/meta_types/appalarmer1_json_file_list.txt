@@ -1,7 +1,8 @@
-D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_NotificationManager.cpp.json
+D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_PlaylistManager.cpp.json
+D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_ThemeManager.cpp.json
+D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_alarm_scheduler.cpp.json
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_alarmdata.cpp.json
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_alarmmanager.cpp.json
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_alarmmodel.cpp.json
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_melodymodel.cpp.json
-D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_playlistmodel.cpp.json
 D:/alarmer1/build/Desktop_Qt_6_11_1_MinGW_64_bit-Debug/appalarmer1_autogen/include/../EWIEGA46WW/moc_storagemanager.cpp.json

@@ -79,18 +79,18 @@
                         },
                         {
                             "codegenResult": 2,
-                            "column": 27,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 43,
+                            "line": 41,
                             "message": "Cannot access value for name modelData"
                         },
                         {
                             "codegenResult": 2,
-                            "column": 27,
+                            "column": 30,
                             "durationMicroseconds": 0,
                             "functionName": "text",
-                            "line": 49,
+                            "line": 42,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -98,7 +98,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 57,
+                            "line": 47,
                             "message": "Cannot access value for name modelData"
                         },
                         {
@@ -106,7 +106,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 56,
+                            "line": 46,
                             "message": ""
                         }
                     ],

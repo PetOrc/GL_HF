@@ -1,32 +1,22 @@
 #include "alarmmodel.h"
-#include <QDateTime>
 
 AlarmModel::AlarmModel(QObject *parent)
     : QAbstractListModel(parent)
-    , m_nextId(0)
+    , m_manager(nullptr)
 {
-    addAlarm();
-    addAlarm();
-    if (m_alarms.size() >= 2) {
-        m_alarms[1]->setEnabled(false);
-        m_alarms[1]->setPuzzleType("math");
-        m_alarms[1]->setVibrationPattern("short");
-        m_alarms[1]->setDuration(1);
-    }
 }
 
 int AlarmModel::rowCount(const QModelIndex &parent) const
 {
     Q_UNUSED(parent)
-    return m_alarms.size();
+    return m_manager ? m_manager->count() : 0;
 }
 
 QVariant AlarmModel::data(const QModelIndex &index, int role) const
 {
-    if (!index.isValid() || index.row() < 0 || index.row() >= m_alarms.size())
-        return QVariant();
-
-    AlarmData *alarm = m_alarms.at(index.row());
+    if (!m_manager || !index.isValid()) return QVariant();
+    AlarmData *alarm = m_manager->get(index.row());
+    if (!alarm) return QVariant();
 
     switch (role) {
     case IdRole: return alarm->id();
@@ -41,8 +31,6 @@ QVariant AlarmModel::data(const QModelIndex &index, int role) const
     case VibrationPatternRole: return alarm->vibrationPattern();
     case VolumeRole: return alarm->volume();
     case DurationRole: return alarm->duration();
-    case SnoozeTodayRole: return alarm->snoozeToday();
-    case CannotBeStoppedRole: return alarm->cannotBeStopped();
     default: return QVariant();
     }
 }
@@ -62,63 +50,46 @@ QHash<int, QByteArray> AlarmModel::roleNames() const
     roles[VibrationPatternRole] = "vibrationPattern";
     roles[VolumeRole] = "volume";
     roles[DurationRole] = "duration";
-    roles[SnoozeTodayRole] = "snoozeToday";
-    roles[CannotBeStoppedRole] = "cannotBeStopped";
     return roles;
+}
+
+void AlarmModel::setAlarmManager(AlarmManager *manager)
+{
+    if (m_manager == manager) return;
+    if (m_manager) {
+        disconnect(m_manager, nullptr, this, nullptr);
+    }
+    m_manager = manager;
+    if (m_manager) {
+        connect(m_manager, &AlarmManager::countChanged, this, &AlarmModel::onAlarmsChanged);
+        connect(m_manager, &AlarmManager::dataChanged, this, &AlarmModel::onDataChanged);
+    }
+    onAlarmsChanged();
 }
 
 void AlarmModel::addAlarm()
 {
-    QDateTime now = QDateTime::currentDateTime();
-    QTime time = now.time().addSecs(60);
-    if (time.hour() >= 24) time = QTime(0, time.minute());
-
-    beginInsertRows(QModelIndex(), m_alarms.size(), m_alarms.size());
-    AlarmData *alarm = new AlarmData(this);
-    alarm->setId(m_nextId++);
-    alarm->setTime(time);
-    alarm->setMelodyUrl("qrc:/sounds/default_alarm.mp3");
-    m_alarms.append(alarm);
-    endInsertRows();
-    emit countChanged();
+    if (m_manager) m_manager->addAlarm();
 }
 
 void AlarmModel::removeAlarm(int index)
 {
-    if (index < 0 || index >= m_alarms.size()) return;
-
-    beginRemoveRows(QModelIndex(), index, index);
-    delete m_alarms.takeAt(index);
-    endRemoveRows();
-    emit countChanged();
+    if (m_manager) m_manager->removeAlarm(index);
 }
 
-void AlarmModel::setProperty(int idx, const QString &property, const QVariant &value)
+void AlarmModel::setProperty(int index, const QString &property, const QVariant &value)
 {
-    if (idx < 0 || idx >= m_alarms.size()) return;
-
-    AlarmData *alarm = m_alarms.at(idx);
-
-    if (property == "time") alarm->setTime(value.toTime());
-    else if (property == "timeString") alarm->setTime(QTime::fromString(value.toString(), "hh:mm"));
-    else if (property == "enabled") alarm->setEnabled(value.toBool());
-    else if (property == "repeatDays") alarm->setRepeatDays(value.toString());
-    else if (property == "puzzleType") alarm->setPuzzleType(value.toString());
-    else if (property == "melodyId") alarm->setMelodyId(value.toString());
-    else if (property == "melodyUrl") alarm->setMelodyUrl(value.toString());
-    else if (property == "vibrationPattern") alarm->setVibrationPattern(value.toString());
-    else if (property == "duration") alarm->setDuration(value.toInt());
-    else if (property == "volume") alarm->setVolume(value.toInt());
-
-    QModelIndex modelIndex = QAbstractListModel::index(idx, 0);
-    emit dataChanged(modelIndex, modelIndex);
+    if (!m_manager) return;
+    QJsonObject obj;
+    obj[property] = value.toJsonValue();
+    m_manager->updateAlarm(index, obj);
 }
 
 QVariant AlarmModel::get(int index, const QString &role) const
 {
-    if (index < 0 || index >= m_alarms.size()) return QVariant();
-
-    AlarmData *alarm = m_alarms.at(index);
+    if (!m_manager) return QVariant();
+    AlarmData *alarm = m_manager->get(index);
+    if (!alarm) return QVariant();
 
     if (role == "id") return alarm->id();
     if (role == "time") return alarm->time();
@@ -131,6 +102,19 @@ QVariant AlarmModel::get(int index, const QString &role) const
     if (role == "vibrationPattern") return alarm->vibrationPattern();
     if (role == "duration") return alarm->duration();
     if (role == "volume") return alarm->volume();
-
     return QVariant();
+}
+
+void AlarmModel::onAlarmsChanged()
+{
+    beginResetModel();
+    endResetModel();
+    emit countChanged();
+}
+
+void AlarmModel::onDataChanged(int index)
+{
+    if (index < 0 || index >= rowCount()) return;
+    QModelIndex idx = this->index(index, 0);
+    emit dataChanged(idx, idx);
 }

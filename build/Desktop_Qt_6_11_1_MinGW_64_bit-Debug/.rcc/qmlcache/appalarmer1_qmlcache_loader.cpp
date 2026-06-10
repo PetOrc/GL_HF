@@ -131,13 +131,6 @@ namespace _qt_qml_alarmer1_MelodyModel_qml {
         reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
     };
 }
-namespace _qt_qml_alarmer1_PlaylistModel_qml { 
-    extern const unsigned char qmlData[];
-    extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
-    const QQmlPrivate::CachedQmlUnit unit = {
-        reinterpret_cast<const QV4::CompiledData::Unit*>(&qmlData), &aotBuiltFunctions[0], nullptr
-    };
-}
 namespace _qt_qml_alarmer1_VibrationModel_qml { 
     extern const unsigned char qmlData[];
     extern const QQmlPrivate::AOTCompiledFunction aotBuiltFunctions[];
@@ -212,7 +205,6 @@ Registry::Registry() {
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/VibrationPickerPage.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_VibrationPickerPage_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/DurationPickerPage.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_DurationPickerPage_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/MelodyModel.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_MelodyModel_qml::unit);
-    resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/PlaylistModel.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_PlaylistModel_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/VibrationModel.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_VibrationModel_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/MelodyItem.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_MelodyItem_qml::unit);
     resourcePathToCachedUnit.insert(QStringLiteral("/qt/qml/alarmer1/PlaylistItem.qml"), &QmlCacheGeneratedCode::_qt_qml_alarmer1_PlaylistItem_qml::unit);

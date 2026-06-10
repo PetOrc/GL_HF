@@ -780,6 +780,7 @@ set(CMAKE_MAKEFILE_PRODUCTS
   ".qt/rcc/qmake_alarmer1.qrc"
   "alarmer1/appalarmer1_qml_module_dir_map.qrc"
   ".qt/rcc/appalarmer1_raw_qml_0.qrc"
+  ".qt/rcc/appalarmer1_raw_res_0.qrc"
   ".qt/rcc/sounds.qrc"
   "alarmer1/qmldir"
   ".qt/.qmlls.build.ini.part"

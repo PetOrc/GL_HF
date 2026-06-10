@@ -70,6 +70,7 @@ CMakeFiles/appalarmer1_qmlimportscan: .qt/qml_imports/appalarmer1_build.cmake
 .qt/qml_imports/appalarmer1_build.cmake: D:/Qt/6.11.1/mingw_64/bin/qmlimportscanner.exe
 .qt/qml_imports/appalarmer1_build.cmake: .qt/rcc/qmake_alarmer1.qrc
 .qt/qml_imports/appalarmer1_build.cmake: .qt/rcc/appalarmer1_raw_qml_0.qrc
+.qt/qml_imports/appalarmer1_build.cmake: .qt/rcc/appalarmer1_raw_res_0.qrc
 .qt/qml_imports/appalarmer1_build.cmake: .qt/rcc/sounds.qrc
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/Main.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/AlarmItem.qml
@@ -89,7 +90,6 @@ CMakeFiles/appalarmer1_qmlimportscan: .qt/qml_imports/appalarmer1_build.cmake
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/VibrationPickerPage.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/DurationPickerPage.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/MelodyModel.qml
-.qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/PlaylistModel.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/VibrationModel.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/MelodyItem.qml
 .qt/qml_imports/appalarmer1_build.cmake: D:/alarmer1/PlaylistItem.qml

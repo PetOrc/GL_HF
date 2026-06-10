@@ -1,4 +1,5 @@
 import QtQuick
+import QtQuick.Layouts
 
 Rectangle {
     id: root
@@ -15,7 +16,7 @@ Rectangle {
     signal clicked()
     signal switchToggled(bool checked)
 
-    Row {
+    RowLayout {
         anchors.fill: parent
         anchors.margins: 16
         spacing: 12
@@ -24,25 +25,23 @@ Rectangle {
             text: root.label
             color: "#ffffff"
             font.pixelSize: 16
-            anchors.verticalCenter: parent.verticalCenter
+            Layout.fillWidth: false
         }
 
-        Item { width: parent.width - 300; height: 1 }
+        Item { Layout.fillWidth: true; height: 1 }
 
         Text {
             text: root.value
             color: "#8a9b95"
             font.pixelSize: 14
-            anchors.verticalCenter: parent.verticalCenter
         }
 
         CustomSwitch {
             checked: root.switchChecked
-            enabled: root.switchEnabled
-            anchors.verticalCenter: parent.verticalCenter
-            onToggled: {
-                root.switchChecked = newState
-                root.switchToggled(newState)
+            switchEnabled: root.switchEnabled
+            onToggled: function(state) {
+                root.switchChecked = state
+                root.switchToggled(state)
             }
         }
     }

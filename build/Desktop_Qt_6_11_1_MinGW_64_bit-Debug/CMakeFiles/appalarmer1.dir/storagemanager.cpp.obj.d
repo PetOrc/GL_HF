@@ -321,9 +321,6 @@ CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/chrono.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ratio \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ctime \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonDocument \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonarray.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonvalue.h \
@@ -357,13 +354,22 @@ CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/quuid.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonparseerror.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString D:\alarmer1\alarmmodel.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QAbstractListModel \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
+ D:\alarmer1\alarmmanager.h D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList D:\alarmer1\alarmdata.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QTime D:\alarmer1\playlistmodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QFile \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfiledevice.h \
@@ -408,5 +414,4 @@ CMakeFiles/appalarmer1.dir/storagemanager.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QStandardPaths \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qstandardpaths.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qstandardpaths.h

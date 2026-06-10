@@ -84,7 +84,6 @@ CMakeFiles/appalarmer1_qmllint: D:/alarmer1/PlaylistEditPage.qml
 CMakeFiles/appalarmer1_qmllint: D:/alarmer1/VibrationPickerPage.qml
 CMakeFiles/appalarmer1_qmllint: D:/alarmer1/DurationPickerPage.qml
 CMakeFiles/appalarmer1_qmllint: D:/alarmer1/MelodyModel.qml
-CMakeFiles/appalarmer1_qmllint: D:/alarmer1/PlaylistModel.qml
 CMakeFiles/appalarmer1_qmllint: D:/alarmer1/VibrationModel.qml
 CMakeFiles/appalarmer1_qmllint: D:/alarmer1/MelodyItem.qml
 CMakeFiles/appalarmer1_qmllint: D:/alarmer1/PlaylistItem.qml

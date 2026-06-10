@@ -24,7 +24,6 @@ Rectangle {
         anchors.margins: 16
         spacing: 12
 
-        // Область для клика (время + название мелодии)
         Item {
             width: 100
             height: parent.height
@@ -66,7 +65,6 @@ Rectangle {
 
         Item { width: parent.width - 280; height: 1 }
 
-        // Кнопка "На завтра"
         CustomButton {
             iconType: "tomorrow"
             width: 36
@@ -76,7 +74,6 @@ Rectangle {
             onClicked: root.postponeTomorrow()
         }
 
-        // Переключатель
         CustomSwitch {
             id: alarmSwitch
             checked: root.alarmEnabled
@@ -90,7 +87,6 @@ Rectangle {
             }
         }
 
-        // Кнопка удаления
         CustomButton {
             iconType: "delete"
             width: 36

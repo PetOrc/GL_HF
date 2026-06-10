@@ -2,7 +2,7 @@
     "classes": [
         {
             "className": "AlarmData",
-            "lineNumber": 8,
+            "lineNumber": 9,
             "object": true,
             "properties": [
                 {
@@ -10,7 +10,7 @@
                     "designable": true,
                     "final": false,
                     "index": 0,
-                    "lineNumber": 11,
+                    "lineNumber": 12,
                     "name": "id",
                     "notify": "idChanged",
                     "override": false,
@@ -28,7 +28,7 @@
                     "designable": true,
                     "final": false,
                     "index": 1,
-                    "lineNumber": 12,
+                    "lineNumber": 13,
                     "name": "time",
                     "notify": "timeChanged",
                     "override": false,
@@ -46,7 +46,7 @@
                     "designable": true,
                     "final": false,
                     "index": 2,
-                    "lineNumber": 13,
+                    "lineNumber": 14,
                     "name": "enabled",
                     "notify": "enabledChanged",
                     "override": false,
@@ -64,7 +64,7 @@
                     "designable": true,
                     "final": false,
                     "index": 3,
-                    "lineNumber": 14,
+                    "lineNumber": 15,
                     "name": "repeatDays",
                     "notify": "repeatDaysChanged",
                     "override": false,
@@ -82,7 +82,7 @@
                     "designable": true,
                     "final": false,
                     "index": 4,
-                    "lineNumber": 15,
+                    "lineNumber": 16,
                     "name": "melodyId",
                     "notify": "melodyIdChanged",
                     "override": false,
@@ -100,7 +100,7 @@
                     "designable": true,
                     "final": false,
                     "index": 5,
-                    "lineNumber": 16,
+                    "lineNumber": 17,
                     "name": "melodyUrl",
                     "notify": "melodyUrlChanged",
                     "override": false,
@@ -118,7 +118,7 @@
                     "designable": true,
                     "final": false,
                     "index": 6,
-                    "lineNumber": 17,
+                    "lineNumber": 18,
                     "name": "playlistId",
                     "notify": "playlistIdChanged",
                     "override": false,
@@ -136,7 +136,7 @@
                     "designable": true,
                     "final": false,
                     "index": 7,
-                    "lineNumber": 18,
+                    "lineNumber": 19,
                     "name": "puzzleType",
                     "notify": "puzzleTypeChanged",
                     "override": false,
@@ -154,7 +154,7 @@
                     "designable": true,
                     "final": false,
                     "index": 8,
-                    "lineNumber": 19,
+                    "lineNumber": 20,
                     "name": "vibrationPattern",
                     "notify": "vibrationPatternChanged",
                     "override": false,
@@ -172,7 +172,7 @@
                     "designable": true,
                     "final": false,
                     "index": 9,
-                    "lineNumber": 20,
+                    "lineNumber": 21,
                     "name": "volume",
                     "notify": "volumeChanged",
                     "override": false,
@@ -190,7 +190,7 @@
                     "designable": true,
                     "final": false,
                     "index": 10,
-                    "lineNumber": 21,
+                    "lineNumber": 22,
                     "name": "duration",
                     "notify": "durationChanged",
                     "override": false,
@@ -208,7 +208,7 @@
                     "designable": true,
                     "final": false,
                     "index": 11,
-                    "lineNumber": 22,
+                    "lineNumber": 23,
                     "name": "snoozeToday",
                     "notify": "snoozeTodayChanged",
                     "override": false,
@@ -226,7 +226,7 @@
                     "designable": true,
                     "final": false,
                     "index": 12,
-                    "lineNumber": 23,
+                    "lineNumber": 24,
                     "name": "cannotBeStopped",
                     "notify": "cannotBeStoppedChanged",
                     "override": false,
@@ -245,91 +245,91 @@
                 {
                     "access": "public",
                     "index": 0,
-                    "lineNumber": 68,
+                    "lineNumber": 72,
                     "name": "idChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 1,
-                    "lineNumber": 69,
+                    "lineNumber": 73,
                     "name": "timeChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 2,
-                    "lineNumber": 70,
+                    "lineNumber": 74,
                     "name": "enabledChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 3,
-                    "lineNumber": 71,
+                    "lineNumber": 75,
                     "name": "repeatDaysChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 4,
-                    "lineNumber": 72,
+                    "lineNumber": 76,
                     "name": "melodyIdChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 5,
-                    "lineNumber": 73,
+                    "lineNumber": 77,
                     "name": "melodyUrlChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 6,
-                    "lineNumber": 74,
+                    "lineNumber": 78,
                     "name": "playlistIdChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 7,
-                    "lineNumber": 75,
+                    "lineNumber": 79,
                     "name": "puzzleTypeChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 8,
-                    "lineNumber": 76,
+                    "lineNumber": 80,
                     "name": "vibrationPatternChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 9,
-                    "lineNumber": 77,
+                    "lineNumber": 81,
                     "name": "volumeChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 10,
-                    "lineNumber": 78,
+                    "lineNumber": 82,
                     "name": "durationChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 11,
-                    "lineNumber": 79,
+                    "lineNumber": 83,
                     "name": "snoozeTodayChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 12,
-                    "lineNumber": 80,
+                    "lineNumber": 84,
                     "name": "cannotBeStoppedChanged",
                     "returnType": "void"
                 }

@@ -86,7 +86,6 @@ CMakeFiles/appalarmer1_copy_qml: .qt/appalarmer1_qml.txt
 .qt/appalarmer1_qml.txt: D:/alarmer1/VibrationPickerPage.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/DurationPickerPage.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/MelodyModel.qml
-.qt/appalarmer1_qml.txt: D:/alarmer1/PlaylistModel.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/VibrationModel.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/MelodyItem.qml
 .qt/appalarmer1_qml.txt: D:/alarmer1/PlaylistItem.qml

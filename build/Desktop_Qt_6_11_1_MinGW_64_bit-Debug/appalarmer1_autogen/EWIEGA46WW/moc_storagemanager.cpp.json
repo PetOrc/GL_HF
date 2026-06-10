@@ -2,7 +2,7 @@
     "classes": [
         {
             "className": "StorageManager",
-            "lineNumber": 13,
+            "lineNumber": 12,
             "methods": [
                 {
                     "access": "public",
@@ -13,7 +13,7 @@
                         }
                     ],
                     "index": 3,
-                    "lineNumber": 24,
+                    "lineNumber": 23,
                     "name": "saveAlarms",
                     "returnType": "void"
                 },
@@ -26,9 +26,49 @@
                         }
                     ],
                     "index": 4,
-                    "lineNumber": 25,
+                    "lineNumber": 24,
                     "name": "loadAlarms",
                     "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "playlists",
+                            "type": "QJsonArray"
+                        }
+                    ],
+                    "index": 5,
+                    "lineNumber": 26,
+                    "name": "savePlaylists",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 6,
+                    "lineNumber": 27,
+                    "name": "loadPlaylists",
+                    "returnType": "QJsonArray"
+                },
+                {
+                    "access": "public",
+                    "arguments": [
+                        {
+                            "name": "melodies",
+                            "type": "QJsonArray"
+                        }
+                    ],
+                    "index": 7,
+                    "lineNumber": 29,
+                    "name": "saveMelodies",
+                    "returnType": "void"
+                },
+                {
+                    "access": "public",
+                    "index": 8,
+                    "lineNumber": 30,
+                    "name": "loadMelodies",
+                    "returnType": "QJsonArray"
                 },
                 {
                     "access": "public",
@@ -38,43 +78,17 @@
                             "type": "QJsonObject"
                         }
                     ],
-                    "index": 5,
-                    "lineNumber": 26,
+                    "index": 9,
+                    "lineNumber": 32,
                     "name": "saveSettings",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
-                    "index": 6,
-                    "lineNumber": 27,
+                    "index": 10,
+                    "lineNumber": 33,
                     "name": "loadSettings",
                     "returnType": "QJsonObject"
-                },
-                {
-                    "access": "public",
-                    "arguments": [
-                        {
-                            "name": "model",
-                            "type": "PlaylistModel*"
-                        }
-                    ],
-                    "index": 7,
-                    "lineNumber": 30,
-                    "name": "savePlaylists",
-                    "returnType": "void"
-                },
-                {
-                    "access": "public",
-                    "arguments": [
-                        {
-                            "name": "model",
-                            "type": "PlaylistModel*"
-                        }
-                    ],
-                    "index": 8,
-                    "lineNumber": 31,
-                    "name": "loadPlaylists",
-                    "returnType": "void"
                 }
             ],
             "object": true,
@@ -84,7 +98,7 @@
                     "designable": true,
                     "final": false,
                     "index": 0,
-                    "lineNumber": 16,
+                    "lineNumber": 15,
                     "name": "storagePath",
                     "notify": "storagePathChanged",
                     "override": false,
@@ -103,21 +117,21 @@
                 {
                     "access": "public",
                     "index": 0,
-                    "lineNumber": 34,
+                    "lineNumber": 36,
                     "name": "storagePathChanged",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 1,
-                    "lineNumber": 35,
+                    "lineNumber": 37,
                     "name": "saveCompleted",
                     "returnType": "void"
                 },
                 {
                     "access": "public",
                     "index": 2,
-                    "lineNumber": 36,
+                    "lineNumber": 38,
                     "name": "loadCompleted",
                     "returnType": "void"
                 }

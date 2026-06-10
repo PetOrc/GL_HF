@@ -29,8 +29,6 @@ file(REMOVE_RECURSE
   ".rcc/qmlcache/appalarmer1_PlaylistEditPage_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp"
   ".rcc/qmlcache/appalarmer1_PlaylistItem_qml.cpp.aotstats"
-  ".rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp"
-  ".rcc/qmlcache/appalarmer1_PlaylistModel_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp"
   ".rcc/qmlcache/appalarmer1_PuzzlePages_qml.cpp.aotstats"
   ".rcc/qmlcache/appalarmer1_PuzzleSelectionScreen_qml.cpp"

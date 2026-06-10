@@ -1,27 +1,42 @@
 import QtQuick
 import QtQuick.Controls
-import alarmer1
 
 Rectangle {
     id: root
     color: "#0a1a14"
 
     property var params: ({})
+    property var alarmModel: null
     signal openPage(string page, variant params)
     signal closePage()
 
-    property int editIndex: params && params.index !== undefined ? params.index : -1
-    property string alarmTime: params && params.time !== undefined ? params.time : "07:00"
-    property bool alarmEnabled: params && params.enabled !== undefined ? params.enabled : true
-    property string puzzleType: params && params.puzzleType !== undefined ? params.puzzleType : "slide"
-    property string melodyUrl: params && params.melodyUrl !== undefined ? params.melodyUrl : "qrc:/sounds/default_alarm.mp3"
-    property string melodyName: params && params.melodyName !== undefined ? params.melodyName : "По умолчанию"
-    property string vibrationPattern: params && params.vibrationPattern !== undefined ? params.vibrationPattern : "default"
-    property string duration: params && params.duration !== undefined ? params.duration : "until_stop"
-    property string repeatDays: params && params.repeatDays !== undefined ? params.repeatDays : ""
+    property int editIndex: -1
+    property string alarmTime: "07:00"
+    property bool alarmEnabled: true
+    property string puzzleType: "slide"
+    property string melodyUrl: "qrc:/sounds/default_alarm.mp3"
+    property string melodyName: "По умолчанию"
+    property string vibrationPattern: "default"
+    property string duration: "until_stop"
+    property string repeatDays: ""
     property int volumeValue: 70
 
-    // Навигационная панель
+    onParamsChanged: {
+        if (!params) return
+        editIndex = params.index !== undefined ? params.index : -1
+        alarmTime = params.time !== undefined ? params.time : "07:00"
+        alarmEnabled = params.enabled !== undefined ? params.enabled : true
+        puzzleType = params.puzzleType !== undefined ? params.puzzleType : "slide"
+        melodyUrl = params.melodyUrl !== undefined ? params.melodyUrl : "qrc:/sounds/default_alarm.mp3"
+        melodyName = params.melodyName !== undefined ? params.melodyName : "По умолчанию"
+        vibrationPattern = params.vibrationPattern !== undefined ? params.vibrationPattern : "default"
+        duration = params.duration !== undefined ? params.duration : "until_stop"
+        repeatDays = params.repeatDays !== undefined ? params.repeatDays : ""
+        volumeValue = params.volume !== undefined ? params.volume : 70
+        hourText.text = alarmTime.split(":")[0]
+        minuteText.text = alarmTime.split(":")[1]
+    }
+
     Rectangle {
         width: parent.width
         height: 60
@@ -58,7 +73,6 @@ Rectangle {
             x: 20
             spacing: 24
 
-            // Выбор времени
             Rectangle {
                 width: 280
                 height: 280
@@ -111,6 +125,7 @@ Rectangle {
                                         var hour = parseInt(hourText.text)
                                         hour = (hour + 1) % 24
                                         hourText.text = String(hour).padStart(2, '0')
+                                        alarmTime = hourText.text + ":" + minuteText.text
                                     }
                                 }
                                 Text { text: "+"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
@@ -123,6 +138,7 @@ Rectangle {
                                         var hour = parseInt(hourText.text)
                                         hour = (hour - 1 + 24) % 24
                                         hourText.text = String(hour).padStart(2, '0')
+                                        alarmTime = hourText.text + ":" + minuteText.text
                                     }
                                 }
                                 Text { text: "-"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
@@ -139,6 +155,7 @@ Rectangle {
                                         var minute = parseInt(minuteText.text)
                                         minute = (minute + 1) % 60
                                         minuteText.text = String(minute).padStart(2, '0')
+                                        alarmTime = hourText.text + ":" + minuteText.text
                                     }
                                 }
                                 Text { text: "+"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
@@ -151,6 +168,7 @@ Rectangle {
                                         var minute = parseInt(minuteText.text)
                                         minute = (minute - 1 + 60) % 60
                                         minuteText.text = String(minute).padStart(2, '0')
+                                        alarmTime = hourText.text + ":" + minuteText.text
                                     }
                                 }
                                 Text { text: "-"; color: "#5a9b7f"; font.pixelSize: 24; anchors.centerIn: parent }
@@ -160,7 +178,6 @@ Rectangle {
                 }
             }
 
-            // Повторение
             Rectangle {
                 width: parent.width
                 height: 60
@@ -198,13 +215,10 @@ Rectangle {
 
                 MouseArea {
                     anchors.fill: parent
-                    onClicked: {
-                        root.openPage("repeatDays", { currentDays: repeatDays })
-                    }
+                    onClicked: root.openPage("repeatDays", { currentDays: repeatDays })
                 }
             }
 
-            // Мелодия
             Rectangle {
                 width: parent.width
                 height: 60
@@ -242,16 +256,10 @@ Rectangle {
 
                 MouseArea {
                     anchors.fill: parent
-                    onClicked: {
-                        root.openPage("melody", {
-                            currentUrl: melodyUrl,
-                            currentName: melodyName
-                        })
-                    }
+                    onClicked: root.openPage("melody", { currentUrl: melodyUrl, currentName: melodyName })
                 }
             }
 
-            // Выключение (головоломка)
             Rectangle {
                 width: parent.width
                 height: 60
@@ -279,25 +287,21 @@ Rectangle {
                         anchors.verticalCenter: parent.verticalCenter
                         MouseArea {
                             anchors.fill: parent
-                            onClicked: {
-                                root.openPage("puzzle", { currentType: puzzleType })
-                            }
+                            onClicked: root.openPage("puzzle", { currentType: puzzleType })
                         }
                     }
 
                     CustomSwitch {
                         checked: true
+                        switchEnabled: true
                         anchors.verticalCenter: parent.verticalCenter
                         onToggled: function(newState) {
-                            if (!newState) {
-                                console.log("Предупреждение: выключить будильник будет невозможно!")
-                            }
+                            if (!newState) console.log("Предупреждение: выключить будильник будет невозможно!")
                         }
                     }
                 }
             }
 
-            // Вибрация
             Rectangle {
                 width: parent.width
                 height: 60
@@ -325,21 +329,19 @@ Rectangle {
                         anchors.verticalCenter: parent.verticalCenter
                         MouseArea {
                             anchors.fill: parent
-                            onClicked: {
-                                root.openPage("vibration", { currentPattern: vibrationPattern })
-                            }
+                            onClicked: root.openPage("vibration", { currentPattern: vibrationPattern })
                         }
                     }
 
                     CustomSwitch {
                         checked: true
+                        switchEnabled: true
                         anchors.verticalCenter: parent.verticalCenter
                         onToggled: function(newState) {}
                     }
                 }
             }
 
-            // Длительность
             Rectangle {
                 width: parent.width
                 height: 60
@@ -377,13 +379,10 @@ Rectangle {
 
                 MouseArea {
                     anchors.fill: parent
-                    onClicked: {
-                        root.openPage("duration", { currentDuration: duration })
-                    }
+                    onClicked: root.openPage("duration", { currentDuration: duration })
                 }
             }
 
-            // Громкость
             Column {
                 width: parent.width
                 spacing: 8
@@ -444,7 +443,6 @@ Rectangle {
                 }
             }
 
-            // Кнопка сохранения
             Rectangle {
                 width: parent.width
                 height: 50
@@ -471,36 +469,32 @@ Rectangle {
     function saveAndClose() {
         var timeStr = hourText.text + ":" + minuteText.text
 
-        var alarmModelObj = null
-        var obj = root.parent
-        while (obj) {
-            if (obj.alarmModel) {
-                alarmModelObj = obj.alarmModel
-                break
-            }
-            obj = obj.parent
+        if (!root.alarmModel) {
+            console.log("AlarmModel is null")
+            root.closePage()
+            return
         }
 
-        if (alarmModelObj) {
-            if (editIndex === -1) {
-                alarmModelObj.addAlarm()
-                var newIndex = alarmModelObj.rowCount() - 1
-                alarmModelObj.setProperty(newIndex, "timeString", timeStr)
-                alarmModelObj.setProperty(newIndex, "repeatDays", repeatDays)
-                alarmModelObj.setProperty(newIndex, "puzzleType", puzzleType)
-                alarmModelObj.setProperty(newIndex, "melodyUrl", melodyUrl)
-                alarmModelObj.setProperty(newIndex, "vibrationPattern", vibrationPattern)
-                alarmModelObj.setProperty(newIndex, "duration", duration)
-                alarmModelObj.setProperty(newIndex, "volume", volumeValue)
-            } else {
-                alarmModelObj.setProperty(editIndex, "timeString", timeStr)
-                alarmModelObj.setProperty(editIndex, "repeatDays", repeatDays)
-                alarmModelObj.setProperty(editIndex, "puzzleType", puzzleType)
-                alarmModelObj.setProperty(editIndex, "melodyUrl", melodyUrl)
-                alarmModelObj.setProperty(editIndex, "vibrationPattern", vibrationPattern)
-                alarmModelObj.setProperty(editIndex, "duration", duration)
-                alarmModelObj.setProperty(editIndex, "volume", volumeValue)
+        if (editIndex === -1) {
+            root.alarmModel.addAlarm()
+            var newIndex = root.alarmModel.rowCount() - 1
+            if (newIndex >= 0) {
+                root.alarmModel.setProperty(newIndex, "timeString", timeStr)
+                root.alarmModel.setProperty(newIndex, "repeatDays", repeatDays)
+                root.alarmModel.setProperty(newIndex, "puzzleType", puzzleType)
+                root.alarmModel.setProperty(newIndex, "melodyUrl", melodyUrl)
+                root.alarmModel.setProperty(newIndex, "vibrationPattern", vibrationPattern)
+                root.alarmModel.setProperty(newIndex, "duration", duration)
+                root.alarmModel.setProperty(newIndex, "volume", volumeValue)
             }
+        } else {
+            root.alarmModel.setProperty(editIndex, "timeString", timeStr)
+            root.alarmModel.setProperty(editIndex, "repeatDays", repeatDays)
+            root.alarmModel.setProperty(editIndex, "puzzleType", puzzleType)
+            root.alarmModel.setProperty(editIndex, "melodyUrl", melodyUrl)
+            root.alarmModel.setProperty(editIndex, "vibrationPattern", vibrationPattern)
+            root.alarmModel.setProperty(editIndex, "duration", duration)
+            root.alarmModel.setProperty(editIndex, "volume", volumeValue)
         }
 
         root.closePage()

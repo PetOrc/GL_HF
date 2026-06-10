@@ -1,24 +1,22 @@
 import QtQuick
 import QtQuick.Controls
-import alarmer1
 
 Rectangle {
     id: root
     color: "#0a1a14"
 
     property var params: ({})
+    property var alarmModel: null
     signal openPage(string page, var params)
     signal closePage()
 
-    AlarmModel { id: alarmModel }
-
     Component.onCompleted: {
-        if (alarmManager) alarmManager.model = alarmModel
-        if (storageManager) storageManager.loadAlarms(alarmModel)
+        if (alarmManager) alarmManager.start()
+        if (storageManager && alarmModel) storageManager.loadAlarms(alarmModel)
     }
 
     function saveAlarms() {
-        if (storageManager) storageManager.saveAlarms(alarmModel)
+        if (storageManager && alarmModel) storageManager.saveAlarms(alarmModel)
     }
 
     Connections {
@@ -37,7 +35,7 @@ Rectangle {
         NextAlarmInfo {
             id: nextInfo
             anchors.horizontalCenter: parent.horizontalCenter
-            alarmModel: alarmModel
+            alarmModel: root.alarmModel
         }
 
         Rectangle { width: parent.width; height: 1; color: "#2a3a34" }
@@ -48,7 +46,7 @@ Rectangle {
             height: parent.height - 300
             spacing: 12
             clip: true
-            model: alarmModel
+            model: root.alarmModel
             delegate: AlarmItem {
                 width: root.width - 40
                 alarmTime: model.timeString
@@ -57,7 +55,9 @@ Rectangle {
                 melodyName: "По умолчанию"
                 repeatDays: model.repeatDays || ""
                 itemIndex: index
-                onRemove: alarmModel.removeAlarm(index)
+                onRemove: {
+                    if (root.alarmModel) root.alarmModel.removeAlarm(index)
+                }
                 onEdit: {
                     root.openPage("edit", {
                         index: index, time: model.timeString, enabled: model.enabled,
@@ -77,7 +77,9 @@ Rectangle {
         anchors.bottom: parent.bottom
         anchors.right: parent.right
         anchors.margins: 20
-        onClicked: alarmModel.addAlarm()
+        onClicked: {
+            if (root.alarmModel) root.alarmModel.addAlarm()
+        }
     }
 
     CustomButton {

@@ -24,7 +24,7 @@
                         {
                             "codegenResult": 2,
                             "column": 28,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 0,
                             "functionName": "weekDays",
                             "line": 12,
                             "message": "Cannot generate efficient code for storing an array in a non-sequence type"
@@ -40,7 +40,7 @@
                         {
                             "codegenResult": 2,
                             "column": 5,
-                            "durationMicroseconds": 1000,
+                            "durationMicroseconds": 0,
                             "functionName": "initSelectedDays",
                             "line": 24,
                             "message": "Cannot load property length from RepeatDaysPicker::weekDays with type QVariant."
@@ -50,7 +50,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "onBackClicked",
-                            "line": 37,
+                            "line": 38,
                             "message": ""
                         },
                         {
@@ -58,15 +58,15 @@
                             "column": 23,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 41,
+                            "line": 42,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 26,
+                            "column": 96,
                             "durationMicroseconds": 0,
                             "functionName": "weight",
-                            "line": 50,
+                            "line": 47,
                             "message": ""
                         },
                         {
@@ -74,7 +74,7 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 54,
+                            "line": 50,
                             "message": ""
                         },
                         {
@@ -82,7 +82,7 @@
                             "column": 24,
                             "durationMicroseconds": 0,
                             "functionName": "model",
-                            "line": 59,
+                            "line": 55,
                             "message": "Cannot access value for name weekDays"
                         },
                         {
@@ -90,7 +90,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 61,
+                            "line": 57,
                             "message": ""
                         },
                         {
@@ -98,7 +98,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "color",
-                            "line": 64,
+                            "line": 60,
                             "message": "Cannot access value for name selectedDays"
                         },
                         {
@@ -106,7 +106,7 @@
                             "column": 35,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 66,
+                            "line": 62,
                             "message": "Cannot access value for name selectedDays"
                         },
                         {
@@ -114,6 +114,38 @@
                             "column": 43,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
+                            "line": 65,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 35,
+                            "durationMicroseconds": 0,
+                            "functionName": "text",
+                            "line": 67,
+                            "message": "Cannot access value for name modelData"
+                        },
+                        {
+                            "codegenResult": 2,
+                            "column": 36,
+                            "durationMicroseconds": 0,
+                            "functionName": "color",
+                            "line": 68,
+                            "message": "Cannot access value for name selectedDays"
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 62,
+                            "durationMicroseconds": 0,
+                            "functionName": "weight",
+                            "line": 69,
+                            "message": ""
+                        },
+                        {
+                            "codegenResult": 0,
+                            "column": 101,
+                            "durationMicroseconds": 0,
+                            "functionName": "horizontalCenter",
                             "line": 69,
                             "message": ""
                         },
@@ -126,43 +158,11 @@
                             "message": "Cannot access value for name modelData"
                         },
                         {
-                            "codegenResult": 2,
-                            "column": 36,
+                            "codegenResult": 0,
+                            "column": 93,
                             "durationMicroseconds": 0,
-                            "functionName": "color",
+                            "functionName": "horizontalCenter",
                             "line": 73,
-                            "message": "Cannot access value for name selectedDays"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 42,
-                            "durationMicroseconds": 0,
-                            "functionName": "weight",
-                            "line": 75,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 55,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalCenter",
-                            "line": 76,
-                            "message": ""
-                        },
-                        {
-                            "codegenResult": 2,
-                            "column": 35,
-                            "durationMicroseconds": 0,
-                            "functionName": "text",
-                            "line": 79,
-                            "message": "Cannot access value for name modelData"
-                        },
-                        {
-                            "codegenResult": 0,
-                            "column": 55,
-                            "durationMicroseconds": 0,
-                            "functionName": "horizontalCenter",
-                            "line": 82,
                             "message": ""
                         },
                         {
@@ -170,7 +170,7 @@
                             "column": 36,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 88,
+                            "line": 79,
                             "message": "Cannot access value for name selectedDays"
                         },
                         {
@@ -178,7 +178,7 @@
                             "column": 39,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 87,
+                            "line": 78,
                             "message": ""
                         },
                         {
@@ -186,23 +186,23 @@
                             "column": 20,
                             "durationMicroseconds": 0,
                             "functionName": "width",
-                            "line": 102,
+                            "line": 91,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 39,
+                            "column": 102,
                             "durationMicroseconds": 0,
                             "functionName": "horizontalCenter",
-                            "line": 106,
+                            "line": 91,
                             "message": ""
                         },
                         {
                             "codegenResult": 0,
-                            "column": 35,
+                            "column": 93,
                             "durationMicroseconds": 0,
                             "functionName": "centerIn",
-                            "line": 112,
+                            "line": 92,
                             "message": ""
                         },
                         {
@@ -210,7 +210,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onClicked",
-                            "line": 117,
+                            "line": 95,
                             "message": "Cannot access value for name selectedDays"
                         },
                         {
@@ -218,7 +218,7 @@
                             "column": 31,
                             "durationMicroseconds": 0,
                             "functionName": "fill",
-                            "line": 116,
+                            "line": 94,
                             "message": ""
                         },
                         {
@@ -226,7 +226,7 @@
                             "column": 28,
                             "durationMicroseconds": 0,
                             "functionName": "onCompleted",
-                            "line": 126,
+                            "line": 104,
                             "message": ""
                         }
                     ],
